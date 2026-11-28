@@ -4,7 +4,7 @@
 
 Yuhao Yan, Honghua Dong, Guo An, Zijing Wu, and Qi Tian
 
-[Reproduction guide](docs/reproduction.md) · [Citation](#citation)
+[Paper repository (private)](https://github.com/qun-team/wm-icl-clean) · [Reproduction guide](docs/reproduction.md) · [Citation](#citation)
 
 ## Overview
 
@@ -70,7 +70,12 @@ navigation are listed in the [reproduction guide](docs/reproduction.md).
 
 ## Citation
 
-The arXiv link will be added once the manuscript is public.
-
-> Yuhao Yan, Honghua Dong, Guo An, Zijing Wu, and Qi Tian.
-> *Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models.*
+```bibtex
+@unpublished{yan2026scaling,
+  title = {{Scaling to Adapt}: Amortized In-Context Dynamics Adaptation in Visual World Models},
+  author = {Yuhao Yan and Honghua Dong and Guo An and Zijing Wu and Qi Tian},
+  year = {2026},
+  note = {Preprint manuscript},
+  url = {https://github.com/qun-team/wm-icl-clean}
+}
+```

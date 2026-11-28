@@ -1,0 +1,63 @@
+{
+  "schema": "seen-training-query-loss-v1",
+  "sampler": "canonical_consumed_batches_v1",
+  "prefix_steps": "checkpoint_endpoint",
+  "parent_dataset_sha256": "e638070050ed1ed4ef276501a37b714f00a5368c7e96c88ee65b7f9d36ea3821",
+  "context_counts": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "evaluation_seed": 2026093100,
+  "allowed_batches_per_K": [
+    2,
+    128
+  ],
+  "allowed_models": [
+    {
+      "world_model_setting_sha256": "372f288f499a3b35759559b7385670a7350484a8d82de296a2b8ed6deb60b7f9",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/6744a0c76461def98923da9209ff145b7bcdb4d336ea060f50ed659ef052dd7e/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "dcfbd2eeef711bb404a7b1c550d7cc06350894c56de1e74bd93c373ec0574567",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/3a1b2d99f596ab17fc8ac385a2a640f24db7897996fbcb73a7b390adf8bc9607/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "ef6c8c3272db4f0c2ee168bf94e68f3ebdab367e41d5adccda24bc98d42d92de",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/9c71304e2e77d2e3c692fec16b8c6f54cce36f9a59c680acac9c7ac89d186dba/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "4600f65fd3d218dde75a83b135f74d25dd55b6f8cc731aa31e71e1f6f6db6098",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/954fe965641ec9fb7e8730faca9db2cf17947db7410626c9759115f26bce4da4/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "4ce979817324beaea1fab5fd206d177906c94fc89ea7f7f6a515995d0b108995",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/b94178844157fb306f393006f048694487fdbc3ab21d98db8a90ed98c2610e35/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "a738a789a2901003f16505ee9d025579de176276de6d6511be68b1a9aae3e2bf",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/2579d54c7252f0d7c882c4a8b840ca2b3f1abcaaf3e87b60ad65b813aa0e2ddf/checkpoint.pt"
+    }
+  ],
+  "benchmark": "mechanism_grid",
+  "complete_saved_auxiliary_required": false,
+  "interpretation": "eval-mode exact original consumed batches;not online training curve or unseen split",
+  "release_binding": {
+    "original_registration_SHA": "729bcc7a9c2495898d5f806db88ea46c14ebe2fe9e3fcf865a972d884aa2780c",
+    "original_registration": "data/experiment_result/execution_inputs/runtime/probe_729bcc7a9c249589.json",
+    "relocation_only": true
+  }
+}

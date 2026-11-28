@@ -1,0 +1,7 @@
+# Preserve byte-hashed evidence and compressed metadata.
+*.csv -text -whitespace
+*.json.gz -text
+*.pdf -text
+*.png -text
+*.ttf -text
+*.svg -whitespace

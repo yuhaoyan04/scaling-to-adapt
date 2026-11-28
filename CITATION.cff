@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please cite the manuscript when using this code.
+title: "Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models"
+type: software
+authors:
+  - given-names: Yuhao
+    family-names: Yan
+  - given-names: Honghua
+    family-names: Dong
+  - given-names: Guo
+    family-names: An
+  - given-names: Zijing
+    family-names: Wu
+  - given-names: Qi
+    family-names: Tian
+repository-code: "https://github.com/yuhaoyan04/scaling-to-adapt"

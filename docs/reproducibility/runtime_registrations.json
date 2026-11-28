@@ -1,0 +1,60 @@
+[
+  {
+    "original": "/archived-workspace/WorldModelResearch/final_exp_result/figures/scaling/scaling_03_mg_training_dynamics/data/REGISTRATION_001.json",
+    "path": "data/experiment_result/execution_inputs/runtime/registration_efa4b7f233ac7627.json",
+    "sha256": "0757faf9bb0ddf6acf59e87913746af72cc97408cd0f28bf41d1448f14963c4d",
+    "original_sha256": "cb42a2961796e5208f225734a970c820042daf7a0f04459127fcad8af6b83447"
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/final_exp_result/figures/scaling/scaling_03_mg_training_dynamics/data/REGISTRATION_009.json",
+    "path": "data/experiment_result/execution_inputs/runtime/registration_c4d3290105e030c3.json",
+    "sha256": "b0d9250c8eb27af57f9d5eb729c98de8439ce2584d935f876b2433ffe5396ecf",
+    "original_sha256": "447451cbce634ff271a655263b110b83fc7e5fbdf86b514af8066700baa79696"
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/scaling_strict_accuracy_20261117/PROTOCOL.json",
+    "path": "data/experiment_result/execution_inputs/runtime/registration_8a1a2d79aec2da78.json",
+    "sha256": "33a1ddd799ea9f42059338b4d4eeacdf7e5c457b4fe579e60d39eb386bc7475a",
+    "original_sha256": "fc960355b27aa91e0abb9d5fc2ef7062f1c877fa8143863ed7aa320363269249"
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/mg_training_allK_20261116/REGISTRATION_001.json",
+    "path": "data/experiment_result/execution_inputs/runtime/registration_bd73e6c7af6ae02c.json",
+    "sha256": "1d67f2369cdda0f6367bf7fa0f87cd5019dca7d5466ced2afd396d7d6173640c",
+    "original_sha256": "cb42a2961796e5208f225734a970c820042daf7a0f04459127fcad8af6b83447"
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/mg_training_allK_20261116/REGISTRATION_009.json",
+    "path": "data/experiment_result/execution_inputs/runtime/registration_abc778741513d76a.json",
+    "sha256": "b35a9cbfeb5300ffec65ae1cb909bb7736c63dbbcaf2815a936aca166bb6387c",
+    "original_sha256": "447451cbce634ff271a655263b110b83fc7e5fbdf86b514af8066700baa79696"
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/mg_all_compute_kd_minimum_20261116/TRAINING_PROBE_REGISTRATION.json",
+    "path": "data/experiment_result/execution_inputs/runtime/probe_290002003c497dba.json",
+    "sha256": "a3a83c55b63a00142788a89522c706b075adbec17a3e2877a64715d64aa0e528",
+    "original_sha256": "290002003c497dbaa1292ebce24b97fdc056b7f9b58a811145c409788d96ad1c",
+    "unretained_original_allowlist_entries": []
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/scaling_alignment_20261114/KD_TRAINING_PROBE_REGISTRATION.json",
+    "path": "data/experiment_result/execution_inputs/runtime/probe_b36416d495491da8.json",
+    "sha256": "739084b7dd2f6725c9e24e5ae63083125c6e66eba9108b143e3bcc458ce5f8b8",
+    "original_sha256": "b36416d495491da81512cb88507dd3b9af0c8884de84ad6e14ddde2d3895dd58",
+    "unretained_original_allowlist_entries": []
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/scaling_alignment_20261114/MG_TRAINING_PROBE_REGISTRATION.json",
+    "path": "data/experiment_result/execution_inputs/runtime/probe_cd0476a306f20f82.json",
+    "sha256": "3cc5412583df1f4ee8d7f77ba7c4ce9a6a7c003643d1f3f899160e52a5058355",
+    "original_sha256": "cd0476a306f20f82575c9fa93e98655400712bb47b79d7932792f2001440334e",
+    "unretained_original_allowlist_entries": []
+  },
+  {
+    "original": "/archived-workspace/WorldModelResearch/data/plans/scaling_nd_priority_20261115/MG_TRAINING_PROBE_REGISTRATION.json",
+    "path": "data/experiment_result/execution_inputs/runtime/probe_729bcc7a9c249589.json",
+    "sha256": "2d5b61c81e016d0202489dbd6f2d2697934097048e6de9b26f8c5c2be3612ae6",
+    "original_sha256": "729bcc7a9c2495898d5f806db88ea46c14ebe2fe9e3fcf865a972d884aa2780c",
+    "unretained_original_allowlist_entries": []
+  }
+]

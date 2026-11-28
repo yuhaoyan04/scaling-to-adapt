@@ -1,0 +1,143 @@
+{
+  "schema": "seen-training-query-loss-v1",
+  "sampler": "canonical_consumed_batches_v1",
+  "prefix_steps": "checkpoint_endpoint",
+  "parent_dataset_sha256": "e638070050ed1ed4ef276501a37b714f00a5368c7e96c88ee65b7f9d36ea3821",
+  "context_counts": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "evaluation_seed": 2026093100,
+  "allowed_batches_per_K": [
+    2,
+    128
+  ],
+  "allowed_models": [
+    {
+      "world_model_setting_sha256": "0a95007144b8af94dc60767548b273a209b8379ddc75b474f27617bb0fb7020b",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/edeeacab654434701af711705900bd103c252e1cd68261d8f3a5f8eeaebefe4e/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "e34d7d3b53b9b07cdca439e7468c1ec53262f32a89340977073a6b6e87366392",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/3aa7ef5af54ddec1df8711d4b13e809877c1aed42b87bf61d2302a1dfa902c96/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "7aea89569f5ca4b76eaf91990bfcc930295c992f44cbe0b93b14944ad243f95c",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/0d88154b265aec69b419eded5f8ec40e9d2b3cd48077763a202d5edd1a5a2c81/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "a047fd9acf93280cf94aed9f8ae97d613f44b5438270927f496fbb122687f54e",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/ef06e608ce4edd6c1d5e5e85104089b27004ac79bb27c16c6020565fe363f932/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "7ce7bf92fad205b9b2164226abc9444f160d3bb99f01976684c443163bdc816d",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/cc73dc0adb171f8f934864fe6139438adc0057485238fd4725294598b8358263/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "d8f848c54f83851725776e18ebfcbe5820476f3c0d8479d2186a6b528d91dd91",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/186c047cb2eaa6021ccbead4e7a38b905d7e933d5e839baae6f4f55ad8ab1ab3/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "d6512766472644b22bbe891788dbfcd41318547fb4f34074f449831d2883ee1f",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/5aac673887b7fcee8fa3570dad1dfb822e900ab1a6ec960c694a88477c139232/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "cf7adb43ff1c91b2d9e538f76a45eba1d365e77065f476547a54925c81bc0257",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/dda4822bd6fc4afd848fc66d205b1c1b0b46a47802c9d312dbc330b1a7c1aebd/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "af027d2e5f253cda6532ae6fa080d04c189e70dbbf439f1538e3d127ffb6709b",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/98eee36ca147539f39b36698c7cb0e5b5f51318072c7fa4feeeeb1e9e298c4f7/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "f7662ef342b627d055c0df8477bdae5ee72009373c2cdc07e6299e45486b57f9",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/5319c46839c32f86e2938487e6e1118702656d5afaef52aea426b734447962f6/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "17d794e9f78ccc5d13b116ab5fb1ceaa3ae9e94752f1dcdab72053e2f618fac0",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/bf5a0dae38ac51a6338abcce8c871871ea477185c70e1322af6ccc5e5fa104b2/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "bcb75e5052f1775c6536e746f33ba7526f374ab43220ea70a62ba1c61e2e1543",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/86d2cfb650532e173eb66336ed792c538f35caa5cc53eee43b4ab4e8205be22f/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "88fbb7542c94a4e3396f24c0a01078014300aae918680920e43d3b6158fddbcd",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/e7a609b4b81cc76dbc35bbf2865c19f0f7542df79ee390ab2009159d5638653e/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "4bb4aaf915aa3f46df999875d0025baf36d7956caa629cfaa4c188ba6becd607",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/ce4d266adadc8ca44a1342567f3828519ede3ae3c739fbf80d54bd374848c59f/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "18b9abc855f1be8939b82311946a3ca33d0d8e4dbb878966b9463264b1a2fbb8",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/ae357d6f3d80a397cf466b0d4c5b4ff216e3320b5f16f662d22a1a0283d63d96/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "5e3c97fd6b36215d326bcee9caad88c81168f7a2fa42b8933005ea9043f8d70f",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/f5c5378c390f9a3c9921df9c0a227573184c73482627ad9de079d6d610c81472/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "dde311745d6d3cb553f700bed0a648b11de94c1a323da7e4424c61c505ee954d",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/1b459b05c9f6c3fa8a58756fbbf228b38ad4de9ff8c01545963ad2a6bd4a670a/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "b12605d750c5d775fd2bb9c9b79276b2c5ff94f1607af710bdad3bc52575f644",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/20dce31c6ff0e0d9e2fd3d9ce5984c541c258a75d6e09ccd16244eee2312ee6d/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "ccbf8b1700048c2c64d77cb0b7dc20f7dd218ff33a15695a551076296dfabf8b",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/1faecc51bd88269037be7d3703973a7c2f0fc99e8c922e5fec72992383d38d57/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "9bb5bc7e32242104535585a9861058f6c7e5280188e6db1550bbf9b0d55380ff",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/a5c582addff0675b4467b1d87090d1372397e3a0dc705d4c054094455aaf8566/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "816a3c816836b8e012bb3c0c2a009d0d9e1248018ee63c714f02fd1b2e0fe4a9",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/82101b45ff4d69e4f644458cef243372b0075d80d5184e215acfd25fbeebce1b/checkpoint.pt"
+    },
+    {
+      "world_model_setting_sha256": "9dcd43130c3adb80365d602925361144e2263930e85857c7e707fa2a9b099d90",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/79805fd0cd8d37c6bdbfa128f8c073f311a1bc4bb78b44ba2a177a6ee1278cbb/checkpoint.pt"
+    }
+  ],
+  "benchmark": "mechanism_grid",
+  "complete_saved_auxiliary_required": false,
+  "interpretation": "eval-mode exact original consumed batches;not online training curve or unseen split",
+  "release_binding": {
+    "original_registration_SHA": "cd0476a306f20f82575c9fa93e98655400712bb47b79d7932792f2001440334e",
+    "original_registration": "data/experiment_result/execution_inputs/runtime/probe_cd0476a306f20f82.json",
+    "relocation_only": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "seen-training-query-loss-v1",
+  "sampler": "canonical_consumed_batches_v1",
+  "prefix_steps": "checkpoint_endpoint",
+  "parent_dataset_sha256": "921dc0652d6807d3cc9c26074b932546b2a52f6ebbef29627e22360a3ae11235",
+  "context_counts": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "evaluation_seed": 2026093100,
+  "allowed_batches_per_K": [
+    2,
+    128
+  ],
+  "allowed_models": [
+    {
+      "world_model_setting_sha256": "892c198e8d79a88ce065699b8c2be0e9593b1a19126a2cc9dc0e9853f2e50b6a",
+      "seed": 2026092880,
+      "checkpoint": "data/final_data/checkpoints/world_models/8eceb33748327ee4ea056f10e8cb885b799650b2a268dd1d0bfaabf5b84821ce/producers/370d7ce5cc7ef6c15c0671908dcd0bbd4e68181a98741d9586d84722a1229a28/checkpoint.pt"
+    }
+  ],
+  "benchmark": "keydoor",
+  "complete_saved_auxiliary_required": true,
+  "interpretation": "eval-mode exact original consumed batches;not online training curve or unseen split",
+  "classification": "Retrospective consumed-query evaluation of reinstated strict-training-minimum KD1e13WM;no newtraining",
+  "release_binding": {
+    "original_registration_SHA": "290002003c497dbaa1292ebce24b97fdc056b7f9b58a811145c409788d96ad1c",
+    "original_registration": "data/experiment_result/execution_inputs/runtime/probe_290002003c497dba.json",
+    "relocation_only": true
+  }
+}

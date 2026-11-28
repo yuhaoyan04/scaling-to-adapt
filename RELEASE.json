@@ -1,0 +1,1189 @@
+{
+  "schema": "wm-icl-source-paper-publication-v1",
+  "distribution": "source-and-recipes",
+  "date": "2026-11-28",
+  "scope": "Implementation, frozen experiment configurations, replay metadata and method diagram",
+  "omitted_local_prefixes": [
+    "data/final_data",
+    "data/experiment_result/sources",
+    "data/experiment_result/execution_inputs/originals",
+    "data/experiment_result/execution_inputs/prior_measurements",
+    "data/experiment_result/execution_inputs/strict_loss",
+    "data/experiment_result/figures",
+    "data/experiment_result/tables"
+  ],
+  "files": {
+    ".gitattributes": {
+      "sha256": "92fbca8bb13c23d37e9b85eccf26ba3058936f6fa38e172ecf73b13f7a68b635",
+      "bytes": 151
+    },
+    ".gitignore": {
+      "sha256": "049a537a4a5116ba8e6f7b3c5511691170b7d37b7a5ef1f6984a02895a212996",
+      "bytes": 146
+    },
+    "CITATION.cff": {
+      "sha256": "e79179e7007bed556742b0397d4da0e845a83132d1930fa42dc1c89e5ffb1f30",
+      "bytes": 481
+    },
+    "README.md": {
+      "sha256": "1697bdb1a0d41a3ec28b08ce52d6d2160fbdcc0f7f33fe49049462abf9fffaba",
+      "bytes": 3313
+    },
+    "assets/method.png": {
+      "sha256": "42eaeb9e104ab534926fb9fc3fbdce519ef87f94483f811afa273407ccef2cde",
+      "bytes": 303069
+    },
+    "data/experiment_result/execution_inputs/runtime/probe_290002003c497dba.json": {
+      "sha256": "a3a83c55b63a00142788a89522c706b075adbec17a3e2877a64715d64aa0e528",
+      "bytes": 1367
+    },
+    "data/experiment_result/execution_inputs/runtime/probe_729bcc7a9c249589.json": {
+      "sha256": "2d5b61c81e016d0202489dbd6f2d2697934097048e6de9b26f8c5c2be3612ae6",
+      "bytes": 2600
+    },
+    "data/experiment_result/execution_inputs/runtime/probe_b36416d495491da8.json": {
+      "sha256": "739084b7dd2f6725c9e24e5ae63083125c6e66eba9108b143e3bcc458ce5f8b8",
+      "bytes": 5202
+    },
+    "data/experiment_result/execution_inputs/runtime/probe_cd0476a306f20f82.json": {
+      "sha256": "3cc5412583df1f4ee8d7f77ba7c4ce9a6a7c003643d1f3f899160e52a5058355",
+      "bytes": 7160
+    },
+    "data/experiment_result/execution_inputs/runtime/registration_8a1a2d79aec2da78.json": {
+      "sha256": "33a1ddd799ea9f42059338b4d4eeacdf7e5c457b4fe579e60d39eb386bc7475a",
+      "bytes": 109166
+    },
+    "data/experiment_result/execution_inputs/runtime/registration_abc778741513d76a.json": {
+      "sha256": "b35a9cbfeb5300ffec65ae1cb909bb7736c63dbbcaf2815a936aca166bb6387c",
+      "bytes": 205359
+    },
+    "data/experiment_result/execution_inputs/runtime/registration_bd73e6c7af6ae02c.json": {
+      "sha256": "1d67f2369cdda0f6367bf7fa0f87cd5019dca7d5466ced2afd396d7d6173640c",
+      "bytes": 242422
+    },
+    "data/experiment_result/execution_inputs/runtime/registration_c4d3290105e030c3.json": {
+      "sha256": "b0d9250c8eb27af57f9d5eb729c98de8439ce2584d935f876b2433ffe5396ecf",
+      "bytes": 205359
+    },
+    "data/experiment_result/execution_inputs/runtime/registration_efa4b7f233ac7627.json": {
+      "sha256": "0757faf9bb0ddf6acf59e87913746af72cc97408cd0f28bf41d1448f14963c4d",
+      "bytes": 242422
+    },
+    "data/experiment_result/protocols/INDEX.json.gz": {
+      "sha256": "f20dbab92f6a33e49066dbdd97d0c56eea4fb31a69ecdb04332dc20a050addba",
+      "bytes": 2489882
+    },
+    "data/experiment_result/protocols/recipe_002f7e96ff89f5cf.json.gz": {
+      "sha256": "5a5c4a9c96b33ce64d1070af67672f0474c93190fe4248a7f852ce2949425c45",
+      "bytes": 59665
+    },
+    "data/experiment_result/protocols/recipe_00929e0f7ccd3607.json.gz": {
+      "sha256": "034f94fbc9115c78e98234149fd23603ed3ac0a6d18ee7f23cd79a521a8d3744",
+      "bytes": 80196
+    },
+    "data/experiment_result/protocols/recipe_022b640657505217.json.gz": {
+      "sha256": "af63d9100fbcc90d2ead27628bf6c9acfc6257cc7408564275c0877df8617c9f",
+      "bytes": 83918
+    },
+    "data/experiment_result/protocols/recipe_024ca3a19cf93879.json.gz": {
+      "sha256": "08b3e59bb5b859a1c5627964f02e71d36b03c59bc378cf0ec75033f4539c6372",
+      "bytes": 80222
+    },
+    "data/experiment_result/protocols/recipe_03e438144f903aa7.json.gz": {
+      "sha256": "5cd1bcc205d27a6efbc6a383d11d705d262b6dbf6950bca16e1b6187025a6480",
+      "bytes": 80459
+    },
+    "data/experiment_result/protocols/recipe_051d55a72aa1fdae.json.gz": {
+      "sha256": "3243747096c95aff77217ef51ed25ce151a2efdd3fc7f337b876518ae454cd03",
+      "bytes": 80510
+    },
+    "data/experiment_result/protocols/recipe_0611d2ab4ecfd8e7.json.gz": {
+      "sha256": "f210f516ae112bf15a319d30994e269c9c4c2f8e039a1ebb08d1790095dabc55",
+      "bytes": 80389
+    },
+    "data/experiment_result/protocols/recipe_061b96a2cdbbbecc.json.gz": {
+      "sha256": "df15bf16ee4c8fb28e4983f9b573a9cd6af7e0828301f8fa6289b1b735ff5269",
+      "bytes": 80492
+    },
+    "data/experiment_result/protocols/recipe_08b703bf4426de3e.json.gz": {
+      "sha256": "08bcc432665d320c9b58e25d0a48675e93ff9bb28c1d8dae929291f0b09b61a9",
+      "bytes": 80429
+    },
+    "data/experiment_result/protocols/recipe_08e7ac9fd7312459.json.gz": {
+      "sha256": "1275c82533aaf6505f0e280685c8e41f012c8b784efdb1b4f6e43826b755ce72",
+      "bytes": 59781
+    },
+    "data/experiment_result/protocols/recipe_0a2c10cdf24b054c.json.gz": {
+      "sha256": "4fc78e98481b025010278cf0aaba3a05f671e80bf731e815828ea4c71fc971cb",
+      "bytes": 58757
+    },
+    "data/experiment_result/protocols/recipe_0b8f7ebff6dc5315.json.gz": {
+      "sha256": "96200b44e3845c76ec3108681f33fcb23f4e9774e80ddf55c925226319c6d541",
+      "bytes": 59803
+    },
+    "data/experiment_result/protocols/recipe_0c1e3b2b6399b4b0.json.gz": {
+      "sha256": "8bd0cc6a89c638bdd02b86d5615dc4025d7163e8d42513a69699ac0f6d5e338d",
+      "bytes": 58731
+    },
+    "data/experiment_result/protocols/recipe_0d2fd9f6507fc5ce.json.gz": {
+      "sha256": "a5b29c16542c8ad6d26182226d2a7fde5cb2939082dded5fd05373a792ed0eb4",
+      "bytes": 84518
+    },
+    "data/experiment_result/protocols/recipe_0d64655da35030e2.json.gz": {
+      "sha256": "450a4cf4b33becb275c1100037cb6b108f2bf1830dd30bbbf844803f069bf897",
+      "bytes": 58712
+    },
+    "data/experiment_result/protocols/recipe_10b666696675c93c.json.gz": {
+      "sha256": "95042496452dfedb00b3b1b4e744799404b96bb917797e73e5e665ff705c4901",
+      "bytes": 60294
+    },
+    "data/experiment_result/protocols/recipe_130a21f53dbf299e.json.gz": {
+      "sha256": "59858ffdad9dda5cb5e0a226e45c90f77544ca8fb24ec63fcb7471bf648e4a29",
+      "bytes": 60308
+    },
+    "data/experiment_result/protocols/recipe_13aa68328c0be8b2.json.gz": {
+      "sha256": "e992816c1740d5da15271cf7e146387ba7a756b5ebcc0e1797cc3dba8c7a1058",
+      "bytes": 80426
+    },
+    "data/experiment_result/protocols/recipe_143c2ba71dee1077.json.gz": {
+      "sha256": "b975acb1d342ce066a4d5028fa88b263bce9cabea36c08921828ebac46dc6a24",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_155466b0f1bbd9f6.json.gz": {
+      "sha256": "e0ae2e60dcae74d646f8d1c87fb4e6dea650ac2285ce72a2097df00bd314ba34",
+      "bytes": 80230
+    },
+    "data/experiment_result/protocols/recipe_16217e9e95f2f7ab.json.gz": {
+      "sha256": "595aa0b6757f2438e4db8feb1b7f8440545f24e3fcf88c82173845af2be0b0c6",
+      "bytes": 80632
+    },
+    "data/experiment_result/protocols/recipe_162c36b2cb1196f1.json.gz": {
+      "sha256": "7836c5402a325d6ae51b0f72e89fd522db9ca5c409c92e6f0df280bb64b2137a",
+      "bytes": 84438
+    },
+    "data/experiment_result/protocols/recipe_1677553038903d6b.json.gz": {
+      "sha256": "07ee0e8fd2cfcbe1444588db556a9a9768791db3f971ad232c6d883fade34e01",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_1692f7509b3b813f.json.gz": {
+      "sha256": "4ed53a38b928e942641a9b5319ea0d32400edba328ff7da146734d84f85339b4",
+      "bytes": 58722
+    },
+    "data/experiment_result/protocols/recipe_170575a7bc52fbe5.json.gz": {
+      "sha256": "010be137f728026e468635b427fa2556a8fa629d10c4b25234e9d74a5a7ed20c",
+      "bytes": 80425
+    },
+    "data/experiment_result/protocols/recipe_17471c67c3c40dfa.json.gz": {
+      "sha256": "aa2e769a3111f1c575decfc1c8783922f97cf07cbb5bf72dede245e4dfde3529",
+      "bytes": 84502
+    },
+    "data/experiment_result/protocols/recipe_187f7542d3d86573.json.gz": {
+      "sha256": "64f0043354a749098f79cbee0357d8e945d05c3ec70ad2f499035eb632d2c70b",
+      "bytes": 80216
+    },
+    "data/experiment_result/protocols/recipe_18b04fb70c0c9b87.json.gz": {
+      "sha256": "34aea238cb451d5345953cb4e532c85db0e42049ca16e0bc419171cf70ac6074",
+      "bytes": 58722
+    },
+    "data/experiment_result/protocols/recipe_18f2d115dfe3564a.json.gz": {
+      "sha256": "a2ac478ec1e14856cf1b88041daf239734804de4a5bdeefd562b6b196b9d854d",
+      "bytes": 80273
+    },
+    "data/experiment_result/protocols/recipe_1b850efe3ee5697c.json.gz": {
+      "sha256": "a1e5c7e25561fb4d63aaf33503e82b6e164f5e02248d76789d3ee7d8f3ebb2b7",
+      "bytes": 59730
+    },
+    "data/experiment_result/protocols/recipe_1c23d5b94c5f2d8e.json.gz": {
+      "sha256": "e802c0ba1ea90318caa1f1b57a05fba4643757c818444bc86f304afc1d2410f5",
+      "bytes": 80362
+    },
+    "data/experiment_result/protocols/recipe_1c39a9822531cbcb.json.gz": {
+      "sha256": "2fd050ac96de3db14cde7c0b811e93bf57a0846cbb0744ce590c7c9fd22cc765",
+      "bytes": 80506
+    },
+    "data/experiment_result/protocols/recipe_1d8e984e76f5ca4b.json.gz": {
+      "sha256": "b74ea879054d0991e122e09f7c99edc246e7247c62c82c43a4756c8bcd55ac59",
+      "bytes": 80222
+    },
+    "data/experiment_result/protocols/recipe_1da00cb4a82e4f74.json.gz": {
+      "sha256": "868ac8b9a2e62cdadc94f057a46b4314e1671c704279f2b9e8db422411b286e4",
+      "bytes": 80228
+    },
+    "data/experiment_result/protocols/recipe_1e73d74d07bc6555.json.gz": {
+      "sha256": "431297efcb5327db53ee9a413666bf1532241c4915d51ce64e1cb6265e3ecb55",
+      "bytes": 80429
+    },
+    "data/experiment_result/protocols/recipe_1ed0bbae59e2dc35.json.gz": {
+      "sha256": "99df65dc575d850252e9f27b738b5251fe57b70210681471aa7829847635cd86",
+      "bytes": 58711
+    },
+    "data/experiment_result/protocols/recipe_2100162ca6b19e05.json.gz": {
+      "sha256": "2303c6d2f2e2cf3a847f95bfc66c22f52ec79183809543e88a777079bc064334",
+      "bytes": 80223
+    },
+    "data/experiment_result/protocols/recipe_213f2dac752a8866.json.gz": {
+      "sha256": "e8300f1717c0daac46a28fc27d394d2af925354caea75b95c6116341e13bf424",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_214899052bc05c03.json.gz": {
+      "sha256": "a799c436537b770dddb0357f12023e2524f14af7d9e7bbc11b9f2d748ed8813d",
+      "bytes": 80299
+    },
+    "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json.gz": {
+      "sha256": "8ca3025ed17666338f640f3efca6a998f9845b211bde12bee3e22f11b3223147",
+      "bytes": 80541
+    },
+    "data/experiment_result/protocols/recipe_22f6ad3d075320a8.json.gz": {
+      "sha256": "f17e861f37fcf61b7acc05248d0a26c01279e26c2d62a2c99ad35040f172051e",
+      "bytes": 80317
+    },
+    "data/experiment_result/protocols/recipe_23ca4852d869ba99.json.gz": {
+      "sha256": "6cf2a72a88afb7002df7a6491a49473d2f1c1ef8498a1427f26d2327125df13f",
+      "bytes": 59795
+    },
+    "data/experiment_result/protocols/recipe_24cec085e44e17f4.json.gz": {
+      "sha256": "6569b485c9e557be31beeaf28d48d47cbb1702d019bc5ec03351d338dff2324c",
+      "bytes": 95555
+    },
+    "data/experiment_result/protocols/recipe_2804d6531524108e.json.gz": {
+      "sha256": "d3dcd85f831607d95e4ece4c853f886d68bdc21a5b1be09da88bc7ba2c1b24e1",
+      "bytes": 95586
+    },
+    "data/experiment_result/protocols/recipe_28ce881576c3545d.json.gz": {
+      "sha256": "7f6877168f82e9ae7fb14dc542d3828d6eb7f3f29cd325f809b0b7f605bcf578",
+      "bytes": 82228
+    },
+    "data/experiment_result/protocols/recipe_299e1591b5c88b08.json.gz": {
+      "sha256": "79c8f76e1322a5179c23e30cd7a904ce31e3bdcd5073ef1de82af44e80852cd4",
+      "bytes": 80504
+    },
+    "data/experiment_result/protocols/recipe_2d0c91866f6a1b4c.json.gz": {
+      "sha256": "0337b62f30f68bd3c9b392d084130ec287b539198c64e973bc23bae6c1326cd0",
+      "bytes": 95661
+    },
+    "data/experiment_result/protocols/recipe_2d9aae097f010faf.json.gz": {
+      "sha256": "a3963fd94abc3a78891ea05a70999c9f5d2d6081795151e8f7773cb396f1cb8c",
+      "bytes": 80522
+    },
+    "data/experiment_result/protocols/recipe_2e25f20b6097b784.json.gz": {
+      "sha256": "3a5c5b1f632a9aaf7eddb50c0e4b4601c20472ef2d8ae917b1bc442b5e4225ad",
+      "bytes": 80502
+    },
+    "data/experiment_result/protocols/recipe_2e481865e3d5c2f8.json.gz": {
+      "sha256": "dfddb6e5e9a9b0eaeaa5a1bc6a8db70003561b84ccd7eed858043d6a20bb99d7",
+      "bytes": 80550
+    },
+    "data/experiment_result/protocols/recipe_2fa72b8a45ab6579.json.gz": {
+      "sha256": "7451d9c476c57ea2e1d23233bd6580fb2d8294d40cf31bde689c3aedbe12799b",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_30f8280121de20aa.json.gz": {
+      "sha256": "5b5c1c5d0e9f39411d9b6bec1296d2989c7faee754200b56c0bdcbdfa4360e44",
+      "bytes": 80339
+    },
+    "data/experiment_result/protocols/recipe_31e835cbc7b7cc0c.json.gz": {
+      "sha256": "ece927705228d68b07a0c88200d42dde88d366aeecde9ada1962c63a789cc50d",
+      "bytes": 80303
+    },
+    "data/experiment_result/protocols/recipe_322ac7d8f9211abe.json.gz": {
+      "sha256": "046e79037556d28a38fcd0e13377303e73b79cec7cfc62e424e0c740a624dc37",
+      "bytes": 59675
+    },
+    "data/experiment_result/protocols/recipe_32a4f028ed8157c7.json.gz": {
+      "sha256": "58e757d132bdf398ad961533c14b8def3612a067eed9b1e8c489b225d138648a",
+      "bytes": 61361
+    },
+    "data/experiment_result/protocols/recipe_34214cb3761ca824.json.gz": {
+      "sha256": "8e67b934615eb7a14713b7dadc35769885da98776e3c3079fa7f8dc8be741ffa",
+      "bytes": 80372
+    },
+    "data/experiment_result/protocols/recipe_34795f14c2c4f484.json.gz": {
+      "sha256": "d3c7e86487f81168641a1d1a81699053be6b40b2aca51f09e897f9eb52991d8d",
+      "bytes": 80232
+    },
+    "data/experiment_result/protocols/recipe_3580f39960628fe5.json.gz": {
+      "sha256": "fcb10617fcd2afbee9e696796dbc331b09b50061850285c9cc4ffc5784f8f301",
+      "bytes": 80432
+    },
+    "data/experiment_result/protocols/recipe_36d3e9cde2539ef2.json.gz": {
+      "sha256": "73d47f2c809d74049e16eae39637ef4c10d0cec239021274577a3352feb10963",
+      "bytes": 84432
+    },
+    "data/experiment_result/protocols/recipe_3758966f9d47b18d.json.gz": {
+      "sha256": "23484cc8f3e123a49ba2a88a3a30591fcc48d2be7843a9333c3d74cf940c26fc",
+      "bytes": 59680
+    },
+    "data/experiment_result/protocols/recipe_375ae4037ba7c4df.json.gz": {
+      "sha256": "f1b3cdd455008fc0552abff6cd33d1351a52302abf8d36717a685af808fa5df3",
+      "bytes": 80438
+    },
+    "data/experiment_result/protocols/recipe_375c8b6211de1d58.json.gz": {
+      "sha256": "5e511346e7fc570248d70a42cd363f4c7a83f83c6864805b10e129ad622c358a",
+      "bytes": 81245
+    },
+    "data/experiment_result/protocols/recipe_38bd3a75b9199f29.json.gz": {
+      "sha256": "4e8f4cde3205e4518a719747599dbcbec8d3a417dd140268bceafdc90a8a7395",
+      "bytes": 80489
+    },
+    "data/experiment_result/protocols/recipe_39335669bcc37390.json.gz": {
+      "sha256": "94fe42c1bd087ebd7e332c7087993b1366101556098d33170be0288723b76960",
+      "bytes": 80520
+    },
+    "data/experiment_result/protocols/recipe_397dc5a18510cb54.json.gz": {
+      "sha256": "1af6b8cc4d60c9bc0028f38db7265a62f7752ec27055612450dffa75756e4a6f",
+      "bytes": 58798
+    },
+    "data/experiment_result/protocols/recipe_3becd1cddbd495aa.json.gz": {
+      "sha256": "e974a228c4d627ce3990bcac3b9fd44edab4224617c3b3e9b433e7602d5f0932",
+      "bytes": 80472
+    },
+    "data/experiment_result/protocols/recipe_3f1ef3bd92a8e474.json.gz": {
+      "sha256": "3cae05a4ac2cc6dfda9b80e21fac653ea41a99808e3c2ad133f737ba331138bb",
+      "bytes": 80512
+    },
+    "data/experiment_result/protocols/recipe_4094625490a25e3c.json.gz": {
+      "sha256": "dcb66db4d7f3f5fd8d68a0d2f9dfc7ef2eea5545682985df7e263cd7ac75b8f8",
+      "bytes": 80410
+    },
+    "data/experiment_result/protocols/recipe_40cf35351dce117e.json.gz": {
+      "sha256": "a33e17bef4f642880a5d59c2ee7cbf0d7f515985044cf61e8c8a0450deb09e18",
+      "bytes": 80421
+    },
+    "data/experiment_result/protocols/recipe_421e41c2db2792e8.json.gz": {
+      "sha256": "dcf3d093450a124509b8af6fbf239806d9adb404d7499e67c9173ea21348217b",
+      "bytes": 80233
+    },
+    "data/experiment_result/protocols/recipe_441d2bd3731daa40.json.gz": {
+      "sha256": "98a7fdf8c28efd14ae2db3f7b5921541d05cd97782f21e788c87a8171d24e92b",
+      "bytes": 80222
+    },
+    "data/experiment_result/protocols/recipe_44a278c57e62a88f.json.gz": {
+      "sha256": "a78e75cceabd7f7dd5a0d8c96458f2f7e7a66bb2c374163ee8157b0e4a6604e2",
+      "bytes": 80235
+    },
+    "data/experiment_result/protocols/recipe_44d4cbe8d88c4b57.json.gz": {
+      "sha256": "3827f60c96689fd05ca202b7abbd46b19e7cbb2b18baeea7edba39baf8c26129",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_45f81c59756464fc.json.gz": {
+      "sha256": "8bd4b59af2601b79e7f97bf436e605dc400a57fa1f6291c7d777fb8e133b73d6",
+      "bytes": 95647
+    },
+    "data/experiment_result/protocols/recipe_4718ff8f3a0caac6.json.gz": {
+      "sha256": "39c3f4e23884813636ae06f52148ed964ec2a12378f64a25553e172d04cbf50a",
+      "bytes": 81911
+    },
+    "data/experiment_result/protocols/recipe_490bde42d245dc58.json.gz": {
+      "sha256": "ead3116a216639f643c36aa52ddd7fe3874127332b1e15dff95209007a7cf294",
+      "bytes": 80454
+    },
+    "data/experiment_result/protocols/recipe_4a7620919f0510e3.json.gz": {
+      "sha256": "3a531b6627d128aeb2487211f5e5d9fb795cc3b16b0d252ae590ec3704bfbf5b",
+      "bytes": 80611
+    },
+    "data/experiment_result/protocols/recipe_4b5a8144f705350d.json.gz": {
+      "sha256": "2be8d279b3ee24b116c46a1963b6b8911c1727de575525384f5d9ad0680ffc3f",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_4b90df421afabb1b.json.gz": {
+      "sha256": "542f2fb5b1caaf5c139b87ad36971108b6ec0d9cedae456cf7196372dc19a972",
+      "bytes": 95570
+    },
+    "data/experiment_result/protocols/recipe_4d00494ba48fca8c.json.gz": {
+      "sha256": "0126bcb7bbd3914a319a0f67c2bbbf758d6d1555b2f8bd358bb16c3501d33a2c",
+      "bytes": 80333
+    },
+    "data/experiment_result/protocols/recipe_4d9f72c0d4e34bed.json.gz": {
+      "sha256": "92018d0a35153be243c572b1279b3d62ea48054744d41b9b05c949dd30c889c1",
+      "bytes": 84519
+    },
+    "data/experiment_result/protocols/recipe_4ddc5b40ef6d4e48.json.gz": {
+      "sha256": "bacfd49b0f81559c08e50ec29f2220bf4bfa44c21c8766936a7a47405e43817d",
+      "bytes": 80429
+    },
+    "data/experiment_result/protocols/recipe_504be5134081a1c4.json.gz": {
+      "sha256": "a01533577742c3ca7ad35f1fa9d863a76d1e723d4566a8ce1a969d51e6558572",
+      "bytes": 59680
+    },
+    "data/experiment_result/protocols/recipe_505f9727451fea5c.json.gz": {
+      "sha256": "c9623b4f21aabb004378904569fbf1bcc87d7e01fdcc867607a0a1ecaeb3055a",
+      "bytes": 58762
+    },
+    "data/experiment_result/protocols/recipe_5136f2e18e842670.json.gz": {
+      "sha256": "a5e39e631ec60e7ffb3652b28b7d46c31a008b69084ea54af2024c3e00ed0866",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_51e6d4cee5f4413d.json.gz": {
+      "sha256": "ad2b4dc5a82a31eb2b33bd524af4bd0209a996377a0b6e9193a6587077991dc7",
+      "bytes": 58881
+    },
+    "data/experiment_result/protocols/recipe_528410155b6b0805.json.gz": {
+      "sha256": "c4686a5400c9c5000595e9b7ec3e56b96c0199ecb85e0eff4d3efd17f4c825f8",
+      "bytes": 80421
+    },
+    "data/experiment_result/protocols/recipe_5316448fd01c1a2b.json.gz": {
+      "sha256": "474be27cfd09e07347ba8d23070d814f5c71b1a2247788ef4aa0bc9170fd2798",
+      "bytes": 82741
+    },
+    "data/experiment_result/protocols/recipe_54c3a12a37652e2e.json.gz": {
+      "sha256": "54ff821ca9ccfa7ddb31e8a6ff16079990400d141e2da431f4a19ce1ef58868e",
+      "bytes": 59659
+    },
+    "data/experiment_result/protocols/recipe_57cb6f011746d8cf.json.gz": {
+      "sha256": "2861d28ca9dfd3720f01676d8733fcb63cd31d8cc5159bb410f4c77ce8b27d51",
+      "bytes": 58730
+    },
+    "data/experiment_result/protocols/recipe_5801a0a01da370ad.json.gz": {
+      "sha256": "fdfcfc885061f78cc9439259b7b3e0d1d11c7a6ffb7fae64f370ea9a752a955c",
+      "bytes": 59783
+    },
+    "data/experiment_result/protocols/recipe_599e6d0ccff28ef1.json.gz": {
+      "sha256": "97098af02415e37af79da81f3cded4f250dc2cf7aeda43d05c776a264eeb9b42",
+      "bytes": 80431
+    },
+    "data/experiment_result/protocols/recipe_5b865b938615b3eb.json.gz": {
+      "sha256": "f315b608ee619ed6e5b01857cc27eee47ef9f2f0833ad07d8f650cac04c78081",
+      "bytes": 58714
+    },
+    "data/experiment_result/protocols/recipe_5de9b89dd821f479.json.gz": {
+      "sha256": "34dd05bdd191dcbc1720129274d61e8c3ff85548a0de0d35cad9662b99195f8a",
+      "bytes": 84512
+    },
+    "data/experiment_result/protocols/recipe_5ef0eb8bf0c74228.json.gz": {
+      "sha256": "1b120ea203454a5225f5a02567356e7a1abe9679dbd4d6e76531bb2ffb241535",
+      "bytes": 80316
+    },
+    "data/experiment_result/protocols/recipe_5f38ec2a9fb37115.json.gz": {
+      "sha256": "b728283a2f18d1b68d9eaa44d065633c37601031c483601123e405fbf42d2d68",
+      "bytes": 84447
+    },
+    "data/experiment_result/protocols/recipe_60329b979e4a1189.json.gz": {
+      "sha256": "b445d72cc9c14d6301020a5c7021f9a07cfd0adc9eca6efeb3273e95b157ac11",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_605acb247d1f5e56.json.gz": {
+      "sha256": "6a801f6e994669874118bdafc0b5334a504a1cadf134a7afa59bdad55ebd0c0d",
+      "bytes": 80943
+    },
+    "data/experiment_result/protocols/recipe_642d0c889b4e1548.json.gz": {
+      "sha256": "43a3cdd1a55bd7277c6f7ba03f5b6fa23f4dede5f787b6345d38c3daa8c03787",
+      "bytes": 61251
+    },
+    "data/experiment_result/protocols/recipe_64a939a7e9f81af7.json.gz": {
+      "sha256": "0b9a3bceaa74f56ac9e8e7f360731df77342a8e35dbc297013e146809a18ddf0",
+      "bytes": 58725
+    },
+    "data/experiment_result/protocols/recipe_6573eb47764906f1.json.gz": {
+      "sha256": "f8a0423459814967d27a6c878b3e99c089fbc16a93cefe67d445c32a09ca7257",
+      "bytes": 58724
+    },
+    "data/experiment_result/protocols/recipe_6730d89e61502624.json.gz": {
+      "sha256": "7bb4ec30a8e6c4928715a2a53339bcfa0ebc6235fafe9b97b03ce46d47245612",
+      "bytes": 58743
+    },
+    "data/experiment_result/protocols/recipe_688351f00c1cddd7.json.gz": {
+      "sha256": "203831c959765bcb986249a4065fd51fa25b8c5086a18c5344f8a629bdec482c",
+      "bytes": 80424
+    },
+    "data/experiment_result/protocols/recipe_694539f43627b42f.json.gz": {
+      "sha256": "f16b7f23cbcc82c357020db631b3916cc85c5469653f5049b188e8d429c1c677",
+      "bytes": 80231
+    },
+    "data/experiment_result/protocols/recipe_694fd99608e8dfff.json.gz": {
+      "sha256": "86a119a8dc920ef030fb6f29cbd3574f877785eef47f9d0a5ba9a755339af0f5",
+      "bytes": 69311
+    },
+    "data/experiment_result/protocols/recipe_6ae63311a6cfca7c.json.gz": {
+      "sha256": "5ba70c0ee7ab97cb7c13b692fadfd6f5e24636fab22934bf64ef4377537eeb96",
+      "bytes": 80557
+    },
+    "data/experiment_result/protocols/recipe_6b58d8456bec4281.json.gz": {
+      "sha256": "4f406142f3d32617d16a6b0aa54aa4e0b71ffdd4690eb984b620c84d283cc604",
+      "bytes": 80516
+    },
+    "data/experiment_result/protocols/recipe_6e14a24c87245291.json.gz": {
+      "sha256": "aae159b9c276fb93088d66b9733a74f61a90ee64982907db2905840e83d2ff21",
+      "bytes": 80303
+    },
+    "data/experiment_result/protocols/recipe_6ed8304071f431e1.json.gz": {
+      "sha256": "e3328a5fbe5c77cb63f02637bf6e61eb47f687b4f31f5111f15cddbd64b92c30",
+      "bytes": 59795
+    },
+    "data/experiment_result/protocols/recipe_6f04ca0992a54aa7.json.gz": {
+      "sha256": "3c9bf24ff653d399763f118b777b1adb2f73593f6b81ec84900cecc010b7dd66",
+      "bytes": 80328
+    },
+    "data/experiment_result/protocols/recipe_7056b03e1442707f.json.gz": {
+      "sha256": "0b973d05dbc84a4a67cf1746952e31b4563bc64633530e67fbe457013bcb90b5",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_70f046666e0cc660.json.gz": {
+      "sha256": "45c84d68be5cc31042e940d401ce83d0de9e67cd7b49fd6637f040ee5de19a7b",
+      "bytes": 82607
+    },
+    "data/experiment_result/protocols/recipe_7159fa5dce49ba70.json.gz": {
+      "sha256": "e0872f11c7f37f69b1a81b025c1fd3f81eb60cd5982ce4bda88e0ad3da105266",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_71bf22360a6e7898.json.gz": {
+      "sha256": "01c6c40d4bd8c983536f5936ea1e2091a7d133cc780b5f92bd1f766d3d78cc55",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_727f0cf637115f5a.json.gz": {
+      "sha256": "db76758b5b3ec5cb0743bb711f5ea7fded858540b05d481e5733b46a46657b91",
+      "bytes": 80510
+    },
+    "data/experiment_result/protocols/recipe_738c7387e72ba8be.json.gz": {
+      "sha256": "1f8b0595658e9cc15c991b6319b666f6bb1b90fb583d2eeb217e7ba7931c0b4b",
+      "bytes": 80410
+    },
+    "data/experiment_result/protocols/recipe_7450538e0bc50fc4.json.gz": {
+      "sha256": "150a687b8a167a9324281f2e8c16014c943444c96168118ac5c0c5a62fe550e9",
+      "bytes": 80516
+    },
+    "data/experiment_result/protocols/recipe_76425225d9eba56d.json.gz": {
+      "sha256": "b91ce514be1f43a391224b8af35284e1fd7274a2a8dbd3baa323b3ec87092b04",
+      "bytes": 80219
+    },
+    "data/experiment_result/protocols/recipe_76a5db982b993dbf.json.gz": {
+      "sha256": "dcd1227a3de20fb6d157b14f0d4f267be2c12b675589f8503757255e1df9c455",
+      "bytes": 80416
+    },
+    "data/experiment_result/protocols/recipe_7869c083dc23739e.json.gz": {
+      "sha256": "986d6bb354ac94e0f03ee87d6159dc25a2fae687340d8b3796d3fb941f2852a6",
+      "bytes": 59665
+    },
+    "data/experiment_result/protocols/recipe_789c367bfa402ccc.json.gz": {
+      "sha256": "88f9011a530e21680fb9cd1604b2513c7cd7213dd40892a457d779ead3cfae5a",
+      "bytes": 80332
+    },
+    "data/experiment_result/protocols/recipe_7981d6cf34865b7a.json.gz": {
+      "sha256": "aad3d2a0ce836041c4b97b9115c0d9eca6a18a6fbce4c878846e3f4787806335",
+      "bytes": 80422
+    },
+    "data/experiment_result/protocols/recipe_7b088dd95754ae54.json.gz": {
+      "sha256": "dd291b875b95764fc144b658f710ac7adb214b85e8c836ac0591a48234442157",
+      "bytes": 80347
+    },
+    "data/experiment_result/protocols/recipe_7bc19d7ea84be0af.json.gz": {
+      "sha256": "3cd02e256f58dde78243296853da0ad5ca3ae666b238c5acec7d6069815a8956",
+      "bytes": 80218
+    },
+    "data/experiment_result/protocols/recipe_7c33b2b354b35a6f.json.gz": {
+      "sha256": "f765ff2e1295782ecdd7a816fe3e8cc0d052127b44dce20ed15fafc7c98a8de6",
+      "bytes": 80546
+    },
+    "data/experiment_result/protocols/recipe_7c72a02229a96457.json.gz": {
+      "sha256": "c4c08cf75ad76d41e367ef9e8c184186b61e3bdf10f96841469f90793b4a422c",
+      "bytes": 96409
+    },
+    "data/experiment_result/protocols/recipe_7cea4e9e1670ae21.json.gz": {
+      "sha256": "3e72fe3c6aa3ce13d14acf6194864862ba400ddd362d8f0be8e25e736756b4e5",
+      "bytes": 80427
+    },
+    "data/experiment_result/protocols/recipe_7da5c443ae987fec.json.gz": {
+      "sha256": "46f8568a01368966970e26a7566e57207918ee294db040fcb9556688bce41eff",
+      "bytes": 80230
+    },
+    "data/experiment_result/protocols/recipe_7eb9e82fffc1f4ef.json.gz": {
+      "sha256": "08cdc9bbb3550b896615ef56d54bd4542a9c2807a7801eebe140a6d265e72887",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_7ef9bbb6dc579bad.json.gz": {
+      "sha256": "8d6410a65d4abfbc08e3c2d13214311c3f63552173a435c54a63dabece15b8aa",
+      "bytes": 58731
+    },
+    "data/experiment_result/protocols/recipe_7f1a040c4cf5f76b.json.gz": {
+      "sha256": "d39ca2cc69e0c176c8606e988efaf6bff35a85a8294af62c69dfe1d6afcada98",
+      "bytes": 80273
+    },
+    "data/experiment_result/protocols/recipe_7ff9f58ffd6d00c8.json.gz": {
+      "sha256": "675f663cd8cbfa7dd371e1efb81f345b14ec28a376ecf2f47a7c3e9cd640cfb3",
+      "bytes": 80736
+    },
+    "data/experiment_result/protocols/recipe_80305dfe232b5d30.json.gz": {
+      "sha256": "096032338a057033b10bde49e87bb71757ccd922e22d6bb1f2dbec5b908b23dd",
+      "bytes": 95579
+    },
+    "data/experiment_result/protocols/recipe_826f07d9327aa073.json.gz": {
+      "sha256": "8394fb8563a6842efd6fa0092e9131a00336ad1091cf42d3c7d0070d2e3a7a23",
+      "bytes": 58713
+    },
+    "data/experiment_result/protocols/recipe_84dae38ffd1f85b2.json.gz": {
+      "sha256": "677b18fb869564b0c5b0db972a7f354968627a1cd18ca618549dfc092bc21aa9",
+      "bytes": 80540
+    },
+    "data/experiment_result/protocols/recipe_8644a8407a59534e.json.gz": {
+      "sha256": "181420968dae2782acc7a9111db3518049fad1107ba42897526d301c73add4d2",
+      "bytes": 80906
+    },
+    "data/experiment_result/protocols/recipe_88fab146f46b230a.json.gz": {
+      "sha256": "4720b79fd2e97e93fe06a4673e2697218bfdbf92d3412bdf871b153b28529488",
+      "bytes": 58731
+    },
+    "data/experiment_result/protocols/recipe_890cb2a9a3b898c2.json.gz": {
+      "sha256": "2459bc46910dce1e488328d91357c0bb63dc4f106b34c22289f1808461ce2330",
+      "bytes": 80467
+    },
+    "data/experiment_result/protocols/recipe_8ad36de333f8c3ca.json.gz": {
+      "sha256": "253298f36ec88b311397fdf6fb4e4e1a303b5bc790faf39b112d47e851a9efaa",
+      "bytes": 59782
+    },
+    "data/experiment_result/protocols/recipe_8c0ae48df6047bb2.json.gz": {
+      "sha256": "ae869fa6014410c63bc8021e7dd86e562782e6282b5f81038277ba84c5c86696",
+      "bytes": 58771
+    },
+    "data/experiment_result/protocols/recipe_8c7b5601cb767212.json.gz": {
+      "sha256": "08709f9eb194b7fdfef25a43720bc734f79ff186a801cb0406bbed6ecd2d0260",
+      "bytes": 80436
+    },
+    "data/experiment_result/protocols/recipe_8e724869f6dc3ec7.json.gz": {
+      "sha256": "1d084f11f9473a7f901f382d9e8b94e57b1fff3bd7b15a836d55f01e44a2d623",
+      "bytes": 60281
+    },
+    "data/experiment_result/protocols/recipe_8f05134ba7229124.json.gz": {
+      "sha256": "4decd6a7811ee954ccca0ef5feac4a5d24972f2ab240192e335acd42f32d2003",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_8f4c7c85a7312e59.json.gz": {
+      "sha256": "f544b64dedf78a24197715e0feeb52f907c8ae162d4fd94c1110f5caf28421b5",
+      "bytes": 59783
+    },
+    "data/experiment_result/protocols/recipe_91a21424cf97b40a.json.gz": {
+      "sha256": "a3bc53dbb5c85ec42792b287c5d86e5374b6e2a6d67fe00e5351225472eeb2f7",
+      "bytes": 95543
+    },
+    "data/experiment_result/protocols/recipe_91d75930010350a3.json.gz": {
+      "sha256": "b485463c8772c44278e9a24d1f95151a05cc5f112b9e13c07786e5241afe3123",
+      "bytes": 80615
+    },
+    "data/experiment_result/protocols/recipe_933fba065f01d969.json.gz": {
+      "sha256": "7fe4d0288132c2d09c5e367060fd985b92b52cd255bbd557a920411efd6eb0ca",
+      "bytes": 80431
+    },
+    "data/experiment_result/protocols/recipe_94994dfec9f06f9c.json.gz": {
+      "sha256": "a27a6621eeac84e2af6f3641f8a8163a7a2e77987ecad42eee867b0c3da2bdc2",
+      "bytes": 80455
+    },
+    "data/experiment_result/protocols/recipe_94c91c8eba1be22b.json.gz": {
+      "sha256": "c78a9995e53ff559f3b1c87958ca467b2ef3febf0ada5b4eb8936eaac86de3fc",
+      "bytes": 80222
+    },
+    "data/experiment_result/protocols/recipe_9793e75ad0e99621.json.gz": {
+      "sha256": "8b8a2830dfc00902e315767e39d954dda55da42a5ff0e1c0e5afabc1b6eab1be",
+      "bytes": 80336
+    },
+    "data/experiment_result/protocols/recipe_98b133c86fa659f3.json.gz": {
+      "sha256": "a2f3a1b973789d352ac83345c73f415ba5db0c2cfad18c0a691ae68e9e10075e",
+      "bytes": 80424
+    },
+    "data/experiment_result/protocols/recipe_9a9380986029058d.json.gz": {
+      "sha256": "ee0673f23a68b8730b4e9a58c4ee516a03eb269611a0a3ea5eef7faf17dffb83",
+      "bytes": 58722
+    },
+    "data/experiment_result/protocols/recipe_9db661a804cea61c.json.gz": {
+      "sha256": "2087266b45393be4f3680f1629f7c64cdf092470645645d0597fd13fd6eb5700",
+      "bytes": 59680
+    },
+    "data/experiment_result/protocols/recipe_a03ba0dcd2d6fb7f.json.gz": {
+      "sha256": "ae3bebc248606a7f7d35eae307d16e7c80a8308469973b14d2f8c20c773db3d0",
+      "bytes": 59795
+    },
+    "data/experiment_result/protocols/recipe_a106928e53b29973.json.gz": {
+      "sha256": "164e8e06cc91343e1158f9b558f2e8e7e72ee3a247b4672fede5311ff9948243",
+      "bytes": 59853
+    },
+    "data/experiment_result/protocols/recipe_a22bd5a9a8cc1d92.json.gz": {
+      "sha256": "6a1c79461e0b8d2349fb3eafd0d299eef5494b80a4e1c4335e46acb89e313e8e",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_a2d0e94f21272fc4.json.gz": {
+      "sha256": "9c26a567fda2a6c9d24fea29bdfd7f7996f076f9921138b36379d1ebbc1ef33c",
+      "bytes": 61252
+    },
+    "data/experiment_result/protocols/recipe_a2f21ec1486ade90.json.gz": {
+      "sha256": "12b8fa2c4f444181336cb8221405a7f20353b70d5df268cbc87b22ede5630379",
+      "bytes": 80220
+    },
+    "data/experiment_result/protocols/recipe_a2fcbd2c7ce6230c.json.gz": {
+      "sha256": "0c6ced15ea03f3d233c03e89520ddc928e85bc5835550f5aec1fc2c80cb9a4a8",
+      "bytes": 58731
+    },
+    "data/experiment_result/protocols/recipe_a328b277ce013ce1.json.gz": {
+      "sha256": "74b0b9cf65f70d81131e5cd4a9362ea17c644eebde0f227c39b9144f856ded68",
+      "bytes": 80272
+    },
+    "data/experiment_result/protocols/recipe_a3425b87ad69ffce.json.gz": {
+      "sha256": "f7c511fa3391bd02daa0fee16732559cc6a1de5b5becf7aa62d88234fcd51fc6",
+      "bytes": 80378
+    },
+    "data/experiment_result/protocols/recipe_a4a77366b29d2492.json.gz": {
+      "sha256": "0e0e74779a4a91a98d17deceef9de761936d9dfc6ad484ccd85364611d844b61",
+      "bytes": 59679
+    },
+    "data/experiment_result/protocols/recipe_a4aecb0bf8e9325e.json.gz": {
+      "sha256": "61ba01775864c386f058c7b3e5c97ad9d6fd637087a0752cdd4559dbe173fb47",
+      "bytes": 80235
+    },
+    "data/experiment_result/protocols/recipe_a64e2d793a75302a.json.gz": {
+      "sha256": "688b1d6714fab8ee557f927517753151d8a42bd9818c6ec95095b52c4b70fba7",
+      "bytes": 80491
+    },
+    "data/experiment_result/protocols/recipe_a72b49931b5d2a84.json.gz": {
+      "sha256": "faaeeb9be18425f7ffab7fbcfde8b76f9cbd0afa1951ffeadba66137232dff99",
+      "bytes": 80537
+    },
+    "data/experiment_result/protocols/recipe_a80bd62cf05c64ec.json.gz": {
+      "sha256": "985c1d7d90c3e2c3c750de0e768823aa742b39683b34c00b5f37075216ee1b1a",
+      "bytes": 59661
+    },
+    "data/experiment_result/protocols/recipe_a8b2fe402afdafe7.json.gz": {
+      "sha256": "e56170cba3d4b8048eb9b1958d39c9f0cca76a57fa05208ad95f98e3c7cd2b6a",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_ad9016d2ab1dab2b.json.gz": {
+      "sha256": "738400ab03baa10c39aca477ebd262e691585c6c1d95c890d8b73d249f70ca0f",
+      "bytes": 59775
+    },
+    "data/experiment_result/protocols/recipe_afa6cc1efa0f450e.json.gz": {
+      "sha256": "ef29078d30aa73258d5f7481f1d3ac3e246d4bcf463bb2d3fb6f26b0e5012cc9",
+      "bytes": 59772
+    },
+    "data/experiment_result/protocols/recipe_b1e011b113e57498.json.gz": {
+      "sha256": "c0a6ad4a62595ea39b953100090145e97ab7cbf45e3c017cf87ddab7512d14a7",
+      "bytes": 81368
+    },
+    "data/experiment_result/protocols/recipe_b334d48dc580abc7.json.gz": {
+      "sha256": "61a789a7841d5d157926ddcf3f903c83ab89a89b89ce9642bac08cc00c1eee42",
+      "bytes": 80410
+    },
+    "data/experiment_result/protocols/recipe_b348f2bbac3deeb4.json.gz": {
+      "sha256": "cb9d29c27c519c1f95092374f0071a5ab0ae755abe1bc4ec4fd0f38d2e2d9994",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_b63b1cf20c15cd39.json.gz": {
+      "sha256": "2c383cf8c4e8d1b500de90412a7152cb3e02db8485c41bb7121f713abfff8de6",
+      "bytes": 80468
+    },
+    "data/experiment_result/protocols/recipe_b6bdfc3510c76d9e.json.gz": {
+      "sha256": "a17c7d99a81106390016659561aa350eb06e4a9d2fa4e14097cf89e4bf87cca5",
+      "bytes": 80431
+    },
+    "data/experiment_result/protocols/recipe_b78e9fd9b3067cf0.json.gz": {
+      "sha256": "c6b76db85a059508ba95d7e51c218f35b69e30a56338a95fd729565b7b66cb81",
+      "bytes": 80560
+    },
+    "data/experiment_result/protocols/recipe_baec18d292e934ff.json.gz": {
+      "sha256": "5808b93d20060c9c92f0a830134960857b4ae685c87e20159db2e1d1c891412d",
+      "bytes": 80511
+    },
+    "data/experiment_result/protocols/recipe_bc397f8e28d4a86b.json.gz": {
+      "sha256": "eea56250d4c88ef83b1196c0f0e96d11ea2735487d66ee8a9ac5fe4cb3b7e56c",
+      "bytes": 80431
+    },
+    "data/experiment_result/protocols/recipe_bc55066b0a06edc6.json.gz": {
+      "sha256": "bc95654e147b59175fa447065d7c1a3ffb4ac60c2dcbed6cc3cd0ee78b037e9a",
+      "bytes": 59794
+    },
+    "data/experiment_result/protocols/recipe_bc601e4ce88361c8.json.gz": {
+      "sha256": "e18a4ffad01143fe0bd78805c4cefc1801e14d213bb4172ece6a3fdbe5842d5d",
+      "bytes": 80954
+    },
+    "data/experiment_result/protocols/recipe_bcd00d2e64af0b43.json.gz": {
+      "sha256": "5656e22dadb3dc0b7bf5809cbf460fd4f23e3d195240f4a06539bc58799f82df",
+      "bytes": 82381
+    },
+    "data/experiment_result/protocols/recipe_bd4a311907de3834.json.gz": {
+      "sha256": "64d9320df02151c67bce2cd9f1bfce28b25379ace33a762698036b72bc91de59",
+      "bytes": 80429
+    },
+    "data/experiment_result/protocols/recipe_bd8d9e9b054067fe.json.gz": {
+      "sha256": "93e0177de287b55edc57da254e8fa21cb45f0c7797283699cda7222fb697be8c",
+      "bytes": 59673
+    },
+    "data/experiment_result/protocols/recipe_bdfb3e0f0545b8d0.json.gz": {
+      "sha256": "c70871f8d59e22a1cfae05c8d6a114037b009ab9e71a86b98145fd97786c2084",
+      "bytes": 82383
+    },
+    "data/experiment_result/protocols/recipe_bfb03a364e58cade.json.gz": {
+      "sha256": "0ee9ed3bfaa473ef12570a8764954527337a05577c9bf4e9645da617266b2189",
+      "bytes": 80664
+    },
+    "data/experiment_result/protocols/recipe_c13dd3f416a2ba4e.json.gz": {
+      "sha256": "ebb0bbabe7adc1f1c57c9d5179ebbebb2e2c2828c2989b0c0c7b4276e9f8b230",
+      "bytes": 80610
+    },
+    "data/experiment_result/protocols/recipe_c2ad941e8d49c46a.json.gz": {
+      "sha256": "2c31b55fd421b766ca360100cccb2c1f3071d4f0820a4a2a8082de2652986dde",
+      "bytes": 82324
+    },
+    "data/experiment_result/protocols/recipe_c38394ac28e93c52.json.gz": {
+      "sha256": "47995870b13a893f5abf341f82ad56763deb67f9ccc1f8a9dc007f86c37da13e",
+      "bytes": 80223
+    },
+    "data/experiment_result/protocols/recipe_c4d1ce39253c215a.json.gz": {
+      "sha256": "f1dcb6c813eb47a7e3a004afad08fb32e3b8bcbc0543edf74e978b4cd9b7f0ab",
+      "bytes": 59784
+    },
+    "data/experiment_result/protocols/recipe_c6f12016f185ba93.json.gz": {
+      "sha256": "3bfe2336a6ff11b0e3727006b07de944a249f3e2a605cb13a97e944e84b58cc7",
+      "bytes": 80374
+    },
+    "data/experiment_result/protocols/recipe_c7345f5908a809f3.json.gz": {
+      "sha256": "f2045293392d47f4620e58c502be9333822d53f259a70e950fd7e8e5ab81258f",
+      "bytes": 58743
+    },
+    "data/experiment_result/protocols/recipe_cac24592f5782327.json.gz": {
+      "sha256": "1e93e44dd328d04c3d186d8dbb739da09bb99ff2dc81abc32011d635da954cf4",
+      "bytes": 80490
+    },
+    "data/experiment_result/protocols/recipe_cdc0c257a9157fe7.json.gz": {
+      "sha256": "480e764a7fb6dbfafc37855c101bfbfea3bd08a907d711efa478b9a487537718",
+      "bytes": 80482
+    },
+    "data/experiment_result/protocols/recipe_ce3e77862cebf82e.json.gz": {
+      "sha256": "1762db835c950976addc6b44d7a60f8b7f84c2a166cf02140d9091bd1dd5557b",
+      "bytes": 80526
+    },
+    "data/experiment_result/protocols/recipe_cfbfc771ecb59d73.json.gz": {
+      "sha256": "9b00bbc44752740fcced1057a9d1268c80e0a5feea33e218fc2374a6132c1770",
+      "bytes": 80448
+    },
+    "data/experiment_result/protocols/recipe_cfdabe3dacfbe464.json.gz": {
+      "sha256": "77bf598457cb82092c7bf8e2a666a442f57489588fdb696dafa0bbe9b5382e93",
+      "bytes": 59887
+    },
+    "data/experiment_result/protocols/recipe_d2c1c39d92299048.json.gz": {
+      "sha256": "c41833989e1bcd82881f26ebf7fae4daf230f1bc3f554653c61c3838e9432557",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_d3327f0de3ec25b9.json.gz": {
+      "sha256": "897f25e7364b0a6e2c94a8d352c5903a98e15818b1d4883c14d03727f680163c",
+      "bytes": 84438
+    },
+    "data/experiment_result/protocols/recipe_d43e8ed047805220.json.gz": {
+      "sha256": "0c13116c8d6e73396a59a98ec0abfa5243fd9802e52664f12a5b12c12571c0de",
+      "bytes": 80292
+    },
+    "data/experiment_result/protocols/recipe_d4fbeacfc6e70e3b.json.gz": {
+      "sha256": "dfb757ffb4ea9f255593121ddfc91917bb45066d1581dc7e4db6d5a4687a7464",
+      "bytes": 59795
+    },
+    "data/experiment_result/protocols/recipe_d73637c3da0bb606.json.gz": {
+      "sha256": "696254e4fbaf608e50704d9d42a3fe18242e3a507d7c6aa62d89b265c99e5916",
+      "bytes": 58802
+    },
+    "data/experiment_result/protocols/recipe_d7c8c581d3938ec7.json.gz": {
+      "sha256": "171c76843d38098a228b891f2f39c837f07919fd4024edb3c51d7168a2056913",
+      "bytes": 59769
+    },
+    "data/experiment_result/protocols/recipe_d840e9e14b0f5ef0.json.gz": {
+      "sha256": "7a36047e24bb8606ee3139b7dda04c364ff398eb9e0e1b3ec6543bd749482812",
+      "bytes": 58743
+    },
+    "data/experiment_result/protocols/recipe_dccaf408d1048f22.json.gz": {
+      "sha256": "47a101dbb3f9de6b2106b58b4b30b07ff9be387659c8680e07d13ae742a8b8b8",
+      "bytes": 58794
+    },
+    "data/experiment_result/protocols/recipe_dd2190f6e4bcec27.json.gz": {
+      "sha256": "711c28bd3479ca1113c899924224bdf2fb99945b0e825bd3552394189fd50513",
+      "bytes": 80486
+    },
+    "data/experiment_result/protocols/recipe_de0bd99f443fef5e.json.gz": {
+      "sha256": "413028e7f4b869cfe66558f6380a2a4a999fca19608fb5689343a6e499e06368",
+      "bytes": 80530
+    },
+    "data/experiment_result/protocols/recipe_dfd2960e90c1fb92.json.gz": {
+      "sha256": "c58c391c722f22d25dc8b4e19f2053351fd979e2d082ad8e429b7570d24a19ce",
+      "bytes": 80355
+    },
+    "data/experiment_result/protocols/recipe_e1c9c4640c3a894d.json.gz": {
+      "sha256": "1683885923048d800823f8efbe46747b660055747d1b89ae4cdd5dcf8563b402",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_e3de96027a83ec60.json.gz": {
+      "sha256": "f9630fb65647abfdbc6e1d5eccf10325b1e4fed702b7d6546497e38a570494d5",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_e4c58151a827e21e.json.gz": {
+      "sha256": "3ef8e61501ffafdcd0e792321f7bc50f87defb369fcb1eaa33442b191500e4ab",
+      "bytes": 80457
+    },
+    "data/experiment_result/protocols/recipe_e545b69ec24e91cf.json.gz": {
+      "sha256": "3fa917348fd3df00b20acf45876b5202dad7112450cebe0b5287b68da9ece89e",
+      "bytes": 95564
+    },
+    "data/experiment_result/protocols/recipe_e564f4c05552bcdb.json.gz": {
+      "sha256": "5ceb8819a8a8241657a3cee68262f0269adfc8db2bbd7a5ee9e4bc316b51e96e",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_e6e6ff51ba4bd4ba.json.gz": {
+      "sha256": "8a137ce5a6702aefcabcaf022fd75ae918e41c052f73c0210f9bdfde6a85d8ba",
+      "bytes": 95577
+    },
+    "data/experiment_result/protocols/recipe_e6e704ee8166184c.json.gz": {
+      "sha256": "7a0a2662ede55eeb6b143ac847a33bd1f7c5f521e42dc6dbf6c7ca03582442cc",
+      "bytes": 59829
+    },
+    "data/experiment_result/protocols/recipe_e77d2af26ffdb75d.json.gz": {
+      "sha256": "9f1c0525a11613f8e1ce2342283304d98847a61fa7a09046c40bba4e0ad79f9c",
+      "bytes": 80273
+    },
+    "data/experiment_result/protocols/recipe_e95833e12471c917.json.gz": {
+      "sha256": "a4a237ab44e95060f8dc7f882cbe9ee0e7bc5203d9d357e768d69092171e667e",
+      "bytes": 95590
+    },
+    "data/experiment_result/protocols/recipe_e981f96c1651941e.json.gz": {
+      "sha256": "738418c6a0e918a51bfbb4416ec5db765bd645304b2b2d94562483b2168e607d",
+      "bytes": 80501
+    },
+    "data/experiment_result/protocols/recipe_ea1396f9113d9469.json.gz": {
+      "sha256": "0b504c07aab50feb94b7f449182cc6030a190f8f0fcf33deb3cacb0fc1885bad",
+      "bytes": 80439
+    },
+    "data/experiment_result/protocols/recipe_ee04f314ee90582a.json.gz": {
+      "sha256": "aea4c46c7058421d86fa2d8fee8c207872650b2e2d3be547b0a10aeba51d6989",
+      "bytes": 59802
+    },
+    "data/experiment_result/protocols/recipe_ee792fc6225d5c85.json.gz": {
+      "sha256": "0a82000faa61086eced31c05d1cf1788df72a36f7a079d1510ca1c71d9bda803",
+      "bytes": 58758
+    },
+    "data/experiment_result/protocols/recipe_ee9d9c20a2a64f9f.json.gz": {
+      "sha256": "e1e993f674f93baeb81eeadbf1ed2b12e32ec7605f90812dba73f0ef02af32ca",
+      "bytes": 80430
+    },
+    "data/experiment_result/protocols/recipe_f0fd69fe76f7c590.json.gz": {
+      "sha256": "1137b34337c5036d714cb269b8f2e9764761f72e848fee82c83b2677ad1ab8a8",
+      "bytes": 59689
+    },
+    "data/experiment_result/protocols/recipe_f15579f4ad9a5b0e.json.gz": {
+      "sha256": "43f785a90be7b3431596fde2c6400204e43ed6d71b9c0beb06b904fa3bffe07b",
+      "bytes": 58715
+    },
+    "data/experiment_result/protocols/recipe_f1c5b0b6d684f58d.json.gz": {
+      "sha256": "09f3b58a817ed50ca4288213fd286f6bdd40d4230818da54908fa1e67b367bcd",
+      "bytes": 80672
+    },
+    "data/experiment_result/protocols/recipe_f3383695c5c16d35.json.gz": {
+      "sha256": "3efd4aab0d6300ee6ea50af0e22e92d8d233a20357cc04ceb1811f8d3a94d404",
+      "bytes": 81508
+    },
+    "data/experiment_result/protocols/recipe_f3406d44a5f9c417.json.gz": {
+      "sha256": "104110c977e51399eceb0aab06b1c213a8884ced2fb083f3e336ee1d5242e15e",
+      "bytes": 59671
+    },
+    "data/experiment_result/protocols/recipe_f4f6b49d03669a26.json.gz": {
+      "sha256": "5fa5440520974dc581fb4d236d70b54ce3383f7c51e18d35264c8a2f6cc894b6",
+      "bytes": 59796
+    },
+    "data/experiment_result/protocols/recipe_f5748bb8c2252d81.json.gz": {
+      "sha256": "b72ee98667744bb784b16befe9f54a378e45eb964d54067bca0062ba7b46da8a",
+      "bytes": 80429
+    },
+    "data/experiment_result/protocols/recipe_f7ba2cc21fd1a641.json.gz": {
+      "sha256": "9384173f3536f733312a5c71b7f1108704ca27fbf2308e7861bfb5ce634317a7",
+      "bytes": 96756
+    },
+    "data/experiment_result/protocols/recipe_f9bc0bcd7182223d.json.gz": {
+      "sha256": "448b47756d3a0af7d8b8ab291a4bb553d27e2e0a5f5dd432ca315682980ee156",
+      "bytes": 61226
+    },
+    "data/experiment_result/protocols/recipe_fa494801b14f8256.json.gz": {
+      "sha256": "b5baeb54ba7076c23afb41d3168c0bb16dd0eb5f686aa829b4db445a10443ee7",
+      "bytes": 60279
+    },
+    "data/experiment_result/protocols/recipe_fc4afb87222748d3.json.gz": {
+      "sha256": "4dd2cce88f8149b1b1a0b4371b294bac84dace016f39faf158d29bad8b6528ca",
+      "bytes": 80520
+    },
+    "data/experiment_result/protocols/recipe_fd5966330a6e2b48.json.gz": {
+      "sha256": "99c9f101f72df3a567f14f2a48aea13d387821c20fcd3888adfd08984e6dbab0",
+      "bytes": 80222
+    },
+    "data/experiment_result/protocols/recipe_fdcb77a65864c202.json.gz": {
+      "sha256": "e87900f4b625fab54e9389f1fde103024334a8b1b3495d049081a6b023d46124",
+      "bytes": 59801
+    },
+    "data/experiment_result/protocols/recipe_ff45b5423c3b948d.json.gz": {
+      "sha256": "0e28940560368d1cd5f24599e35a2c775bbf815cad11151a2a3fad5bc7b7d8da",
+      "bytes": 58713
+    },
+    "data/experiment_result/protocols/recipe_ff90ab14eb7c8a1d.json.gz": {
+      "sha256": "c8fa5ebbed1496884d6892d0129a5d1d67b8f668e12427c36964209a6af8bf20",
+      "bytes": 80508
+    },
+    "data/final_data/README.md": {
+      "sha256": "d28b4c29b8d542defcc7653e5b1333c9689afc7a90a7c082df07d2ccb987287f",
+      "bytes": 295
+    },
+    "docs/reproducibility/binary_objects.json.gz": {
+      "sha256": "c2f32d7ab8f388a31abe0f77ba27bb80fea35f093a407551d720078b4a71fdf5",
+      "bytes": 273435
+    },
+    "docs/reproducibility/commands.json.gz": {
+      "sha256": "3cae08966a5f4bb2db22fa45a3863df42406dcfcad63004008abaacdae641e55",
+      "bytes": 314635
+    },
+    "docs/reproducibility/path_map.json.gz": {
+      "sha256": "eb68344ec157f65a8e225e0ecdcb8de2a3a722b5a3e8cf979509de360de3a61b",
+      "bytes": 202523
+    },
+    "docs/reproducibility/runtime_registrations.json": {
+      "sha256": "2353a3268f2d7041bba493fc57bcf1f2894c53ce82f95578d84997890d60c123",
+      "bytes": 3867
+    },
+    "docs/reproduction.md": {
+      "sha256": "0dc75ef675cead5fb72bbb67e67154c32d891bbb8d4370c028635aea30fbaaac",
+      "bytes": 5688
+    },
+    "pyproject.toml": {
+      "sha256": "f14026978b4d9ed8583ddd31c588b135ee9e0042d3551885a1c1b6ee82a500f4",
+      "bytes": 802
+    },
+    "requirements.txt": {
+      "sha256": "6ec7e3c4467193ea37e7ce909eab3a8d4f8cffcb9d738851f65791aaeb152f63",
+      "bytes": 94
+    },
+    "scripts/smoke.sh": {
+      "sha256": "61f337c1dc557e2c5b8d3f0352b2196e7cc05aa2f32c7541acecd9665b7ee6d2",
+      "bytes": 1398
+    },
+    "src/world_model_icl/__init__.py": {
+      "sha256": "eaf2b4b2e59eed4cffd04d75d1bc47fb747c19e8c421c0456153a6ed38c39f95",
+      "bytes": 1997
+    },
+    "src/world_model_icl/__main__.py": {
+      "sha256": "06a35f712130872ac659a56f868d0017086cff7c926944a8b79b192e62b0a3c1",
+      "bytes": 1376
+    },
+    "src/world_model_icl/adaptation.py": {
+      "sha256": "454a0d09b54ea64ded65d78c85984ea6cdf1526b74880bcce8303fd73c5756a3",
+      "bytes": 13953
+    },
+    "src/world_model_icl/checkpoint.py": {
+      "sha256": "5fd6eab42aab02f1046d81bf479bac5126e494921095572236d075449cd44121",
+      "bytes": 17896
+    },
+    "src/world_model_icl/cli/__init__.py": {
+      "sha256": "61a403069a0fc7a95c9b0de08099421f9e447d852a7aa50ad501b30469540de0",
+      "bytes": 76
+    },
+    "src/world_model_icl/cli/evaluate_loss.py": {
+      "sha256": "40d53857ffed9bc3b590faeaa4f43bb731f4a76e8ace8e2f63951e35e6b4f9e6",
+      "bytes": 34337
+    },
+    "src/world_model_icl/cli/evaluate_navigation.py": {
+      "sha256": "6680e0cea5b7b12f2db9bebb10123514166ba1cac0a6a4ca189b30ab4c08bf48",
+      "bytes": 40912
+    },
+    "src/world_model_icl/cli/evaluate_prediction.py": {
+      "sha256": "addd3213842b3d2a025646bf875c281a6c7b58d09e594d6ba2746fca1a354aba",
+      "bytes": 79498
+    },
+    "src/world_model_icl/cli/evaluate_random_policy.py": {
+      "sha256": "42ea08d8f0caedcadd9bce67be736c4c6331dedec8a5691cdfbd8fd080fca18f",
+      "bytes": 11529
+    },
+    "src/world_model_icl/cli/evaluate_transition_retrieval.py": {
+      "sha256": "589683bd638f82ea3e0761789a227d8069685679768f2e4b31972db4c8174da5",
+      "bytes": 10071
+    },
+    "src/world_model_icl/cli/generate_data.py": {
+      "sha256": "bfffb94d52416cee1ee96707327dd24a6b4cca708c437f5fb1b91e3a414e414f",
+      "bytes": 47596
+    },
+    "src/world_model_icl/cli/measure_strict_accuracy.py": {
+      "sha256": "aa32a33f132142340023c85e73c2b0fcf71829d42a607b08b2ad24bb88d73bd2",
+      "bytes": 11919
+    },
+    "src/world_model_icl/cli/measure_training_progress.py": {
+      "sha256": "baca56eaf979fce21e5e066c324bb6594aa09190f29d15cf387b675e9a13f244",
+      "bytes": 16244
+    },
+    "src/world_model_icl/cli/profile_compute.py": {
+      "sha256": "5f70a613a511adca86c5cc28b4c89675fcbba854eea2d9819f827a8c90129b56",
+      "bytes": 11850
+    },
+    "src/world_model_icl/cli/select_adaptation_baseline.py": {
+      "sha256": "490da0db48410115ddd21afa93d22cde459a847d1b6c7c72fbe667efd3f48671",
+      "bytes": 10201
+    },
+    "src/world_model_icl/cli/train_distance_head.py": {
+      "sha256": "61891aaef8bd96dd4edc71abdd1effc3dc3c5ad13b0d77658adecb48b8db1002",
+      "bytes": 95127
+    },
+    "src/world_model_icl/cli/train_world_model.py": {
+      "sha256": "3552c159878a31e487e3d048adfd1ede75a347353f40dee700b0176a5966cae3",
+      "bytes": 43038
+    },
+    "src/world_model_icl/compute.py": {
+      "sha256": "bdf9cd4f6ba5aae4771960e4c3fc5fb3149b3e1c979918b454249c3779dc292a",
+      "bytes": 9688
+    },
+    "src/world_model_icl/configs/strict_mechanism_grid.json": {
+      "sha256": "efed335706036e7fb4ba8640ab72f47d6be502a9a36eeb77e0b313c69181ff70",
+      "bytes": 665185
+    },
+    "src/world_model_icl/data.py": {
+      "sha256": "25320ed3bb49eb888111baaf90a1451ab345a464e1a1cb88c52cbae12555a857",
+      "bytes": 356750
+    },
+    "src/world_model_icl/distance.py": {
+      "sha256": "1acbb9d0091734ee4d27eab8eedfa81780a91cd73c9aaca2b1f4117740f4c41c",
+      "bytes": 81405
+    },
+    "src/world_model_icl/environment.py": {
+      "sha256": "8033ab92d31a1add90c41ddc485f1d1bd8aabc531a1b9d397281fb27bdefe364",
+      "bytes": 86842
+    },
+    "src/world_model_icl/execution.py": {
+      "sha256": "b23659d0d90ab4623e0e4c32f1a37c352dad05ad0848123374c0a78fe14dfdf1",
+      "bytes": 10306
+    },
+    "src/world_model_icl/json_io.py": {
+      "sha256": "b01d046070f1bb9064c666b8abcea7e97c26292caa6a006f0896f1084c924b57",
+      "bytes": 955
+    },
+    "src/world_model_icl/metrics.py": {
+      "sha256": "25cf21cd9c16bc1665d40e5215dbc06e1b5a780164da58931ec141ca360a8dc3",
+      "bytes": 13659
+    },
+    "src/world_model_icl/model.py": {
+      "sha256": "b67a974dd4e9b1fbad6af4ccbd6c9de3978e6df51ea7c07b7ee674c619b947ce",
+      "bytes": 32210
+    },
+    "src/world_model_icl/objective.py": {
+      "sha256": "ead543f0a58b2e31066e78a73fba981c24bb78ff5563ead74be204082a4711e2",
+      "bytes": 16235
+    },
+    "src/world_model_icl/paths.py": {
+      "sha256": "a44bb55bad10c68c427bbd2c030a0fa33ced6e22144698f31ebf0a3d6f029c68",
+      "bytes": 1594
+    },
+    "src/world_model_icl/planner.py": {
+      "sha256": "c9544c44ab9c53315fc384b3f1660cd16cdb2577a0ae617ca65ad0791020fe8b",
+      "bytes": 39687
+    },
+    "src/world_model_icl/recorded_inputs.py": {
+      "sha256": "a8f08073564795ddd0f53e7070c0d8a49a6758f14d6e50e781bc38b5fc871ced",
+      "bytes": 1407
+    },
+    "src/world_model_icl/release.py": {
+      "sha256": "b275b3b3baacbfd121be7bb9eacc0e8002afec13afbc764ade8a9ced8791e888",
+      "bytes": 5427
+    },
+    "tests/conftest.py": {
+      "sha256": "ac623a2fe5859c94a1a1b8108aab9b1d43138d43938cf1788b12d139612f0e24",
+      "bytes": 78
+    },
+    "tests/test_release_contract.py": {
+      "sha256": "e516014b84f02e78b9ee3bbd8bb6ea5291421cf8be0d021feff9a99ea0d150c8",
+      "bytes": 4003
+    },
+    "tests/test_scientific_contract.py": {
+      "sha256": "3ccea8e6ab23ec90ecfe9873b67b51171839cfff305c7c39b1161217e879ca5c",
+      "bytes": 34779
+    }
+  }
+}

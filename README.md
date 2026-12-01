@@ -13,7 +13,7 @@
   <a href="#citation"><img src="docs/assets/badge-citation.svg" height="32" alt="BibTeX citation"></a>
 </p>
 
-[![Three actual RGB transitions. An up command moves right under rotation in MechanismGrid, approaching a key collects it in KeyDoor, and a diagonal command is stretched horizontally in Continuous2D.](docs/assets/context-transitions.png)](paper/README.md#environment-transition-figures)
+[![Paper Figure 1. KeyDoor rotation and collision bounce combine into new dynamics. The plots show how prediction loss and accuracy change with pretraining compute for six context sizes.](paper/figures/figure1_adaptation.png)](paper/figures/figure1_adaptation.pdf)
 
 <p align="center">
   <a href="#method">Method</a> · <a href="#results">Results</a> ·
@@ -53,6 +53,8 @@ or navigation tasks and the same checkpoint. The sweep includes 14 MechanismGrid
 budgets even when prediction improves. [Prediction data](data/experiment_result/tables/scaling_core/context_gain.csv) · [Navigation data](data/experiment_result/README.md#figures-c5-and-c6) · [Paper](https://arxiv.org/pdf/2611.38657)
 
 ## Environments
+
+[![Three actual RGB transitions. An up command moves right under rotation in MechanismGrid, approaching a key collects it in KeyDoor, and a diagonal command is stretched horizontally in Continuous2D.](docs/assets/context-transitions.png)](paper/README.md#environment-transition-figures)
 
 | Environment | Evaluation | Visual examples |
 | --- | --- | --- |

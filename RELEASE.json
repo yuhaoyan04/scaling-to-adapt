@@ -42,8 +42,8 @@
       "bytes": 975
     },
     "README.md": {
-      "sha256": "718c3234dd5c2907737646c1c2ae43b2ff532b8b43ecace27994dd0d9e605c52",
-      "bytes": 7296
+      "sha256": "64dd78ce986521ef3c04e06982e8a931b14a100de1d05af7f07c22053c1e7e3f",
+      "bytes": 7562
     },
     "data/experiment_result/README.md": {
       "sha256": "764cf732ded4c6e7f5796eb3e95d7fbde4f234a7dda11a84bf500db1119d216e",
@@ -1844,6 +1844,10 @@
     "paper/figures/figure1_adaptation.pdf": {
       "sha256": "724a919e5b3bc8fbda7e9a7c63c92fad2a366409611ebabcb54d7794fa052148",
       "bytes": 358713
+    },
+    "paper/figures/figure1_adaptation.png": {
+      "sha256": "95f3282112651e8ed2b256b0ce2d62c9aca7597576a764a6b841eaa48d0ced22",
+      "bytes": 258020
     },
     "paper/figures/figure2_amortized.pdf": {
       "sha256": "ce1192dc5f10d072e56fe519dc63b55a437d756df07c4ee9e848c8cccf11107a",

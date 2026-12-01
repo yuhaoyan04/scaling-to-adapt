@@ -1,0 +1,932 @@
+{
+  "schema": "paper-current-icl-and-completion-v1",
+  "renderer_sha256": "bc2e534463f84b92f9856268c9ad7d9962fa3359b9d97e6c9bc1fa113bd70e5b",
+  "inputs": {
+    "data/experiment_result/tables/icl_core/mg_parameter.csv": "9e1b2126913d5f3d7c895f373d792ae44f94c2a5add58f2481effb1f817d669a",
+    "data/experiment_result/tables/icl_core/context_relations.csv": "820801f307fbd807ccf1422ce41d30a556ba51eb1b91befe4a2ec07b2265b16f",
+    "data/experiment_result/tables/icl_core/mg_pairs.csv": "d97c52b73093605be3a49e2eef2ea41c92dbf920cf30155702d99a34f257654d",
+    "data/experiment_result/tables/icl_core/mg_high_order.csv": "6fd554b84d29f8f176e1fa6b16a32f3e44a9a7600756323c112b942713e380de",
+    "data/experiment_result/tables/icl_core/kd.csv": "7b0a54fadf2bff454671430c75a88e306afaac85fd9c5d91626c67f5f4799a13",
+    "data/experiment_result/tables/icl_core/c2d_parameter.csv": "586c8dd20225d305c82ad2488aaf81d27ed9d9ff09d756c72bd1b9d39f011c67",
+    "data/experiment_result/tables/icl_core/c2d_composition.csv": "7a5dfb4c4365a19e13bb1644e2099e28651ee874fa00f5ac71dad7b223a77784",
+    "data/experiment_result/tables/icl_core/pointmass.csv": "0c9b2f071dd8df2c58b57fb3d69da39e0831ffc85aaa5c3f70baadce7cff8041",
+    "data/experiment_result/tables/icl_core/reacher.csv": "eba00500d2cbf370bb1e862f1daa77fc35c763c03b995ad0520dc31d94920aad"
+  },
+  "aggregation_checks": 18195,
+  "figures": {
+    "mg_parameter_details": {
+      "files": {
+        "pdf": "00c5d4f5ba3d798b138b508972b9d174fa5ae1a2358495f8e984acaf3b0c057b",
+        "svg": "4557dbdcffa6b23ef24c98128a61e4a2936db02bd4b7570ac5b1d037504dcd26",
+        "png": "dc1f2e948bd2f539f9b52eda4dfd9d502d100b4d5cf7ea2db820701bc848def2"
+      },
+      "observations": 299
+    },
+    "mg_pair_details": {
+      "files": {
+        "pdf": "f1453808be18c39a68fe0c2011a0fa805ee1c266abbd0e86d118954a44b5a27f",
+        "svg": "f119e85e9789e1c11399e40f7fb897013493df2bc7d3e58cdbf034c518f96c66",
+        "png": "1c3b34d289b7713ca25cbebc468d5155a98479de5ec1165f63d1b8e3cf0918d4"
+      },
+      "observations": 239
+    },
+    "mg_higher_order_details": {
+      "files": {
+        "pdf": "8e17fa0b23d9e10f3a2adce59ca9bdba058b23f63c609c64bf7e67450b1e6064",
+        "svg": "f7f20e293ec61a302cb36a0b3389f407e17c121cd237182bc5ef291be9b6ae6e",
+        "png": "98f9897ce2e7adefa07ae22b2f9968ba1d73501cc020f414b0028ff3aa952c67"
+      },
+      "observations": 219
+    },
+    "kd_icl_details": {
+      "files": {
+        "pdf": "bab83f4ca94e62fc83a96f8a9a355e2e9d924189c99eb128c73296e0d6f1434f",
+        "svg": "3c7f4fcd720b8672772f94c0ba2a705485f82eb6c7a22ce1139e6e5c8500952b",
+        "png": "83f99e00678022dfb7ca5c8dbb17f6052c475f18d02fad35bad9201963d3de40"
+      },
+      "observations": 119
+    },
+    "c2d_parameter_icl": {
+      "files": {
+        "pdf": "22f3bbe2be9a1a6c7ad96c15158d58c1460750b3628b7d41bd0c4b179f412500",
+        "svg": "54418e423603fb8ca04dd5bc9209e5b94ce91bcb81307a862160bebb1ad3c378",
+        "png": "e7f793360615063ecff727a1f63609fcd5f3029e8d11eafacfe24ad1973528c1"
+      },
+      "observations": 133
+    },
+    "c2d_composition_prediction": {
+      "files": {
+        "pdf": "47614c6f891fc94cdbea33ddc0b42ca84bfcb4c2f600ff756c3e96e720826113",
+        "svg": "73f506633b87214ce5e320b0e6ccde9e857ebe8ac35437daa30e80d7025e0a85",
+        "png": "f454e6ea88c17e92b0d2af26d2d3d13907e85bc5d2b5de5ffaef9d91168fa755"
+      },
+      "observations": 173
+    },
+    "pointmass_icl": {
+      "files": {
+        "pdf": "7b1571ea632ca437d0e31a5e6dcda0e5885bc249ab2d0a51f5658f7fdaa8dffa",
+        "svg": "0361635fb5f07573d65f5049807c064a8fd990a0b6b0414cf7560ebfb44d371b",
+        "png": "83913a245ffb8bdba895ba612687a3e5db409bd6adc731c420fe40ee9ce4cf74"
+      },
+      "observations": 66
+    },
+    "reacher_icl": {
+      "files": {
+        "pdf": "472cf1b5ab13e93e143a6ced90dd2d76129ecbbf099e4191226d08fa0de4d59d",
+        "svg": "9251f86850cc497f6a1677db5792d9e7ff9b24189924438140f213ef2564f521",
+        "png": "b76ec9c82855e118553ab1a2ed10b993f2b10a775dc80995c10c29b701a9e472"
+      },
+      "observations": 53
+    },
+    "context_relations_current": {
+      "files": {
+        "pdf": "a5d6a4c7cb1bf874533683dd08c8d9c651a6d67fe4293aa2183d804b269ecb84",
+        "svg": "dd23b62186de7f2eb03b3721049ca1072bc07571c42756173515440d56c7e6d7",
+        "png": "d5ff832a0c919e7ab05fba5602fc5ea6c29e2ba4ca10d02e91c8581da685dce2"
+      },
+      "observations": 30
+    }
+  },
+  "no_training_or_selection_changes": true,
+  "online_pairing": "exact target/K/WM SHA/seed sets, paired mean SR difference",
+  "online_rows": 459,
+  "online_display_rows": 45,
+  "online_target_rule_groups": 63,
+  "online_targets": 45,
+  "navigation_method_comparison": "All targets equally weighted within each block;three common training seeds across measured arms;continuous blocks have Scalar-CEM only;online uses same seed set;SD across seed macro means;no target-based model selection",
+  "visual_style": {
+    "mg_parameter_details": {
+      "target_order": [
+        [
+          "PARAM43/field_column_split",
+          "field_column_split"
+        ],
+        [
+          "PARAM43/reflect_horizontal",
+          "reflect_horizontal"
+        ],
+        [
+          "PARAM43/repeat_1",
+          "repeat_1"
+        ],
+        [
+          "PARAM43/repeat_2",
+          "repeat_2"
+        ],
+        [
+          "PARAM43/repeat_3",
+          "repeat_3"
+        ],
+        [
+          "PARAM43/rotate_180",
+          "rotate_180"
+        ],
+        [
+          "PARAM43/rotate_270",
+          "rotate_270"
+        ],
+        [
+          "PARAM43/rotate_90",
+          "rotate_90"
+        ],
+        [
+          "PARAM43/row_gate",
+          "row_gate"
+        ],
+        [
+          "PARAM43/wind_east",
+          "wind_east"
+        ],
+        [
+          "PARAM43/wind_north",
+          "wind_north"
+        ],
+        [
+          "PARAM43/wind_south",
+          "wind_south"
+        ],
+        [
+          "PARAM43/wind_west",
+          "wind_west"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "PARAM43/repeat_1",
+          "repeat_1"
+        ],
+        [
+          "PARAM43/repeat_2",
+          "repeat_2"
+        ],
+        [
+          "PARAM43/repeat_3",
+          "repeat_3"
+        ],
+        [
+          "PARAM43/rotate_90",
+          "rotate_90"
+        ],
+        [
+          "PARAM43/rotate_180",
+          "rotate_180"
+        ],
+        [
+          "PARAM43/rotate_270",
+          "rotate_270"
+        ],
+        [
+          "PARAM43/wind_east",
+          "wind_east"
+        ],
+        [
+          "PARAM43/wind_north",
+          "wind_north"
+        ],
+        [
+          "PARAM43/wind_south",
+          "wind_south"
+        ],
+        [
+          "PARAM43/wind_west",
+          "wind_west"
+        ],
+        [
+          "PARAM43/field_column_split",
+          "field_column_split"
+        ],
+        [
+          "PARAM43/reflect_horizontal",
+          "reflect_horizontal"
+        ],
+        [
+          "PARAM43/row_gate",
+          "row_gate"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#225382",
+          "#1d4d7c",
+          "#588bbe",
+          "#5385b8",
+          "#4d7fb2",
+          "#4274a5",
+          "#3d6e9f",
+          "#487aac",
+          "#174876",
+          "#386999",
+          "#326393",
+          "#2d5e8d",
+          "#285887"
+        ],
+        "prediction_MSE": [
+          "#904727",
+          "#8b4224",
+          "#c88145",
+          "#c27b42",
+          "#bd753f",
+          "#b16a39",
+          "#ac6436",
+          "#b76f3c",
+          "#853c21",
+          "#a65e33",
+          "#a15830",
+          "#9b532d",
+          "#964d2a"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ],
+        "SR_oracle_cem": [
+          "#398B74",
+          "s",
+          "-"
+        ],
+        "SR_oracle_h1": [
+          "#698B63",
+          "^",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        171.58333333333334,
+        217.31944444444443,
+        358.08333333333326,
+        85.16666666666666
+      ],
+      "figure_width_inches": 6.875
+    },
+    "mg_pair_details": {
+      "target_order": [
+        [
+          "FINAL_MG_singles",
+          "bounce+reflect_horizontal"
+        ],
+        [
+          "FINAL_MG_singles",
+          "field_column_split+reflect_horizontal"
+        ],
+        [
+          "FINAL_MG_singles",
+          "reflect_horizontal+row_gate"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_180+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_180+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_270+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_270+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_90+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_90+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "wind_south+row_gate"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "FINAL_MG_singles",
+          "rotate_90+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_180+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_270+wind_south"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_90+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_180+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "rotate_270+bounce"
+        ],
+        [
+          "FINAL_MG_singles",
+          "wind_south+row_gate"
+        ],
+        [
+          "FINAL_MG_singles",
+          "bounce+reflect_horizontal"
+        ],
+        [
+          "FINAL_MG_singles",
+          "field_column_split+reflect_horizontal"
+        ],
+        [
+          "FINAL_MG_singles",
+          "reflect_horizontal+row_gate"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#265686",
+          "#1f4f7e",
+          "#174876",
+          "#3b6c9d",
+          "#5183b6",
+          "#346595",
+          "#4a7cae",
+          "#4274a5",
+          "#588bbe",
+          "#2d5e8d"
+        ],
+        "prediction_MSE": [
+          "#944b29",
+          "#8c4425",
+          "#853c21",
+          "#aa6235",
+          "#c07941",
+          "#a35a31",
+          "#b9713d",
+          "#b16a39",
+          "#c88145",
+          "#9b532d"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ],
+        "SR_oracle_cem": [
+          "#398B74",
+          "s",
+          "-"
+        ],
+        "SR_oracle_h1": [
+          "#698B63",
+          "^",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        155.77083333333334,
+        217.18222222222215,
+        389.70833333333326,
+        71.44444444444446
+      ],
+      "figure_width_inches": 6.875
+    },
+    "mg_higher_order_details": {
+      "target_order": [
+        [
+          "MG_complex_order3_01",
+          "repeat_3+rotate_180+wind_south"
+        ],
+        [
+          "MG_complex_order3_02",
+          "field_column_split+bounce+reflect_horizontal"
+        ],
+        [
+          "MG_complex_order3_03",
+          "wind_south+bounce+row_gate"
+        ],
+        [
+          "MG_complex_order4_01",
+          "repeat_3+rotate_180+field_column_split+row_gate"
+        ],
+        [
+          "MG_complex_order4_02",
+          "repeat_3+wind_south+bounce+reflect_horizontal"
+        ],
+        [
+          "MG_complex_order4_03",
+          "rotate_180+wind_south+field_column_split+row_gate"
+        ],
+        [
+          "MG_complex_order5_01",
+          "repeat_3+rotate_180+wind_south+bounce+row_gate"
+        ],
+        [
+          "MG_complex_order5_02",
+          "repeat_3+field_column_split+bounce+reflect_horizontal+row_gate"
+        ],
+        [
+          "MG_complex_order5_03",
+          "rotate_180+wind_south+field_column_split+reflect_horizontal+row_gate"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "MG_complex_order3_02",
+          "field_column_split+bounce+reflect_horizontal"
+        ],
+        [
+          "MG_complex_order3_03",
+          "wind_south+bounce+row_gate"
+        ],
+        [
+          "MG_complex_order3_01",
+          "repeat_3+rotate_180+wind_south"
+        ],
+        [
+          "MG_complex_order4_01",
+          "repeat_3+rotate_180+field_column_split+row_gate"
+        ],
+        [
+          "MG_complex_order4_02",
+          "repeat_3+wind_south+bounce+reflect_horizontal"
+        ],
+        [
+          "MG_complex_order4_03",
+          "rotate_180+wind_south+field_column_split+row_gate"
+        ],
+        [
+          "MG_complex_order5_02",
+          "repeat_3+field_column_split+bounce+reflect_horizontal+row_gate"
+        ],
+        [
+          "MG_complex_order5_01",
+          "repeat_3+rotate_180+wind_south+bounce+row_gate"
+        ],
+        [
+          "MG_complex_order5_03",
+          "rotate_180+wind_south+field_column_split+reflect_horizontal+row_gate"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#487aac",
+          "#588bbe",
+          "#5082b5",
+          "#4071a2",
+          "#386999",
+          "#306090",
+          "#1f507f",
+          "#285887",
+          "#174876"
+        ],
+        "prediction_MSE": [
+          "#b76f3c",
+          "#c88145",
+          "#c07840",
+          "#af6737",
+          "#a65e33",
+          "#9e552e",
+          "#8d4425",
+          "#964d2a",
+          "#853c21"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ],
+        "SR_oracle_cem": [
+          "#398B74",
+          "s",
+          "-"
+        ],
+        "SR_oracle_h1": [
+          "#698B63",
+          "^",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        99.58333333333331,
+        217.46099999999996,
+        502.0833333333334,
+        99.3222222222222
+      ],
+      "figure_width_inches": 6.875
+    },
+    "kd_icl_details": {
+      "target_order": [
+        [
+          "FINAL_KD1",
+          "repeat_1"
+        ],
+        [
+          "FINAL_KD2",
+          "all"
+        ],
+        [
+          "FINAL_KD3",
+          "repeat_1"
+        ],
+        [
+          "FINAL_KD4",
+          "all"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "FINAL_KD1",
+          "repeat_1"
+        ],
+        [
+          "FINAL_KD2",
+          "all"
+        ],
+        [
+          "FINAL_KD3",
+          "repeat_1"
+        ],
+        [
+          "FINAL_KD4",
+          "all"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#588bbe",
+          "#4274a5",
+          "#2d5e8d",
+          "#174876"
+        ],
+        "prediction_MSE": [
+          "#c88145",
+          "#b16a39",
+          "#9b532d",
+          "#853c21"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ],
+        "SR_oracle_cem": [
+          "#398B74",
+          "s",
+          "-"
+        ],
+        "SR_oracle_h1": [
+          "#698B63",
+          "^",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        217.04166666666669,
+        216.9077777777777,
+        267.16666666666663,
+        44.0
+      ],
+      "figure_width_inches": 6.875
+    },
+    "c2d_parameter_icl": {
+      "target_order": [
+        [
+          "STRICT_C2D/DRIFT",
+          "drift_e_250"
+        ],
+        [
+          "STRICT_C2D/DRIFT",
+          "drift_n_250"
+        ],
+        [
+          "STRICT_C2D/FIELD",
+          "field_rot_m60"
+        ],
+        [
+          "STRICT_C2D/FIELD",
+          "field_rot_p60"
+        ],
+        [
+          "STRICT_C2D/XSCALE",
+          "scale_x_140"
+        ],
+        [
+          "STRICT_C2D/XSCALE",
+          "scale_x_50"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "STRICT_C2D/DRIFT",
+          "drift_e_250"
+        ],
+        [
+          "STRICT_C2D/DRIFT",
+          "drift_n_250"
+        ],
+        [
+          "STRICT_C2D/FIELD",
+          "field_rot_m60"
+        ],
+        [
+          "STRICT_C2D/FIELD",
+          "field_rot_p60"
+        ],
+        [
+          "STRICT_C2D/XSCALE",
+          "scale_x_140"
+        ],
+        [
+          "STRICT_C2D/XSCALE",
+          "scale_x_50"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#588bbe",
+          "#4b7daf",
+          "#3e6fa1",
+          "#316292",
+          "#245584",
+          "#174876"
+        ],
+        "prediction_MSE": [
+          "#c88145",
+          "#ba733e",
+          "#ad6536",
+          "#a0572f",
+          "#924a28",
+          "#853c21"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        243.28472222222223,
+        217.04499999999996,
+        214.68055555555554,
+        57.72222222222223
+      ],
+      "figure_width_inches": 6.875
+    },
+    "c2d_composition_prediction": {
+      "target_order": [
+        [
+          "C2D_pairs_01",
+          "rot_p40+scale_x_75"
+        ],
+        [
+          "C2D_pairs_02",
+          "rot_m40+scale_y_75"
+        ],
+        [
+          "C2D_pairs_03",
+          "rot_p40+drift_n_150"
+        ],
+        [
+          "C2D_pairs_04",
+          "field_rot_p20+scale_x_75"
+        ],
+        [
+          "C2D_pairs_05",
+          "field_rot_m20+drift_w_150"
+        ],
+        [
+          "C2D_triples_01",
+          "rot_p40+scale_x_75+drift_n_150"
+        ],
+        [
+          "C2D_triples_02",
+          "rot_m40+scale_y_75+field_rot_p20"
+        ],
+        [
+          "C2D_triples_03",
+          "rot_p40+field_rot_m20+drift_e_150"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "C2D_pairs_05",
+          "field_rot_m20+drift_w_150"
+        ],
+        [
+          "C2D_pairs_04",
+          "field_rot_p20+scale_x_75"
+        ],
+        [
+          "C2D_pairs_02",
+          "rot_m40+scale_y_75"
+        ],
+        [
+          "C2D_pairs_03",
+          "rot_p40+drift_n_150"
+        ],
+        [
+          "C2D_pairs_01",
+          "rot_p40+scale_x_75"
+        ],
+        [
+          "C2D_triples_02",
+          "rot_m40+scale_y_75+field_rot_p20"
+        ],
+        [
+          "C2D_triples_03",
+          "rot_p40+field_rot_m20+drift_e_150"
+        ],
+        [
+          "C2D_triples_01",
+          "rot_p40+scale_x_75+drift_n_150"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#336494",
+          "#4577a9",
+          "#3c6e9f",
+          "#4f81b3",
+          "#588bbe",
+          "#174876",
+          "#2a5b8a",
+          "#215180"
+        ],
+        "prediction_MSE": [
+          "#a15930",
+          "#b56d3a",
+          "#ab6335",
+          "#be7740",
+          "#c88145",
+          "#853c21",
+          "#984f2b",
+          "#8e4626"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        114.89583333333331,
+        217.35699999999989,
+        471.4583333333334,
+        88.92222222222219
+      ],
+      "figure_width_inches": 6.875
+    },
+    "pointmass_icl": {
+      "target_order": [
+        [
+          "NATIVE_CNN/PointMass",
+          "rot_p000+gain_m400+damp_100"
+        ],
+        [
+          "NATIVE_CNN/PointMass",
+          "rot_p000+gain_p400+damp_100"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "NATIVE_CNN/PointMass",
+          "rot_p000+gain_m400+damp_100"
+        ],
+        [
+          "NATIVE_CNN/PointMass",
+          "rot_p000+gain_p400+damp_100"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#588bbe",
+          "#174876"
+        ],
+        "prediction_MSE": [
+          "#c88145",
+          "#853c21"
+        ],
+        "SR_scalar_cem": [
+          "#398b74",
+          "#175d55"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {},
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        213.15972222222223,
+        216.7705555555555,
+        274.93055555555554,
+        30.27777777777777
+      ],
+      "figure_width_inches": 6.875
+    },
+    "reacher_icl": {
+      "target_order": [
+        [
+          "NATIVE_CNN/Reacher",
+          "rot_p000+gain_m400+damp_100"
+        ],
+        [
+          "NATIVE_CNN/Reacher",
+          "rot_p000+gain_p400+damp_100"
+        ]
+      ],
+      "legend_order": "row-major",
+      "legend_target_order": [
+        [
+          "NATIVE_CNN/Reacher",
+          "rot_p000+gain_m400+damp_100"
+        ],
+        [
+          "NATIVE_CNN/Reacher",
+          "rot_p000+gain_p400+damp_100"
+        ]
+      ],
+      "metric_colors": {
+        "accuracy": [
+          "#588bbe",
+          "#174876"
+        ],
+        "prediction_MSE": [
+          "#c88145",
+          "#853c21"
+        ]
+      },
+      "palette_space": "Separate OKLab ramps for accuracy and MSE; green shades for navigation",
+      "method_style": {
+        "SR_scalar_cem": [
+          "#175D55",
+          "o",
+          "-"
+        ]
+      },
+      "method_colors_share_target_ramp": false,
+      "static_line_style": "solid",
+      "online_marker": "hollow diamond",
+      "legend_bounds": [
+        243.28472222222223,
+        216.7705555555555,
+        214.68055555555554,
+        30.27777777777777
+      ],
+      "figure_width_inches": 6.875
+    }
+  },
+  "numerical_exports_verified": {
+    "navigation_all_settings.csv": "e6e5d4e2fe0129e400af5816d93cf5696af36a9d93deaba732082be36711c384",
+    "navigation_method_curves.csv": "985d533208e191105aa272b2170fdbd3b2c74e21196715f198c886b8093efbbc",
+    "navigation_method_summary.csv": "fac786b864dd0cf4333b4cc0d39063c5422dbfb6e037f6352f4c18c5fcd492d7",
+    "online_paired.csv": "3671c502c15fcac1054fcfa8d5a017e447389f40021b5784a458bdd3459f2e09",
+    "plotted_observations.csv": "407cafaf018ee04e7ed56e4b002c4f03549890d8cf8436389d12c322bb3b6e85"
+  }
+}

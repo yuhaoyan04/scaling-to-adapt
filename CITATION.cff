@@ -1,16 +1,37 @@
 cff-version: 1.2.0
-message: Please cite the manuscript when using this code.
-title: "Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models"
+message: Please cite the arXiv paper when using this code.
+title: Scaling to Adapt
 type: software
 authors:
-  - given-names: Yuhao
-    family-names: Yan
-  - given-names: Honghua
-    family-names: Dong
-  - given-names: Guo
-    family-names: An
-  - given-names: Zijing
-    family-names: Wu
-  - given-names: Qi
-    family-names: Tian
+  - family-names: Yan
+    given-names: Yuhao
+  - family-names: Dong
+    given-names: Honghua
+  - family-names: An
+    given-names: Guo
+  - family-names: Wu
+    given-names: Zijing
+  - family-names: Tian
+    given-names: Qi
 repository-code: "https://github.com/yuhaoyan04/scaling-to-adapt"
+url: "https://arxiv.org/abs/2611.38657"
+preferred-citation:
+  type: article
+  title: "Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models"
+  authors:
+    - family-names: Yan
+      given-names: Yuhao
+    - family-names: Dong
+      given-names: Honghua
+    - family-names: An
+      given-names: Guo
+    - family-names: Wu
+      given-names: Zijing
+    - family-names: Tian
+      given-names: Qi
+  year: 2026
+  journal: arXiv
+  url: "https://arxiv.org/abs/2611.38657"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.38657"

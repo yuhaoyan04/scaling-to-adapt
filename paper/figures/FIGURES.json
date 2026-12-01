@@ -1,0 +1,582 @@
+{
+  "schema": "mentor-body-maintained-appendix-v1",
+  "figures": {
+    "1": {
+      "labels": [
+        "fig:overview"
+      ],
+      "page": 2
+    },
+    "2": {
+      "labels": [
+        "fig:method"
+      ],
+      "page": 4
+    },
+    "3": {
+      "labels": [
+        "fig:icl-prediction"
+      ],
+      "page": 6
+    },
+    "4": {
+      "labels": [
+        "fig:scaling-ndl",
+        "fig:mg-scaling-fit",
+        "fig:kd-scaling-fit"
+      ],
+      "page": 7
+    },
+    "5": {
+      "labels": [
+        "fig:mg-train-dev-mse"
+      ],
+      "page": 7
+    },
+    "6": {
+      "labels": [
+        "fig:mg-prediction-accuracy"
+      ],
+      "page": 8
+    },
+    "7": {
+      "labels": [
+        "fig:navigation-compute-control"
+      ],
+      "page": 8
+    },
+    "A.1": {
+      "labels": [
+        "fig:mg-rgb-transitions"
+      ],
+      "page": 12
+    },
+    "A.2": {
+      "labels": [
+        "fig:kd-continuous-rgb-transitions"
+      ],
+      "page": 13
+    },
+    "A.3": {
+      "labels": [
+        "fig:c2d-remaining-rgb-transitions"
+      ],
+      "page": 14
+    },
+    "C.1": {
+      "labels": [
+        "fig:mg-isoflop-all"
+      ],
+      "page": 16
+    },
+    "C.2": {
+      "labels": [
+        "fig:kd-isoflop-all"
+      ],
+      "page": 16
+    },
+    "C.3": {
+      "labels": [
+        "fig:mg-strict-prediction",
+        "fig:validation-loss-heatmap"
+      ],
+      "page": 18
+    },
+    "C.4": {
+      "labels": [
+        "fig:kd-strict-prediction"
+      ],
+      "page": 19
+    },
+    "C.5": {
+      "labels": [
+        "fig:mg-primary-navigation"
+      ],
+      "page": 20
+    },
+    "C.6": {
+      "labels": [
+        "fig:kd-primary-navigation"
+      ],
+      "page": 20
+    },
+    "C.7": {
+      "labels": [
+        "fig:mg-compute-prediction"
+      ],
+      "page": 21
+    },
+    "C.8": {
+      "labels": [
+        "fig:kd-compute-prediction"
+      ],
+      "page": 21
+    },
+    "C.9": {
+      "labels": [
+        "fig:mg-mse-training"
+      ],
+      "page": 22
+    },
+    "C.10": {
+      "labels": [
+        "fig:mg-online-development-progress"
+      ],
+      "page": 23
+    },
+    "C.11": {
+      "labels": [
+        "fig:mg-low-sigreg-development-progress"
+      ],
+      "page": 23
+    },
+    "C.12": {
+      "labels": [
+        "fig:mg-sigreg-representation"
+      ],
+      "page": 24
+    },
+    "D.1": {
+      "labels": [
+        "fig:context-relations-current"
+      ],
+      "page": 24
+    },
+    "G.1": {
+      "labels": [
+        "fig:mg-parameter-details"
+      ],
+      "page": 26
+    },
+    "G.2": {
+      "labels": [
+        "fig:mg-pair-details"
+      ],
+      "page": 27
+    },
+    "G.3": {
+      "labels": [
+        "fig:mg-higher-order-details"
+      ],
+      "page": 27
+    },
+    "G.4": {
+      "labels": [
+        "fig:kd-icl-details"
+      ],
+      "page": 28
+    },
+    "G.5": {
+      "labels": [
+        "fig:c2d-parameter-icl"
+      ],
+      "page": 28
+    },
+    "G.6": {
+      "labels": [
+        "fig:c2d-composition-prediction"
+      ],
+      "page": 29
+    },
+    "G.7": {
+      "labels": [
+        "fig:pointmass-icl-details"
+      ],
+      "page": 29
+    },
+    "G.8": {
+      "labels": [
+        "fig:reacher-icl"
+      ],
+      "page": 30
+    }
+  },
+  "appendix_assets": {
+    "fig:mg-rgb-transitions": {
+      "asset": "mg_rgb_transitions.pdf",
+      "SHA": "ac6d9ca428ed8a0fa1e4d818a38fc8d56a61340f55bf5c9ae3ca4624cacc6824",
+      "number": "A.1",
+      "page": 12
+    },
+    "fig:kd-continuous-rgb-transitions": {
+      "asset": "kd_continuous_rgb_transitions.pdf",
+      "SHA": "eaf6ad7c30506c46ed104a8d6c696f856f3f56b3d76fbc01443fd25f594cbc56",
+      "number": "A.2",
+      "page": 13
+    },
+    "fig:c2d-remaining-rgb-transitions": {
+      "asset": "c2d_remaining_rgb_transitions.pdf",
+      "number": "A.3",
+      "page": 14,
+      "SHA": "5cc984ada6cb20f6bd69c5c9e20e997af0e4ea3d34b39a8a751c641dc46bc697"
+    },
+    "fig:mg-isoflop-all": {
+      "asset": "mg_c_allocations.pdf",
+      "SHA": "1684be771f5ccf6b0520129e96ddb81e469555d7f992ce353a824fc7446f57f5",
+      "number": "C.1",
+      "page": 16
+    },
+    "fig:kd-isoflop-all": {
+      "asset": "kd_c_allocations.pdf",
+      "SHA": "4c6fdaf1dff12a9f8b1eb9a2f79da1281cddeb6df41782c796c5a9c84ef7b16f",
+      "number": "C.2",
+      "page": 16
+    },
+    "fig:mg-strict-prediction": {
+      "asset": "mg_c_strict_prediction.pdf",
+      "SHA": "bb609c0a238c00dfb25c20a5c7a2c798f8c77ccffea2e4ecbcd0f4ba618d6626",
+      "number": "C.3",
+      "page": 18
+    },
+    "fig:kd-strict-prediction": {
+      "asset": "kd_c_strict_prediction.pdf",
+      "SHA": "132705c0dde8b8949dd67b42a1e69f44959eb08c91aebcadecee45bbdf5c06df",
+      "number": "C.4",
+      "page": 19
+    },
+    "fig:mg-primary-navigation": {
+      "asset": "mg_primary_navigation.pdf",
+      "SHA": "1e9188f6851502684dac906ed452812a16a5ad61951f2fe003e0f4d108514199",
+      "number": "C.5",
+      "page": 20
+    },
+    "fig:kd-primary-navigation": {
+      "asset": "kd_primary_navigation.pdf",
+      "SHA": "39e383bd2f29247d227f3b07b6e40fd7276ce258794ae44e5bd589e30bcfc895",
+      "number": "C.6",
+      "page": 20
+    },
+    "fig:mg-compute-prediction": {
+      "asset": "mg_primary_context_gain.pdf",
+      "SHA": "2a71e07974f95ca77fbcc7d5a1e1c5202fa363e6d3a79b07f76370ed7005337b",
+      "number": "C.7",
+      "page": 21
+    },
+    "fig:kd-compute-prediction": {
+      "asset": "kd_primary_context_gain.pdf",
+      "SHA": "a3633664eeb7d4bc4773df2e63f2c872b82983d3183e20507e6ca236280675d1",
+      "number": "C.8",
+      "page": 21
+    },
+    "fig:mg-mse-training": {
+      "asset": "mg_c_mse_training.pdf",
+      "SHA": "93b1b515564a565a75a1e7a5f67167f55b86801cc8064cfb89e904f7341689de",
+      "number": "C.9",
+      "page": 22
+    },
+    "fig:mg-online-development-progress": {
+      "asset": "mg_c_training.pdf",
+      "SHA": "df55e86812fde756bba85b57c355bed2458332ebc519c1bdd16939c1c4fe9fd9",
+      "number": "C.10",
+      "page": 23
+    },
+    "fig:mg-low-sigreg-development-progress": {
+      "asset": "mg_c_training_001.pdf",
+      "SHA": "2bee686531ab943090f466dfe8fb8bee7eb5060a61191851997077f99a0b2464",
+      "number": "C.11",
+      "page": 23
+    },
+    "fig:mg-sigreg-representation": {
+      "asset": "mg_c_representation_compact.pdf",
+      "SHA": "bfef20c54629795c61b6674acf5e273b490177e9fe4c6e476ae2a26923ce2ea4",
+      "number": "C.12",
+      "page": 24
+    },
+    "fig:context-relations-current": {
+      "asset": "context_relations_current.pdf",
+      "SHA": "a5d6a4c7cb1bf874533683dd08c8d9c651a6d67fe4293aa2183d804b269ecb84",
+      "number": "D.1",
+      "page": 24
+    },
+    "fig:mg-parameter-details": {
+      "asset": "mg_parameter_details.pdf",
+      "SHA": "00c5d4f5ba3d798b138b508972b9d174fa5ae1a2358495f8e984acaf3b0c057b",
+      "number": "G.1",
+      "page": 26
+    },
+    "fig:mg-pair-details": {
+      "asset": "mg_pair_details.pdf",
+      "SHA": "f1453808be18c39a68fe0c2011a0fa805ee1c266abbd0e86d118954a44b5a27f",
+      "number": "G.2",
+      "page": 27
+    },
+    "fig:mg-higher-order-details": {
+      "asset": "mg_higher_order_details.pdf",
+      "SHA": "8e17fa0b23d9e10f3a2adce59ca9bdba058b23f63c609c64bf7e67450b1e6064",
+      "number": "G.3",
+      "page": 27
+    },
+    "fig:kd-icl-details": {
+      "asset": "kd_icl_details.pdf",
+      "SHA": "bab83f4ca94e62fc83a96f8a9a355e2e9d924189c99eb128c73296e0d6f1434f",
+      "number": "G.4",
+      "page": 28
+    },
+    "fig:c2d-parameter-icl": {
+      "asset": "c2d_parameter_icl.pdf",
+      "SHA": "22f3bbe2be9a1a6c7ad96c15158d58c1460750b3628b7d41bd0c4b179f412500",
+      "number": "G.5",
+      "page": 28
+    },
+    "fig:c2d-composition-prediction": {
+      "asset": "c2d_composition_prediction.pdf",
+      "SHA": "47614c6f891fc94cdbea33ddc0b42ca84bfcb4c2f600ff756c3e96e720826113",
+      "number": "G.6",
+      "page": 29
+    },
+    "fig:pointmass-icl-details": {
+      "asset": "pointmass_icl.pdf",
+      "SHA": "7b1571ea632ca437d0e31a5e6dcda0e5885bc249ab2d0a51f5658f7fdaa8dffa",
+      "number": "G.7",
+      "page": 29
+    },
+    "fig:reacher-icl": {
+      "asset": "reacher_icl.pdf",
+      "SHA": "472cf1b5ab13e93e143a6ced90dd2d76129ecbbf099e4191226d08fa0de4d59d",
+      "number": "G.8",
+      "page": 30
+    }
+  },
+  "active_evidence_index": "paper/provenance/PAPER_RESULT_AUDIT.json",
+  "review_documents": {
+    "paper/main.pdf": "2f310b6d1c15890b2cc396f4f7016f914cf7197e3bff76ababecae94c53b2fb1"
+  },
+  "environment_transition_provenance": "paper/provenance/ENVIRONMENT_TRANSITIONS.json",
+  "scaling_appendix_display": {
+    "nominal_MG_budget_omitted": 1236000000000.0,
+    "allocation_loss_cutoff": "Twice the median terminal training loss within each displayed budget",
+    "scans": {
+      "MG": {
+        "measured": 250,
+        "shown": 223,
+        "budgets": 14,
+        "excluded_budget": 1236000000000.0,
+        "excluded_budget_rows": 8,
+        "high_loss_omissions": [
+          {
+            "C": 4800000000000.0,
+            "WM_SHA": "67341e6276ca4630856478164bc9f79be7283c22756e0954bb2714c7d934e20c",
+            "loss": 6.030742580240423,
+            "cutoff": 1.0287502539157867
+          },
+          {
+            "C": 9600000000000.0,
+            "WM_SHA": "d327b0f8b3160235299a449c218198c414862dc10cdf64759fcb9d4e6658e305",
+            "loss": 0.9485291433334351,
+            "cutoff": 0.6396870018541814
+          },
+          {
+            "C": 19200000000000.0,
+            "WM_SHA": "c12f05f83c0d2ba3acc711bb436a1dc53246ad0c43da3b4b7233c05a62798071",
+            "loss": 0.746053501367569,
+            "cutoff": 0.6115767401456833
+          },
+          {
+            "C": 19200000000000.0,
+            "WM_SHA": "6b759dc0a7555059965a0e10846d9e9c0e59318d090aed02d04488982bd735be",
+            "loss": 0.9644240736961365,
+            "cutoff": 0.6115767401456833
+          },
+          {
+            "C": 19200000000000.0,
+            "WM_SHA": "7993c76599cec903e9eee2a8cca0726231a23bd8ff346a8ad4de7e32556d1dcf",
+            "loss": 5.9499380357803835,
+            "cutoff": 0.6115767401456833
+          },
+          {
+            "C": 48000000000000.0,
+            "WM_SHA": "81959ff1686738da0058ccfaa0c303d4f68e0cc6d67235282d8de872c33d1404",
+            "loss": 6.100305716196696,
+            "cutoff": 0.575614940226078
+          },
+          {
+            "C": 96000000000000.0,
+            "WM_SHA": "1261de14eda306acd961da8d8b54bbe42eb1f71dbf512d413714475309899363",
+            "loss": 6.00730973482132,
+            "cutoff": 0.5200012531876563
+          },
+          {
+            "C": 192000000000000.0,
+            "WM_SHA": "a7d6a73ff8c872dd5b1c1e59264fa6f25d5ceaff201d023b0a47f845fc094e35",
+            "loss": 5.88560610294342,
+            "cutoff": 0.46943247035145763
+          },
+          {
+            "C": 384000000000000.0,
+            "WM_SHA": "7099ed96c872e44640306008fea1d0102e957c34cd5c9b1db8209efbc1c4b0ac",
+            "loss": 5.847165918350219,
+            "cutoff": 0.44966666609048844
+          },
+          {
+            "C": 768000000000000.0,
+            "WM_SHA": "c8cf580612fce9890dc148fe61c0dacc1f88901d5ee34ce22553f6213001c33b",
+            "loss": 2.3158454751968383,
+            "cutoff": 0.4335370582342148
+          },
+          {
+            "C": 768000000000000.0,
+            "WM_SHA": "9143624ead4cb4509a424bb3125ce0aec9abd82839ebe47e4e574aba492c22dd",
+            "loss": 2.3255473041534422,
+            "cutoff": 0.4335370582342148
+          },
+          {
+            "C": 768000000000000.0,
+            "WM_SHA": "9a5253d8e97810400244dac1db6710e7ab32857b0c80c47e5c19ef69f7d87884",
+            "loss": 5.329866065979004,
+            "cutoff": 0.4335370582342148
+          },
+          {
+            "C": 1536000000000000.0,
+            "WM_SHA": "f3cbb84884ca00e41310ad8b561cfd3e4f56a6f18b7b6e081d95aca2ca901498",
+            "loss": 2.3157578206062315,
+            "cutoff": 0.41398913264274595
+          },
+          {
+            "C": 1536000000000000.0,
+            "WM_SHA": "346073ad98a3c18371ae57bfe407776a3f3fbeff5c1f777003a3dcb247ea1de0",
+            "loss": 2.317495143413544,
+            "cutoff": 0.41398913264274595
+          },
+          {
+            "C": 1536000000000000.0,
+            "WM_SHA": "f850f0504ab19144c2286fec36c0f6526b4c8f8352ef2e947cc8846c918e5fc8",
+            "loss": 5.459867162704468,
+            "cutoff": 0.41398913264274595
+          },
+          {
+            "C": 3072000000000000.0,
+            "WM_SHA": "cb6ee1aaea33ae4a485f6336cba8073bdbc592122e2a0fc0f17d88cd3c03ef42",
+            "loss": 2.31579398393631,
+            "cutoff": 0.42160976082086565
+          },
+          {
+            "C": 3072000000000000.0,
+            "WM_SHA": "8cd5d3b8af4b01f84f55bbaae4898b5ec82ba274793b45547497342d9c753d53",
+            "loss": 2.3318249368667603,
+            "cutoff": 0.42160976082086565
+          },
+          {
+            "C": 3072000000000000.0,
+            "WM_SHA": "bf60d53ed49ef5119503fca7c4735b78ec72b90308efc44b66998d7b834912b1",
+            "loss": 4.667899155616761,
+            "cutoff": 0.42160976082086565
+          },
+          {
+            "C": 6144000000000000.0,
+            "WM_SHA": "39d160edddba9f6cd09f668cef67c927033aca5253f9bf6d77fc8a77e6b6ff50",
+            "loss": 0.4036966249346733,
+            "cutoff": 0.3865328435599804
+          }
+        ],
+        "primary_shown": 159,
+        "additional_shown": 64
+      },
+      "KD": {
+        "measured": 112,
+        "shown": 110,
+        "budgets": 12,
+        "excluded_budget": null,
+        "excluded_budget_rows": 0,
+        "high_loss_omissions": [
+          {
+            "C": 1000000000000.0,
+            "WM_SHA": "17df8b374d1ea28a589dfcf697c6e8478e13d60569fd75f54c1cfc45e69285b2",
+            "loss": 1.4945002949237824,
+            "cutoff": 1.3644842052459716
+          },
+          {
+            "C": 1000000000000.0,
+            "WM_SHA": "80b6a6e177cbd86b0b62b680b92540a616c441960f296aab64a9b04e00c326ab",
+            "loss": 2.972905898094177,
+            "cutoff": 1.3644842052459716
+          }
+        ],
+        "primary_shown": 86,
+        "additional_shown": 24
+      }
+    },
+    "heatmap_budgets": {
+      "MG": 14,
+      "KD": 12
+    },
+    "heatmap_value_labels": {
+      "total_loss": "2 decimal places",
+      "prediction_MSE": "Integer in units of 0.001",
+      "state_accuracy": "Whole percent"
+    },
+    "prediction_cells_verified": 2340,
+    "renderers": {
+      "render_scaling_appendix.py": "0228cdbb2b76713afa85600e2d1b604a1af569d7be9bed02d7e9f743b784d3f5",
+      "render_scaling_current.py": "7f972475c6cad4e32c41702d94606a8f722189208b32cbf37a8bab73a58e1134",
+      "render_primary_scaling_context.py": "33178bbfc308696aa4060c5017c88acd91ad5daedfe896def6230a4835114f42"
+    },
+    "mg_navigation": {
+      "budgets": 14,
+      "contexts": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "points": 420,
+      "episodes_per_point": 320,
+      "action_budget": 60,
+      "split": "test",
+      "budgets_matching_main_checkpoint": 14,
+      "main_CEM_endpoint_points_verified": 56,
+      "source": "paper/figures/mg_navigation_contexts.csv",
+      "source_sha256": "16839554fee6c5a67240f39177ef4ac858efe0cacd38be52053a8d6b82694e35",
+      "verification": "paper/provenance/MG_NAVIGATION_CONTEXT_VERIFICATION.json",
+      "evidence_counts": {
+        "paper_anchor": 126,
+        "measured_archive": 180,
+        "retrospective_reevaluation": 114
+      },
+      "omitted_nominal_budget": 1236000000000.0
+    },
+    "context_gain": {
+      "source": "data/experiment_result/provenance/SCALING_STRICT_MINIMUM_ACCURACY.json",
+      "source_sha256": "d4eca411940ea5aae4a194186eef4072cfc7c4c9dcc1d8caca242a3832c0b56a",
+      "MG": {
+        "budgets": 14,
+        "context_lengths": 10,
+        "WM_seeds": 1,
+        "K256_accuracy_gain": {
+          "minimum_compute": 0.0,
+          "maximum_compute": 34.48486328125,
+          "peak": 34.8876953125
+        },
+        "split": "test",
+        "recorded_split": "development",
+        "queries_per_model_K": 8192,
+        "plotted_metrics": [
+          "accuracy_gain_pp",
+          "MSE_gain_percent"
+        ]
+      },
+      "KD": {
+        "budgets": 12,
+        "context_lengths": 10,
+        "WM_seeds": 1,
+        "K256_accuracy_gain": {
+          "minimum_compute": 0.0,
+          "maximum_compute": 75.6591796875,
+          "peak": 75.6591796875
+        },
+        "split": "test",
+        "recorded_split": "development",
+        "queries_per_model_K": 8192,
+        "plotted_metrics": [
+          "accuracy_gain_pp",
+          "MSE_gain_percent"
+        ]
+      }
+    }
+  }
+}

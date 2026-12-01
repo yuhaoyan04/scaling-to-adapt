@@ -1,5 +1,11 @@
 # Reproducing Scaling to Adapt
 
+| Available inputs | Workflow |
+| --- | --- |
+| This checkout | Run the small end-to-end example or rebuild plots from the included measurements. |
+| This checkout and simulator dependencies | Regenerate the recorded RGB splits from the frozen configurations and seeds. |
+| This checkout and the matching experiment archive | Replay evaluation using the original weights, inputs and data manifests. |
+
 ## Install and run the small example
 
 Use Python 3.10 or 3.11 in an isolated environment and install from this checkout.
@@ -19,7 +25,9 @@ as `cuda:0` to use a GPU. Each run writes to a fresh folder under `data/runs/`.
 
 For the PointMass and Reacher experiments, install the simulator dependencies
 and select a renderer. EGL requires a compatible graphics driver. OSMesa is
-an alternative on machines with the software renderer installed.
+an alternative on machines with the software renderer installed. Recipes
+that use the frozen ResNet-18 backbone also use the standard Torchvision
+ImageNet weights.
 
 ```bash
 python -m pip install -e '.[public-control]'
@@ -87,17 +95,99 @@ wm-icl commands --study scaling/MG --module evaluate_navigation
 
 ## Replay a recorded command
 
-`reproduce` first prints the command so you can inspect the exact input paths.
-For example, the following command displays an MG-pair prediction evaluation.
+Run the examples from the repository root. By default, `wm-icl reproduce`
+prints the exact command with the recorded configuration, inputs and flags.
+The examples below cover individual jobs. Use the study filters above to find
+the other seeds, budgets, context sizes, and planners in each experiment. The
+archived evaluation registrations are bound separately from the training
+recipes so the original context interventions and numerical settings follow
+each command. [Evaluation configuration bindings](reproducibility/evaluation_bindings.json.gz)
+
+### Recorded replay examples
+
+| Experiment | What the example runs |
+| --- | --- |
+| MechanismGrid | Test prediction on rule pairs and a held-out repeat value, plus test navigation with three combined rules |
+| KeyDoor | Test navigation with one key and held-out combinations of motion rules |
+| Continuous2D | Test navigation with a held-out drift or a held-out two-rule combination |
+| PointMass and Reacher | Test navigation under held-out actuator gains |
+| Context intervention | Test prediction after cyclically shifting actions across otherwise unchanged context records |
+| Compute sweeps | One pretraining allocation for each environment, one MG test prediction case, and one KD test navigation evaluation |
 
 ```bash
-wm-icl reproduce --id 25837ab28641014b5184 \
-    --output data/runs/mg-pair-prediction.json --device cuda:0
+preview_run() {
+    wm-icl reproduce --id "$1" --output "data/runs/$2" --device cuda:0
+}
+
+# MechanismGrid and KeyDoor
+preview_run 25837ab28641014b5184 mg-pair-prediction.json
+preview_run 5869b8a5b6d5f53f56aa mg-repeat-prediction.json
+preview_run 58dc90f38101ffa6851e mg-three-rule-navigation.json
+preview_run b51c2f6167ce0c0e046c kd-one-key-navigation.json
+
+# Continuous2D, PointMass, and Reacher
+preview_run 9a0483dd6b15489c6a3a c2d-drift-navigation.json
+preview_run 51955139ce70dcc62574 c2d-pair-navigation.json
+preview_run 57ccf9ff03aab58e8ba9 pointmass-navigation.json
+preview_run d1319ea99683d1160c05 reacher-navigation.json
+
+# Context interventions and compute sweeps
+preview_run c3f953c59d6bc5775980 mg-shifted-action-prediction.json
+preview_run 4eb83fe02a3f7b0d7720 scaling-mg-wm
+preview_run 314859939aa34f3267c9 scaling-kd-wm
+preview_run b567b91714c9794eaae3 scaling-mg-test-accuracy
+preview_run d15506774bcf81e2abb0 scaling-kd-test-navigation.json
 ```
 
-To replay it, restore the matching datasets, checkpoints and any companion
-manifests at the displayed paths, verify the inputs with `wm-icl verify --deep`,
-then run the command with `--execute`. The repository includes configurations
-and command metadata. The recorded RGB arrays and weights are separate inputs.
-A fresh run or a different hardware stack can produce different checkpoints.
-The smoke example exercises the pipeline without those files.
+### Restore the inputs and execute
+
+The repository includes the frozen configurations, command catalog and
+measured figure inputs. Full replays also need the original transition arrays
+and, for evaluation, the matching model checkpoint and any distance head.
+Use `--inputs` to list explicit command inputs, including mapped dataset arrays
+and checkpoint or dataset manifests. It reports relative paths, availability,
+byte counts, and recorded digests. Restore the missing files from the matching
+experiment archive. Diagnostic registrations may also refer to additional
+archived inputs. [Binary artifact manifest](reproducibility/binary_objects.json.gz)
+
+Use `wm-icl verify` for the source checkout and `wm-icl verify --deep` when
+you have restored the complete archive.
+
+Training from the registered recipe can produce different weights on a
+different hardware stack. To reproduce plots from the retained measurements,
+run `bash scripts/rebuild_figures.sh`.
+
+### Verified MechanismGrid replay
+
+This run evaluates one archived world model on 320 environments with unseen
+rule pairs, at 0, 64, and 256 context records. It uses 20,480 prediction
+queries per context size. The following steps regenerate its test dataset
+and run the original evaluation on CPU.
+
+```bash
+mkdir -p data/runs
+run_dir=$(mktemp -d data/runs/mg-pair-replay.XXXXXX)
+wm-icl generate \
+    --config data/experiment_result/protocols/recipe_6f04ca0992a54aa7.json.gz \
+    --experiment-id FINAL_MG_singles --split final --storage npz \
+    --jobs 4 --output "$run_dir/final.npz"
+sha256sum "$run_dir/final.npz"
+wm-icl reproduce --id 25837ab28641014b5184 --inputs
+```
+
+Compare the regenerated dataset digest with the `final.npz` entry from
+`--inputs`. The release check matched the archived dataset byte for byte.
+Restore the checkpoint and its manifest from the archive. The dataset and
+its generated manifest can be copied to the recorded input location for
+this run. Then execute the registered evaluation into the fresh run folder.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 wm-icl reproduce \
+    --id 25837ab28641014b5184 --output "$run_dir/prediction.json" \
+    --device cpu --execute
+```
+
+Read `summary` in the resulting JSON for the per-context accuracy and
+prediction MSE. The paper aggregates results across seeds. CPU and GPU
+evaluation can differ slightly near a nearest-neighbor tie.
+[Release replay checks](reproducibility/replay_verification.json)

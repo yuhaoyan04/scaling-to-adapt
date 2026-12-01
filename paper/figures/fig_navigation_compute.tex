@@ -1,0 +1,46 @@
+% Figure 6: paired MG/KD navigation on strict training-loss minimum WMs.
+% Colors encode CEM scorer; line/marker fill encodes target context K.
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=1 by 2,vertical sep=0.68cm},
+  width=0.97\linewidth,height=3.65cm,
+  xmode=log,ymin=0,ymax=104,ytick={0,25,50,75,100},
+  ylabel={SR (\%)},
+  tick label style={font=\scriptsize,black!65},
+  label style={font=\footnotesize},
+  axis line style={black!45},tick style={black!45},
+  axis x line*=bottom,axis y line*=left,
+  ymajorgrids,grid style={black!12},
+  legend style={font=\scriptsize,draw=none,fill=none,
+    at={(0.28,1.035)},anchor=south,legend columns=2,
+    /tikz/every even column/.append style={column sep=4pt}},
+  legend cell align=left,
+  clip=false,
+]
+\nextgroupplot[xmin=3e12,xmax=3.4e16,xtick={1e13,1e14,1e15,1e16}]
+\node[anchor=north west,font=\scriptsize\bfseries] at (rel axis cs:0.02,0.96) {(a) MG};
+\addplot+[color=paperteal,mark=triangle,mark size=1.8pt,mark options={fill=white,draw=paperteal},dashed,line width=0.95pt]
+ table[x=actual_C,y=scalar_K0,col sep=comma] {figures/navigation_mg_compute.csv};
+\addlegendentry{Scalar, $K=0$}
+\addplot+[color=paperteal,mark=*,mark size=1.6pt,mark options={fill=paperteal,draw=paperteal},line width=1.2pt]
+ table[x=actual_C,y=scalar_K256,col sep=comma] {figures/navigation_mg_compute.csv};
+\addlegendentry{Scalar, $K=256$}
+\addplot+[color=papercopper,mark=diamond,mark size=1.8pt,mark options={fill=white,draw=papercopper},dashed,line width=0.95pt]
+ table[x=actual_C,y=oracle_K0,col sep=comma] {figures/navigation_mg_compute.csv};
+\addlegendentry{Oracle, $K=0$}
+\addplot+[color=papercopper,mark=square*,mark size=1.5pt,mark options={fill=papercopper,draw=papercopper},line width=1.2pt]
+ table[x=actual_C,y=oracle_K256,col sep=comma] {figures/navigation_mg_compute.csv};
+\addlegendentry{Oracle, $K=256$}
+\nextgroupplot[xmin=7e11,xmax=1.2e15,xtick={1e12,1e13,1e14,1e15},
+ xlabel={Pretraining compute (FLOPs)}]
+\node[anchor=north west,font=\scriptsize\bfseries] at (rel axis cs:0.02,0.96) {(b) KD};
+\addplot+[color=paperteal,mark=triangle,mark size=1.8pt,mark options={fill=white,draw=paperteal},dashed,line width=0.95pt,forget plot]
+ table[x=actual_C,y=scalar_K0,col sep=comma] {figures/navigation_kd_compute.csv};
+\addplot+[color=paperteal,mark=*,mark size=1.6pt,mark options={fill=paperteal,draw=paperteal},line width=1.2pt,forget plot]
+ table[x=actual_C,y=scalar_K256,col sep=comma] {figures/navigation_kd_compute.csv};
+\addplot+[color=papercopper,mark=diamond,mark size=1.8pt,mark options={fill=white,draw=papercopper},dashed,line width=0.95pt,forget plot]
+ table[x=actual_C,y=oracle_K0,col sep=comma] {figures/navigation_kd_compute.csv};
+\addplot+[color=papercopper,mark=square*,mark size=1.5pt,mark options={fill=papercopper,draw=papercopper},line width=1.2pt,forget plot]
+ table[x=actual_C,y=oracle_K256,col sep=comma] {figures/navigation_kd_compute.csv};
+\end{groupplot}
+\end{tikzpicture}

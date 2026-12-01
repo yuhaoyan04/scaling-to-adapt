@@ -1,0 +1,3860 @@
+{
+  "scope": "Illustrative simulator rollouts for Appendix A",
+  "environment_source_sha256": "8033ab92d31a1add90c41ddc485f1d1bd8aabc531a1b9d397281fb27bdefe364",
+  "versions": {
+    "numpy": "1.26.4",
+    "matplotlib": "3.8.2",
+    "dm-control": "1.0.48",
+    "mujoco": "3.15.0"
+  },
+  "display_pixels": 384,
+  "export_png_dpi": 600,
+  "panels": {
+    "mg_rgb_transitions": {
+      "Single rules": [
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "repeat_3",
+          "title": "Repeat ×3",
+          "note": "Move up to three cells",
+          "start": [
+            8,
+            1
+          ],
+          "actions": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              8,
+              15
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "5e0e6ee5e32473f5b56c1b5ad0bd7dbc35df585c9dad8d6fe8d4a6e086c32973",
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "139a55a480bdbd600718a65fcceab19fbdb613828c4d0fce2135b4660f29b7d8",
+            "4d8ca38409ee26cd4567e668bc2ea1edde4c46ed975cf6564ee33de309f4610a",
+            "037f09902acb24fde19b8a9b2d8df08c8aac2c755b004339c534856a42e80220",
+            "be07957ef62462b3154e6c6b3f0c396f7d376ab47e2117a3f555c8e8746e758a"
+          ],
+          "display_hwc_rgb_sha256": [
+            "8eb452683f97c77fbbc7bdf128e6071524500b012504c782dfd38d2a459e4048",
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "23a3c044b10dec8d0ac841f4a9d5f8de361e355d8a911fa94697b82e9a529e41",
+            "7d07110076075bf25928267aceea9e687c562bc954e09ac46cd0f56ef9a2d97d",
+            "74fb3f75288e3f75ff9fc94bf46f50f81be41e4f40066f921ef54129fefceb8e",
+            "da745147c4841ca4dcef0f81a72e94991d49b84df6ed05e26b6b15ab33ca56c5"
+          ],
+          "display_agent_centers_xy": [
+            [
+              65.5,
+              191.5
+            ],
+            [
+              119.5,
+              191.5
+            ],
+            [
+              173.5,
+              191.5
+            ],
+            [
+              227.5,
+              191.5
+            ],
+            [
+              281.5,
+              191.5
+            ],
+            [
+              317.5,
+              191.5
+            ]
+          ],
+          "effect_labels": [
+            "→3",
+            "→3",
+            "→3",
+            "→3",
+            "→2"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "rotate_90",
+          "title": "Rotation 90°",
+          "note": "Clockwise action remap",
+          "start": [
+            8,
+            4
+          ],
+          "actions": [
+            0,
+            3,
+            1,
+            2,
+            0
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "9b15680679ae991ee0a8e1ac12eccaf46a54d5fb35abcffa5d9f6eb49d76cb86",
+            "a3616260939f75368c1c4883c58437294d8792313cc63fef6ffe74230bb7b9e7",
+            "7c4062d9cd11d3dc223711a2fce56580d8ecac4e95d65af9310516fc9f39eb52",
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "9b15680679ae991ee0a8e1ac12eccaf46a54d5fb35abcffa5d9f6eb49d76cb86"
+          ],
+          "display_hwc_rgb_sha256": [
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "50ed5bd45ad314de2a5ebc5582f5812a252788fcc07d30ea1de56b7eed10c626",
+            "42d0fca64bb83ebb2b66328dba57cef44187dba17be7f25d3d0fb24303d6ffbe",
+            "17e392592d054d340daa4622796618d0cad63d1b00a0ebb993f4db7b7d5e6026",
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "50ed5bd45ad314de2a5ebc5582f5812a252788fcc07d30ea1de56b7eed10c626"
+          ],
+          "display_agent_centers_xy": [
+            [
+              119.5,
+              191.5
+            ],
+            [
+              137.5,
+              191.5
+            ],
+            [
+              137.5,
+              209.5
+            ],
+            [
+              119.5,
+              209.5
+            ],
+            [
+              119.5,
+              191.5
+            ],
+            [
+              137.5,
+              191.5
+            ]
+          ],
+          "effect_labels": [
+            "→1",
+            "↓1",
+            "←1",
+            "↑1",
+            "→1"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "reflect_horizontal",
+          "title": "Horizontal reflection",
+          "note": "Swap left and right",
+          "start": [
+            8,
+            10
+          ],
+          "actions": [
+            3,
+            3,
+            0,
+            2,
+            2
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "4d8ca38409ee26cd4567e668bc2ea1edde4c46ed975cf6564ee33de309f4610a",
+            "ce22b8a80e6219750d4c7c203613f1bf4424ab951405afab9d15739ba51ede7b",
+            "854ccc3438e4394ccf1b0def19c7c11300393fa304553f104e9a69d2df97fb02",
+            "4f86806c1575f94bbc237d4f1dffb3cd3e7132877f467d199f2541af8185cedb",
+            "374c87dbd1a8bdcd2b2792f356657e57793b3eb39990a7c0affcbbba6eb3e1f4",
+            "0f34cd59d3388dba67ffd1e4fa7b4c413d8548e2b2c0e1e841cdfa4d69b2485c"
+          ],
+          "display_hwc_rgb_sha256": [
+            "7d07110076075bf25928267aceea9e687c562bc954e09ac46cd0f56ef9a2d97d",
+            "20c10358d4b68a79d63cf33419c191e82e95f65157d8729a0c56bfd600ddcf31",
+            "a3fbf002b7521cf200cc074517a65eeabedf547b80d148cbcd7a5ecd3115cc1b",
+            "f7f34e75d9588ed014c468ab00d025185a8a9db2af93853aa18019f1b7b2363b",
+            "a86377ddfa2ea101d6b7f91262973f70286ab3d9795f389f012db23fec577238",
+            "9a3ca9d9fd43da1e941c7c15d961234ed9cc84457e8114a39a931f746e1afba0"
+          ],
+          "display_agent_centers_xy": [
+            [
+              227.5,
+              191.5
+            ],
+            [
+              209.5,
+              191.5
+            ],
+            [
+              191.5,
+              191.5
+            ],
+            [
+              191.5,
+              173.5
+            ],
+            [
+              209.5,
+              173.5
+            ],
+            [
+              227.5,
+              173.5
+            ]
+          ],
+          "effect_labels": [
+            "←1",
+            "←1",
+            "↑1",
+            "→1",
+            "→1"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "wind_south",
+          "title": "South wind",
+          "note": "Push south after command",
+          "start": [
+            5,
+            11
+          ],
+          "actions": [
+            4,
+            3,
+            3,
+            2,
+            4
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "97aa8a91b8c7e01d2ffe34b8ab57d3aa8848bcb0f2cfff784eeec76dabc22031",
+            "139684a96abc4b7ce1b00889b5a72fae52a3c23bcaa1213fd39fedaaf730b90b",
+            "cc5312c41fdf958f862c90d7cf62ba89bb11ce8d9b05e94fe4f2f207a82a6794",
+            "037f09902acb24fde19b8a9b2d8df08c8aac2c755b004339c534856a42e80220",
+            "ade31d307d299e96b3feef8b8bb7dd3f968b1e0f0f263978fc6d39f253f22147",
+            "d4f19c6c8fea0d0684ea98fc8627055484024e8065fb941c509a79d9e2a808dd"
+          ],
+          "display_hwc_rgb_sha256": [
+            "35217d249d9521682869c77828edad151b4f7093b940f84f76ccd566254a91c9",
+            "db2ac4ccbb377609aae37a765d49c32f214ffca6b1724b599ac0d85e4c046a6c",
+            "43a9e83c04391db6bf1e1353de1ffd6b6a84f553eeff2e8ee14d8302072994d2",
+            "74fb3f75288e3f75ff9fc94bf46f50f81be41e4f40066f921ef54129fefceb8e",
+            "3ecbd736b2ded48ef06d6a26aae1ec80e26983df4727f2a40952d066779b43c0",
+            "a6e3b341e79577f20e8b45d1c1edd52df7a77dace0150cb9dfc8691d99c54a09"
+          ],
+          "display_agent_centers_xy": [
+            [
+              245.5,
+              137.5
+            ],
+            [
+              245.5,
+              155.5
+            ],
+            [
+              263.5,
+              173.5
+            ],
+            [
+              281.5,
+              191.5
+            ],
+            [
+              263.5,
+              209.5
+            ],
+            [
+              263.5,
+              227.5
+            ]
+          ],
+          "effect_labels": [
+            "↓1",
+            "↘",
+            "↘",
+            "↙",
+            "↓1"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "field_column_split",
+          "title": "Column-split field",
+          "note": "South on left, north on right",
+          "start": [
+            6,
+            7
+          ],
+          "actions": [
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "e39a87d0e902016f38531e098f0f2ae2cfa72d3f9f92e6536a271c24bfade3fd",
+            "e6eeab57e11899ed83195aeb4166432dc3f0574dcc0d4818416c7bd8d1b62456",
+            "854ccc3438e4394ccf1b0def19c7c11300393fa304553f104e9a69d2df97fb02",
+            "374c87dbd1a8bdcd2b2792f356657e57793b3eb39990a7c0affcbbba6eb3e1f4",
+            "f04957f8b309f52b2e1290fe05750d8122e25ef3a1e5fbe4c077f517a26312dc",
+            "f04957f8b309f52b2e1290fe05750d8122e25ef3a1e5fbe4c077f517a26312dc"
+          ],
+          "display_hwc_rgb_sha256": [
+            "1b09c4f25e83916dc2ed5f2531641db88bce7bc4582e35085959993331d83402",
+            "f532b32b490ce71ebe4b2065bdd31a4ee1cc9e252265288ef78aa22be4bf6561",
+            "a3fbf002b7521cf200cc074517a65eeabedf547b80d148cbcd7a5ecd3115cc1b",
+            "a86377ddfa2ea101d6b7f91262973f70286ab3d9795f389f012db23fec577238",
+            "ba4f9581f0faa7384bd5a8bed1700c38bf682eb2d0a5445dc1cc95bb39c3e47e",
+            "ba4f9581f0faa7384bd5a8bed1700c38bf682eb2d0a5445dc1cc95bb39c3e47e"
+          ],
+          "display_agent_centers_xy": [
+            [
+              173.5,
+              155.5
+            ],
+            [
+              173.5,
+              173.5
+            ],
+            [
+              191.5,
+              191.5
+            ],
+            [
+              209.5,
+              173.5
+            ],
+            [
+              209.5,
+              155.5
+            ],
+            [
+              209.5,
+              155.5
+            ]
+          ],
+          "effect_labels": [
+            "↓1",
+            "↘",
+            "↗",
+            "↑1",
+            "Still"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "bounce",
+          "title": "Wall bounce",
+          "note": "Collision reverses motion",
+          "start": [
+            7,
+            3
+          ],
+          "actions": [
+            2,
+            3,
+            3,
+            1,
+            2
+          ],
+          "events": [
+            "Rebound",
+            "",
+            "Rebound",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              3
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "82341f9c56ce9bb9ba963ee6eb00b97d3cf7ca34d7c9d4ec9fade6f4efb74025",
+            "d4c879936b3a7e1e32fa4b4fc52e6a1c987fc0370ddd432b1f9a7cd24676ffb3",
+            "76d8a2900e99f6753a81f64b40f612b37d1d8a6d43b6a477a454967d0cf00167",
+            "d4c879936b3a7e1e32fa4b4fc52e6a1c987fc0370ddd432b1f9a7cd24676ffb3",
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "9a2aef1a081afdb9c38bec9f23ec031cb54a5bfd46073f56c91f6a230bac3237"
+          ],
+          "display_hwc_rgb_sha256": [
+            "4884456d7e1950f03740e3fa10b406eb31f1e2efeed2e7af2e33cc489fd7b96b",
+            "0ad4ee8935e1ad7af7b9d0e54135b45a39ea21d2e0be61361c213c93d34f005c",
+            "68867da99e65233ee221b6d9d61e400425013cecfe350759336632c38d8833f7",
+            "0ad4ee8935e1ad7af7b9d0e54135b45a39ea21d2e0be61361c213c93d34f005c",
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "300bc592263e65a1044afe1e8d2922563a0bd5a287dc2d98fa1857c0cbfa5391"
+          ],
+          "display_agent_centers_xy": [
+            [
+              101.5,
+              173.5
+            ],
+            [
+              119.5,
+              173.5
+            ],
+            [
+              137.5,
+              173.5
+            ],
+            [
+              119.5,
+              173.5
+            ],
+            [
+              119.5,
+              191.5
+            ],
+            [
+              101.5,
+              191.5
+            ]
+          ],
+          "effect_labels": [
+            "Rebound",
+            "→1",
+            "Rebound",
+            "↓1",
+            "←1"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "row_gate",
+          "title": "Row gate",
+          "note": "Even rows block horizontal moves",
+          "start": [
+            8,
+            4
+          ],
+          "actions": [
+            3,
+            1,
+            3,
+            0,
+            3
+          ],
+          "events": [
+            "Gated",
+            "",
+            "",
+            "",
+            "Gated"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "dc4ce310ff8758cafbe915609acf4a2719f3d2c9ffc8cef71e50e968c71890a5",
+            "7c4062d9cd11d3dc223711a2fce56580d8ecac4e95d65af9310516fc9f39eb52",
+            "a3616260939f75368c1c4883c58437294d8792313cc63fef6ffe74230bb7b9e7",
+            "9b15680679ae991ee0a8e1ac12eccaf46a54d5fb35abcffa5d9f6eb49d76cb86",
+            "9b15680679ae991ee0a8e1ac12eccaf46a54d5fb35abcffa5d9f6eb49d76cb86"
+          ],
+          "display_hwc_rgb_sha256": [
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "7827917d058c3826b646d36a36fd4c959419d7e68c8a1d3062f1e1288fa64105",
+            "17e392592d054d340daa4622796618d0cad63d1b00a0ebb993f4db7b7d5e6026",
+            "42d0fca64bb83ebb2b66328dba57cef44187dba17be7f25d3d0fb24303d6ffbe",
+            "50ed5bd45ad314de2a5ebc5582f5812a252788fcc07d30ea1de56b7eed10c626",
+            "50ed5bd45ad314de2a5ebc5582f5812a252788fcc07d30ea1de56b7eed10c626"
+          ],
+          "display_agent_centers_xy": [
+            [
+              119.5,
+              191.5
+            ],
+            [
+              119.5,
+              191.5
+            ],
+            [
+              119.5,
+              209.5
+            ],
+            [
+              137.5,
+              209.5
+            ],
+            [
+              137.5,
+              191.5
+            ],
+            [
+              137.5,
+              191.5
+            ]
+          ],
+          "effect_labels": [
+            "Gated",
+            "↓1",
+            "→1",
+            "↑1",
+            "Gated"
+          ]
+        }
+      ],
+      "Combined rules": [
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "rotate_90+wind_south",
+          "title": "Rotation + wind",
+          "note": "Rotate, then push south",
+          "start": [
+            5,
+            12
+          ],
+          "actions": [
+            0,
+            0,
+            4,
+            1,
+            1
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              5,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              7,
+              14
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "7afbefc23d013cbc46551401bb596667e1f1a27db2f9159fa19b8724612fb71b",
+            "355ff0bdb43a50dabca497893d3a3a6954d362301aaf1295ef6f266aba1c17e5",
+            "80a992753b1d72bae2229c5252b8889f1de7b7ca491351a28db8991696738f40",
+            "ef09c30f4a0af5a7dabdfcc1ea5c08f90771ef7793657bdeb9af6f48b954d1e0",
+            "037f09902acb24fde19b8a9b2d8df08c8aac2c755b004339c534856a42e80220",
+            "ade31d307d299e96b3feef8b8bb7dd3f968b1e0f0f263978fc6d39f253f22147"
+          ],
+          "display_hwc_rgb_sha256": [
+            "cf0f0f874fdfc757b8ff5c14ae2c480aee2072f491f0bed580930d10e2cd68fb",
+            "c7887bc7d4ff0fefda88ce00cc1335f188b1eadb065a56f9f5e5548e7bd6c29e",
+            "9186d44ebf9ada775beac704c5a845ae869c3187886cce8d5445b1473af7e582",
+            "157f70a3eb59f09da06744991f42aaf66490d3899aacd96594a853879a783584",
+            "74fb3f75288e3f75ff9fc94bf46f50f81be41e4f40066f921ef54129fefceb8e",
+            "3ecbd736b2ded48ef06d6a26aae1ec80e26983df4727f2a40952d066779b43c0"
+          ],
+          "display_agent_centers_xy": [
+            [
+              263.5,
+              137.5
+            ],
+            [
+              281.5,
+              137.5
+            ],
+            [
+              299.5,
+              155.5
+            ],
+            [
+              299.5,
+              173.5
+            ],
+            [
+              281.5,
+              191.5
+            ],
+            [
+              263.5,
+              209.5
+            ]
+          ],
+          "effect_labels": [
+            "→1",
+            "↘",
+            "↓1",
+            "↙",
+            "↙"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "rotate_90+bounce",
+          "title": "Rotation + bounce",
+          "note": "Remapped action hits a wall",
+          "start": [
+            7,
+            5
+          ],
+          "actions": [
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "events": [
+            "Rebound",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "76d8a2900e99f6753a81f64b40f612b37d1d8a6d43b6a477a454967d0cf00167",
+            "d4c879936b3a7e1e32fa4b4fc52e6a1c987fc0370ddd432b1f9a7cd24676ffb3",
+            "82341f9c56ce9bb9ba963ee6eb00b97d3cf7ca34d7c9d4ec9fade6f4efb74025",
+            "9a2aef1a081afdb9c38bec9f23ec031cb54a5bfd46073f56c91f6a230bac3237",
+            "82341f9c56ce9bb9ba963ee6eb00b97d3cf7ca34d7c9d4ec9fade6f4efb74025",
+            "a72883c83f2e3d66c51e209e8b7fa162c1e91fd8a8b11a53632ba4db3705afd0"
+          ],
+          "display_hwc_rgb_sha256": [
+            "68867da99e65233ee221b6d9d61e400425013cecfe350759336632c38d8833f7",
+            "0ad4ee8935e1ad7af7b9d0e54135b45a39ea21d2e0be61361c213c93d34f005c",
+            "4884456d7e1950f03740e3fa10b406eb31f1e2efeed2e7af2e33cc489fd7b96b",
+            "300bc592263e65a1044afe1e8d2922563a0bd5a287dc2d98fa1857c0cbfa5391",
+            "4884456d7e1950f03740e3fa10b406eb31f1e2efeed2e7af2e33cc489fd7b96b",
+            "9eb2ad37fc86454494ec6a3bbd9f91901aa817492d2234fa2d41745daa7606dc"
+          ],
+          "display_agent_centers_xy": [
+            [
+              137.5,
+              173.5
+            ],
+            [
+              119.5,
+              173.5
+            ],
+            [
+              101.5,
+              173.5
+            ],
+            [
+              101.5,
+              191.5
+            ],
+            [
+              101.5,
+              173.5
+            ],
+            [
+              101.5,
+              155.5
+            ]
+          ],
+          "effect_labels": [
+            "Rebound",
+            "←1",
+            "↓1",
+            "↑1",
+            "↑1"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "repeat_3+rotate_180+wind_south",
+          "title": "Repeat + rotation + wind",
+          "note": "×3, 180°, south wind",
+          "start": [
+            8,
+            13
+          ],
+          "actions": [
+            3,
+            3,
+            4,
+            1,
+            2
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              8,
+              13
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "037f09902acb24fde19b8a9b2d8df08c8aac2c755b004339c534856a42e80220",
+            "1d3cdb066d2c78f5197214eafd31fcc55b6f81be23a7f078f3f6203f9a16f5a2",
+            "d69d2e791a0cdab4e0aa664a66b7c4d42ebbc5085d07fc8345ef079c4b23e6b9",
+            "9a6806f657f3a442539adc453fe0f0ce71a9ccd6504d95f085ad271417eefc30",
+            "1d3cdb066d2c78f5197214eafd31fcc55b6f81be23a7f078f3f6203f9a16f5a2",
+            "d4f19c6c8fea0d0684ea98fc8627055484024e8065fb941c509a79d9e2a808dd"
+          ],
+          "display_hwc_rgb_sha256": [
+            "74fb3f75288e3f75ff9fc94bf46f50f81be41e4f40066f921ef54129fefceb8e",
+            "90924006953bef38fb985e5b60709d72728c138f76a114f6e51937a2f122fd58",
+            "c55e6a6ea0d6bdc083d688e26d550e432f33818d744e15e25d12fcdf164177bb",
+            "3bfe2ff0ac5e32bc880d663e2036efad2bac28caca74d40eb919dd31d58f141b",
+            "90924006953bef38fb985e5b60709d72728c138f76a114f6e51937a2f122fd58",
+            "a6e3b341e79577f20e8b45d1c1edd52df7a77dace0150cb9dfc8691d99c54a09"
+          ],
+          "display_agent_centers_xy": [
+            [
+              281.5,
+              191.5
+            ],
+            [
+              227.5,
+              209.5
+            ],
+            [
+              227.5,
+              227.5
+            ],
+            [
+              227.5,
+              245.5
+            ],
+            [
+              227.5,
+              209.5
+            ],
+            [
+              263.5,
+              227.5
+            ]
+          ],
+          "effect_labels": [
+            "↓1 ←3",
+            "↓1",
+            "↓1",
+            "↑2",
+            "↓1 →2"
+          ]
+        },
+        {
+          "setting": "FINAL_MG_singles",
+          "seed": 225000,
+          "rule": "rotate_180+wind_south+field_column_split+reflect_horizontal+row_gate",
+          "title": "Five-rule composition",
+          "note": "180°, wind, field, reflection, gate",
+          "start": [
+            7,
+            14
+          ],
+          "actions": [
+            3,
+            0,
+            3,
+            0,
+            3
+          ],
+          "events": [
+            "",
+            "",
+            "Gated",
+            "",
+            "Gated"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "ba13a2cfed22be9557d49f7f6c4ab0e1c39ea887c977350741f806481268ede3",
+          "states": [
+            [
+              7,
+              14
+            ],
+            [
+              7,
+              15
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "ef09c30f4a0af5a7dabdfcc1ea5c08f90771ef7793657bdeb9af6f48b954d1e0",
+            "3fe289efddd3a057a6938d3be8c9eaa825fb3be4f6ec0ff709cf894bd88f7a52",
+            "be07957ef62462b3154e6c6b3f0c396f7d376ab47e2117a3f555c8e8746e758a",
+            "be07957ef62462b3154e6c6b3f0c396f7d376ab47e2117a3f555c8e8746e758a",
+            "15172e7daf2b087e6a2acc367271308e0e882401345ac2cca9912ac63b4ceea2",
+            "15172e7daf2b087e6a2acc367271308e0e882401345ac2cca9912ac63b4ceea2"
+          ],
+          "display_hwc_rgb_sha256": [
+            "157f70a3eb59f09da06744991f42aaf66490d3899aacd96594a853879a783584",
+            "7d8b75e3a85ed0c64d6449a97c12f46a2acf1ec09d20df427e3d19071cfb2b12",
+            "da745147c4841ca4dcef0f81a72e94991d49b84df6ed05e26b6b15ab33ca56c5",
+            "da745147c4841ca4dcef0f81a72e94991d49b84df6ed05e26b6b15ab33ca56c5",
+            "8db804475ab5b06ad6b715c59830438a6584d522b498613f7d09ade4ef4c8a5e",
+            "8db804475ab5b06ad6b715c59830438a6584d522b498613f7d09ade4ef4c8a5e"
+          ],
+          "display_agent_centers_xy": [
+            [
+              299.5,
+              173.5
+            ],
+            [
+              317.5,
+              173.5
+            ],
+            [
+              317.5,
+              191.5
+            ],
+            [
+              317.5,
+              191.5
+            ],
+            [
+              317.5,
+              209.5
+            ],
+            [
+              317.5,
+              209.5
+            ]
+          ],
+          "effect_labels": [
+            "→1",
+            "↓1",
+            "Gated",
+            "↓1",
+            "Gated"
+          ]
+        }
+      ]
+    },
+    "kd_continuous_rgb_transitions": {
+      "KeyDoor": [
+        {
+          "setting": "FINAL_KD1",
+          "seed": 225017,
+          "rule": "repeat_1",
+          "title": "One key",
+          "note": "Ordinary motion",
+          "start": {
+            "position": [
+              4,
+              5
+            ],
+            "keys": 0
+          },
+          "actions": [
+            3,
+            0,
+            1,
+            3,
+            3
+          ],
+          "events": [
+            "Blocked",
+            "Key 1",
+            "",
+            "Enter",
+            "Cross"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "6b8163827f66ab25b7dc53c31df86ba427bd08fc1942b2d71d4873d68d40c7c5",
+          "states": [
+            {
+              "position": [
+                4,
+                5
+              ],
+              "keys": 0
+            },
+            {
+              "position": [
+                4,
+                5
+              ],
+              "keys": 0
+            },
+            {
+              "position": [
+                3,
+                5
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                4,
+                5
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                4,
+                6
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                4,
+                7
+              ],
+              "keys": 1
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "158f4cda26d7105321f5ddb4e251f9212027543b8f3d1e7c1cfd2d4c794c36a9",
+            "158f4cda26d7105321f5ddb4e251f9212027543b8f3d1e7c1cfd2d4c794c36a9",
+            "24eeb54e6b9ff99eddf8e0c62a16d10a5b9326b0d9469b09cf84a2f1e7195a04",
+            "085846aa96ee920a60f9d444f6c2aa3f95a22c8972a459fb1a11b3c4ad181e6c",
+            "2b1dbc00bdaf660395d3195f090e94d60dbab83276e75711aa1b22a0bc0644d7",
+            "c9ca63486f0b497fcb1e40675c60a2cfdb835badfefc9c26150c421a990e4ac6"
+          ],
+          "display_hwc_rgb_sha256": [
+            "1b7c0a3306dc710790fa040b5ca466b423499d03a585898c1b8cc2da8a87c515",
+            "1b7c0a3306dc710790fa040b5ca466b423499d03a585898c1b8cc2da8a87c515",
+            "7a8ce2eca27abac7a3213ac667051b6aac125b5e7fe72c1eda2fe6d0d80fbba5",
+            "550a3cd505bcd747920d25d8a136c6d7e3e5a130fa865869247db51f33e807fd",
+            "db049fbb6c31a12d04cc51e4e7cb090a2961ff65474fd3f6ab18ddbcff1e7665",
+            "1ea0bb65ab09b4e6f50676393fe19fba064c6ca986616c729e7e9d44624dfb3f"
+          ],
+          "display_agent_centers_xy": [
+            [
+              146.5,
+              122.5
+            ],
+            [
+              146.5,
+              122.5
+            ],
+            [
+              146.5,
+              98.5
+            ],
+            [
+              146.5,
+              122.5
+            ],
+            [
+              170.5,
+              122.5
+            ],
+            [
+              194.5,
+              122.5
+            ]
+          ],
+          "effect_labels": [
+            "Blocked",
+            "Key 1",
+            "",
+            "Enter",
+            "Cross"
+          ]
+        },
+        {
+          "setting": "FINAL_KD4",
+          "seed": 225045,
+          "rule": "rotate_180+reflect_horizontal+bounce",
+          "title": "Two keys",
+          "note": "180°, reflection, bounce",
+          "start": {
+            "position": [
+              7,
+              4
+            ],
+            "keys": 0
+          },
+          "actions": [
+            0,
+            3,
+            3,
+            1,
+            2
+          ],
+          "events": [
+            "Key 1",
+            "Enter",
+            "Cross",
+            "",
+            "Key 2"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_694fd99608e8dfff.json",
+          "recipe_sha256": "05599eabdc64af20adbbe840ec1e9893acf11723c35ffe47c19d8fd6b12821d0",
+          "environment_sha256": "3f06ba4d9289cc107297cacb5f0f8bd9afbf527c7211d0e13690aea118ec9750",
+          "states": [
+            {
+              "position": [
+                7,
+                4
+              ],
+              "keys": 0
+            },
+            {
+              "position": [
+                8,
+                4
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                8,
+                5
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                8,
+                6
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                7,
+                6
+              ],
+              "keys": 1
+            },
+            {
+              "position": [
+                7,
+                7
+              ],
+              "keys": 3
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "2a1ee3ab310a9379d841be94e546a4f1424e5f77e06bebdb94ec2c8ddbad1d99",
+            "af525bf88e4ad741f9ce1210de51685d009b80abee49487a5d47b5bcdb081a7c",
+            "aeea475c32d8deeecd8015ec687ddd3a588c14e1008c8a1f5806e28ac477b9c2",
+            "0c78e9c56108eac85f061c12c9133fc649d909cd225ae87e66b4e7a1bf986eb5",
+            "48fd6d33cce98990bacc1e97cdabafbb6f115681f06bdfa6eb880df15c131ddd",
+            "412bd6fad41aa3a62a933eb38a45ef5ec971efc025a8cc985e58b84ef5c6c92e"
+          ],
+          "display_hwc_rgb_sha256": [
+            "3587d4a2b17bc59dcfd14397cef9a03f41dad4d0298fb756b225f2b1f1fc6f28",
+            "207b252e008baccfa183698784bdf2d07c1586d7e61af941ee2436ffc4ceb6b3",
+            "e09c863478a1220b42a1c62466b8b83d81b67f906d26fe4af2d045ce8634c36b",
+            "25c9795e7bad428ddfc840fc8c803428e078f2cfa278498886eee0bceb6ec08b",
+            "3e33baa65b9692f867a321bcafe6d0df4c2ec8cc888532434fe0d99e4b262bec",
+            "5d3da85e38f3a91a40fcc446b7bc01f6e6af960df4634ef2b9ad3071ee1f93be"
+          ],
+          "display_agent_centers_xy": [
+            [
+              122.5,
+              194.5
+            ],
+            [
+              122.5,
+              218.5
+            ],
+            [
+              146.5,
+              218.5
+            ],
+            [
+              170.5,
+              218.5
+            ],
+            [
+              170.5,
+              194.5
+            ],
+            [
+              194.5,
+              194.5
+            ]
+          ],
+          "effect_labels": [
+            "Key 1",
+            "Enter",
+            "Cross",
+            "",
+            "Key 2"
+          ]
+        }
+      ],
+      "Continuous2D": [
+        {
+          "setting": "STRICT_C2D/XSCALE",
+          "seed": 21003000,
+          "rule": "scale_x_140",
+          "title": "Horizontal scaling",
+          "note": "Only the x component scales",
+          "start": [
+            0.34,
+            0.6
+          ],
+          "actions": [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "events": [
+            "x ×1.4",
+            "x ×1.4",
+            "Vertical",
+            "x ×1.4",
+            "x ×1.4"
+          ],
+          "display_crop": [
+            17,
+            19,
+            32
+          ],
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.34,
+              0.6
+            ],
+            [
+              0.40434671708797637,
+              0.5540380592228739
+            ],
+            [
+              0.4686934341759527,
+              0.5080761184457477
+            ],
+            [
+              0.4686934341759527,
+              0.5730761184457471
+            ],
+            [
+              0.5330401512639285,
+              0.6190380592228732
+            ],
+            [
+              0.5973868683519037,
+              0.5730761184457471
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "1d4d81003dd40796e8558209f27c69049033d0e2b41e60e2c908f992a993d18a",
+            "038d9475eb52a892de560be0e9db7c9bb4224b0755404ec75cfd8d965a5edf9a",
+            "48ad3e46c20fee8d69fe37f2bc64d8495dbae5e2026f1083a79c01d3d7be6d39",
+            "4084211a92016f4197a427fd7dcb7ed8dcb88112fbdd0ccfa4b4124fa77562e0",
+            "50b6df668a9cc03b0971657737ee38907e8de8e4834a985690f5192fe8328085",
+            "878042e6f39643cb46edadc3bc3a36850885bc2de9950eb0c528bede2659d515"
+          ],
+          "display_hwc_rgb_sha256": [
+            "c7f48e3d99afa687d23279ebb5b500bb53045c4956421ad2ec0ae8413d376030",
+            "7fcbf9888afe31c453edb90268a6cf59cd96b51122a62f863022f6ef71ea9740",
+            "a6f7f1c1c81fcc48c7eea7cf6af65096cf52d91d7e47bbc9f51c51e4182d7c23",
+            "62e080876e7e437b985e9bacf69d6c9b4e10fbd30f42534bcbe52022c758e29a",
+            "a8467f8ac817ab28a9d93f379cca9454f8dad8d94ed8a2a06a6297dc6a326bc0",
+            "19e251d665ca8df60bec3125d75f7b60439906d68b4fe784d49d819221616568"
+          ],
+          "display_agent_centers_xy": [
+            [
+              53.5,
+              233.5
+            ],
+            [
+              101.5,
+              197.5
+            ],
+            [
+              161.5,
+              161.5
+            ],
+            [
+              161.5,
+              209.5
+            ],
+            [
+              209.5,
+              245.5
+            ],
+            [
+              257.5,
+              209.5
+            ]
+          ],
+          "effect_labels": [
+            "x ×1.4",
+            "x ×1.4",
+            "Vertical",
+            "x ×1.4",
+            "x ×1.4"
+          ]
+        },
+        {
+          "setting": "STRICT_C2D/DRIFT",
+          "seed": 21003000,
+          "rule": "drift_n_250",
+          "title": "North drift",
+          "note": "Drift persists at zero control",
+          "start": [
+            0.34,
+            0.6
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Drift ↑",
+            "Drift ↑",
+            "Drift ↑"
+          ],
+          "display_crop": [
+            17,
+            19,
+            32
+          ],
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.34,
+              0.6
+            ],
+            [
+              0.40500000000000036,
+              0.5837499999999997
+            ],
+            [
+              0.4700000000000007,
+              0.5674999999999993
+            ],
+            [
+              0.4700000000000007,
+              0.5512499999999995
+            ],
+            [
+              0.4700000000000007,
+              0.5349999999999996
+            ],
+            [
+              0.4700000000000007,
+              0.5187499999999997
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "1d4d81003dd40796e8558209f27c69049033d0e2b41e60e2c908f992a993d18a",
+            "b0f42417a1dc6ce0b903050422dc4d6849a62251dab64e735789b0a508572955",
+            "4084211a92016f4197a427fd7dcb7ed8dcb88112fbdd0ccfa4b4124fa77562e0",
+            "f335027ff6d9fbd0aad48ceecaa381791127780279539f3e12d4afd7234e1071",
+            "da85836457ba3820235526e6b1e81683382ac6763caa54d7d8a444d92392faa6",
+            "dc6701f484a8d4f76fe44e2c3e63239e21a61676ff217cc4dd18f6c285a1df7d"
+          ],
+          "display_hwc_rgb_sha256": [
+            "c7f48e3d99afa687d23279ebb5b500bb53045c4956421ad2ec0ae8413d376030",
+            "fc76e1f63712ddfbd9e0e158196bc7e13649f0ab5e0b18d25b43b3a5caa06ea4",
+            "62e080876e7e437b985e9bacf69d6c9b4e10fbd30f42534bcbe52022c758e29a",
+            "b46ff1d6eac28733d6ff3393fe30e222d1a465324c16d8d3745c953cc32744c0",
+            "46c0b987e0ebae1139b4a94089956acf8b3a704217bd1ce2a5d9b70931333c48",
+            "ae81e9af5699456f5f9e1939cb61c5a57ce904c58ed13f4dfc144c53b5fc9f3a"
+          ],
+          "display_agent_centers_xy": [
+            [
+              53.5,
+              233.5
+            ],
+            [
+              113.5,
+              221.5
+            ],
+            [
+              161.5,
+              209.5
+            ],
+            [
+              161.5,
+              197.5
+            ],
+            [
+              161.5,
+              185.5
+            ],
+            [
+              161.5,
+              173.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Drift ↑",
+            "Drift ↑",
+            "Drift ↑"
+          ]
+        },
+        {
+          "setting": "STRICT_C2D/FIELD",
+          "seed": 21003000,
+          "rule": "field_rot_p60",
+          "title": "Local rotation",
+          "note": "60° clockwise on right half",
+          "start": [
+            0.36,
+            0.51
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.36,
+              0.51
+            ],
+            [
+              0.4250000000000003,
+              0.51
+            ],
+            [
+              0.49000000000000066,
+              0.51
+            ],
+            [
+              0.5550000000000002,
+              0.51
+            ],
+            [
+              0.5875000000000008,
+              0.5662916512459888
+            ],
+            [
+              0.6200000000000014,
+              0.6225833024919776
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "7ab0e2e1474c1532fe790370ca54fe29425f117ae3d4b5df34048b22a1957b9f",
+            "74f3815af3ccbaebde830a841954526aa543578b22c77d566c0bd96d60cdb244",
+            "0207832c02b68fdcd9b5a596d20f7dd37902904e43703ece9f0c81ce0715813d",
+            "f9d15ee99950271efe7d10f4d02ae5c66bc21b98ca3a094d4e3bb7168122ee6d",
+            "d40d9ac03c1504ae5e9bb1a4a0111c7718a4d12484a57505a177d1dd0a16ce7b",
+            "5ad9564964a54ad76d9f1d38f7b277f3be1ca037ba318ea1c9149e600f09f5a3"
+          ],
+          "display_hwc_rgb_sha256": [
+            "ec6bff4effa1844f0e6933f807247adf4b6d79e33a34dcacbaee7c1119e1f688",
+            "f552b44e1f3c80136a54de627b12bf8ff068fe580621aa20d706149d47ebae79",
+            "7080def856769bb8d59e2f4bb68ea4b8d89847364691d785eec7777995cee78d",
+            "7968df9dcc8d69f65a11a6b753e9aa16cf8f491d3e53628baa4dff7cbb67379d",
+            "72b3a9b3c01bc7394321bc471621241268165a2d9ac38161fade552e07281c21",
+            "3ec74b7c5268a04c596344b2d47ef83f907b13a25d1903768251e1e82e42dae6"
+          ],
+          "display_agent_centers_xy": [
+            [
+              140.5,
+              194.5
+            ],
+            [
+              164.5,
+              194.5
+            ],
+            [
+              188.5,
+              194.5
+            ],
+            [
+              212.5,
+              194.5
+            ],
+            [
+              224.5,
+              218.5
+            ],
+            [
+              236.5,
+              236.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ]
+        },
+        {
+          "setting": "C2D_pairs_01",
+          "seed": 21003000,
+          "rule": "rot_p40+scale_x_75",
+          "title": "Scaling + rotation",
+          "note": "Horizontal ×0.75, then 40°",
+          "start": [
+            0.26,
+            0.53
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_e4c58151a827e21e.json",
+          "recipe_sha256": "aca5b819b8a2b0f6f15f476f66f9b9a77da8b3d2fbecca613cea901db3138c0c",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.26,
+              0.53
+            ],
+            [
+              0.29734466660205017,
+              0.5613358959722188
+            ],
+            [
+              0.3346893332041003,
+              0.5926717919444375
+            ],
+            [
+              0.3720339998061505,
+              0.6240076879166563
+            ],
+            [
+              0.40937866640820064,
+              0.655343583888875
+            ],
+            [
+              0.4467233330102508,
+              0.6866794798610938
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "4b75b33f7295f5745d47a9e6c51e196f09e70590090498536f3231509e47a1ae",
+            "9c6501edf6984eb37d1fb57f7fee0db1a63c0e74c24178d95213ed79a1a4ed08",
+            "e9f43be4f8d3bdfc98c900562696f5df34f2c1efc0d81cf5920f6a288db67a35",
+            "5521e5445859850d1b0484e19f9c945c20cf019f3ab1ea8bc7ee1135e494cf82",
+            "093d65397fb44494b982fff2637e658e5070cbeccc5f34fa95812fe8a13111ad",
+            "fd3f8ada827c978936dcd4926ec35a5e135af39dee0129a076ee60e51ce81ba6"
+          ],
+          "display_hwc_rgb_sha256": [
+            "b0cd20b6ad915b6f02629b5fcda78da06f1f531ed417d636fef068918f9b213d",
+            "65ac285c17e76a177fa6077fdb0d3d22fec3e608bfe3f660f57f2355b5d680bf",
+            "44ab9c40a973f09a07b996cb06755ce9094cd0388b9feaf28f11cf8638c100a2",
+            "2d4aed1ef771f37f2498fb102942a4816a8b10c6df30d6582991554aca09bed4",
+            "8c57d5a8d674b502bc18bfc67a52b9973a89cb9cc3aae251ae0bb63e5f7a14b0",
+            "bc9060696a0d7aeb77498fcf0c223adab6df21fe8dc4bd7f6141fb098fa84d78"
+          ],
+          "display_agent_centers_xy": [
+            [
+              98.5,
+              200.5
+            ],
+            [
+              116.5,
+              212.5
+            ],
+            [
+              128.5,
+              224.5
+            ],
+            [
+              140.5,
+              236.5
+            ],
+            [
+              158.5,
+              248.5
+            ],
+            [
+              170.5,
+              260.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "C2D_triples_01",
+          "seed": 21003000,
+          "rule": "rot_p40+scale_x_75+drift_n_150",
+          "title": "Scaling + rotation + drift",
+          "note": "Same pair plus a north drift",
+          "start": [
+            0.26,
+            0.53
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_ff90ab14eb7c8a1d.json",
+          "recipe_sha256": "8e3696fb9f1bf2bbf558b6df490177df8d428dd8f126607b17b3a47837f74eac",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.26,
+              0.53
+            ],
+            [
+              0.29734466660205033,
+              0.5515858959722184
+            ],
+            [
+              0.33468933320410066,
+              0.5731717919444368
+            ],
+            [
+              0.372033999806151,
+              0.5947576879166552
+            ],
+            [
+              0.4093786664082013,
+              0.6163435838888736
+            ],
+            [
+              0.44672333301025163,
+              0.6379294798610919
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "4b75b33f7295f5745d47a9e6c51e196f09e70590090498536f3231509e47a1ae",
+            "9c6501edf6984eb37d1fb57f7fee0db1a63c0e74c24178d95213ed79a1a4ed08",
+            "b9b3ea5050cbe35ef36b833ba4bfc9bf7ca17664e2efd6ac33f325ef6d937595",
+            "53918398777c1efd38f7b52cf1ba2d6a370907845619afb60e71757ac7a502b9",
+            "9514222fdde84e2d532deea52864dfb143b689a4a60901b897b405031a15e7ee",
+            "95ed61f1151a25b82afd6fd3c2e9087e4dea3211d8920beefac7da74d44a65b2"
+          ],
+          "display_hwc_rgb_sha256": [
+            "b0cd20b6ad915b6f02629b5fcda78da06f1f531ed417d636fef068918f9b213d",
+            "65ac285c17e76a177fa6077fdb0d3d22fec3e608bfe3f660f57f2355b5d680bf",
+            "ac6e8019f4183522f6b7ace96dda63326d62b79ecd03b335f6f90394f726d4ab",
+            "803edad04bc0b6161c7b6f6a85f61591e14669ce58606804ba2d1121df6a3cd1",
+            "3057f21ec200ded9b6651ce8597eb389fce5b67b833e62a411ae1db83aa4e7c3",
+            "3c049f2b3be227c431e7340320fa0959a172abd9a418c7ef9dbb50d73fe0a57a"
+          ],
+          "display_agent_centers_xy": [
+            [
+              98.5,
+              200.5
+            ],
+            [
+              116.5,
+              212.5
+            ],
+            [
+              128.5,
+              218.5
+            ],
+            [
+              140.5,
+              224.5
+            ],
+            [
+              158.5,
+              236.5
+            ],
+            [
+              170.5,
+              242.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ],
+      "Native continuous control": [
+        {
+          "setting": "NATIVE_CNN/PointMass",
+          "seed": 325000,
+          "rule": "rot_p000+gain_p400+damp_100",
+          "title": "PointMass, gain +4",
+          "note": "25 simulator steps per action",
+          "start": {
+            "previous": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "current": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "step": 0
+          },
+          "actions": [
+            [
+              0.65,
+              0
+            ],
+            [
+              0.65,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -0.65,
+              0
+            ],
+            [
+              -0.65,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_c2ad941e8d49c46a.json",
+          "recipe_sha256": "a0772c1966fa5e4b50bbd601ddac5832fe1597d7d1fbe7f8c913d181020fa084",
+          "environment_sha256": "b1a38c569f4f894a80fa48b2fb351e0bfbf8c99c6c7f5bf22c0eb275c96feccb",
+          "states": [
+            {
+              "previous": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "step": 0
+            },
+            {
+              "previous": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.06753733439309458,
+                0.0,
+                0.2082088853563515,
+                0.0
+              ],
+              "step": 1
+            },
+            {
+              "previous": [
+                0.06753733439309458,
+                0.0,
+                0.2082088853563515,
+                0.0
+              ],
+              "current": [
+                0.18509498410311334,
+                0.0,
+                0.24968338632295559,
+                0.0
+              ],
+              "step": 2
+            },
+            {
+              "previous": [
+                0.18509498410311334,
+                0.0,
+                0.24968338632295559,
+                0.0
+              ],
+              "current": [
+                0.24507917590115397,
+                0.0,
+                0.049736080329486856,
+                0.0
+              ],
+              "step": 3
+            },
+            {
+              "previous": [
+                0.24507917590115397,
+                0.0,
+                0.049736080329486856,
+                0.0
+              ],
+              "current": [
+                0.18949048825505532,
+                0.0,
+                -0.1983016275168508,
+                0.0
+              ],
+              "step": 4
+            },
+            {
+              "previous": [
+                0.18949048825505532,
+                0.0,
+                -0.1983016275168508,
+                0.0
+              ],
+              "current": [
+                0.0743129682893063,
+                0.0,
+                -0.24770989429768728,
+                0.0
+              ],
+              "step": 5
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "90b9acbc90fa1958bb281f8a77fa30b591d84acbfffcd0772af6b234d3117335",
+            "af0d25fc54c5d039d21ccf60d675682916debc2c317e210d6606aba55fa49be2",
+            "8d33303e0314b54f9d564c5d464edaa790c39511153fbcc9b06c9fcd6b2ac336",
+            "075c0a5638e764627e2565994c7ab27a04fff1a5dc763980d9550aa8e036115c",
+            "c959e2ef89e8df3fa285d1ae5f79d36c37d44e3a9870ecd4d941a64f69f8e14f",
+            "e619dc140cf2931a6f22d158ddfc22bfe1713dec94297aabcf2842d5cba57049"
+          ],
+          "display_hwc_rgb_sha256": [
+            "6914376cd978e6c46872cd4bead06cc5d6232be2c4e1b48d4e0743717f7af907",
+            "881864fc62151f375ca1edace79e4684f77f750d0bda40b5aa7bb2e70f867c1f",
+            "3e3cba82f90cfcf0ef18fae67c85ccc33da2da002e6c331c6df6604cdea99d42",
+            "750b8b059fcf74214c6eb6ab16620855be4ea0fed8c99c2eb38febc25abeaa9c",
+            "b6d80fdd6efcfa981be5ec519003ebb3b88a1744c034524b826a11e80ddbc36e",
+            "f1da1c4fe1a9344f1cb1dae82b0767fd3161bca44976940ffb6d864846e58343"
+          ],
+          "display_agent_centers_xy": [
+            [
+              191.5,
+              287.5
+            ],
+            [
+              212.5,
+              287.5
+            ],
+            [
+              249.5,
+              287.5
+            ],
+            [
+              268.5,
+              287.5
+            ],
+            [
+              250.875,
+              287.5
+            ],
+            [
+              214.66666666666666,
+              287.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "NATIVE_CNN/PointMass",
+          "seed": 325000,
+          "rule": "rot_p000+gain_m400+damp_100",
+          "title": "PointMass, gain −4",
+          "note": "25 simulator steps per action",
+          "start": {
+            "previous": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "current": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "step": 0
+          },
+          "actions": [
+            [
+              0.65,
+              0
+            ],
+            [
+              0.65,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -0.65,
+              0
+            ],
+            [
+              -0.65,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_c2ad941e8d49c46a.json",
+          "recipe_sha256": "a0772c1966fa5e4b50bbd601ddac5832fe1597d7d1fbe7f8c913d181020fa084",
+          "environment_sha256": "b1a38c569f4f894a80fa48b2fb351e0bfbf8c99c6c7f5bf22c0eb275c96feccb",
+          "states": [
+            {
+              "previous": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "step": 0
+            },
+            {
+              "previous": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "current": [
+                -0.06753733439309458,
+                0.0,
+                -0.2082088853563515,
+                0.0
+              ],
+              "step": 1
+            },
+            {
+              "previous": [
+                -0.06753733439309458,
+                0.0,
+                -0.2082088853563515,
+                0.0
+              ],
+              "current": [
+                -0.18509498410311334,
+                0.0,
+                -0.24968338632295559,
+                0.0
+              ],
+              "step": 2
+            },
+            {
+              "previous": [
+                -0.18509498410311334,
+                0.0,
+                -0.24968338632295559,
+                0.0
+              ],
+              "current": [
+                -0.24507917590115397,
+                0.0,
+                -0.049736080329486856,
+                0.0
+              ],
+              "step": 3
+            },
+            {
+              "previous": [
+                -0.24507917590115397,
+                0.0,
+                -0.049736080329486856,
+                0.0
+              ],
+              "current": [
+                -0.18949048825505532,
+                0.0,
+                0.1983016275168508,
+                0.0
+              ],
+              "step": 4
+            },
+            {
+              "previous": [
+                -0.18949048825505532,
+                0.0,
+                0.1983016275168508,
+                0.0
+              ],
+              "current": [
+                -0.0743129682893063,
+                0.0,
+                0.24770989429768728,
+                0.0
+              ],
+              "step": 5
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "90b9acbc90fa1958bb281f8a77fa30b591d84acbfffcd0772af6b234d3117335",
+            "2a836b55b1ba431b14b31cd2db4c8b24fa8cc62044477ce9f2380985f18c2528",
+            "a8f227459e12dc7ad93426aa882b5621056b791b486c777cd081ce15cd86faae",
+            "3f475fc3c52af204f009bb4e1653e9c9f2cb40e406bd28b2d132d50e7eaa5880",
+            "66e59ff336ba6a6ae5847af3007400bbd50a030a88d6d5f1e9389d53ca1e06f7",
+            "b51b95e60b9f18e20e7851fdc70d7d45ff4d155b2fe0b2c20113027a8117b311"
+          ],
+          "display_hwc_rgb_sha256": [
+            "6914376cd978e6c46872cd4bead06cc5d6232be2c4e1b48d4e0743717f7af907",
+            "576e993e7a7a1fd4db2ec0cd2c2b672126294519049645df8bc6c52b3ba066ab",
+            "f4a1fc0d53d4d95522c57d36bd50257bcb91134983879bee4dc065e044dd0480",
+            "13aa093d451690e8d0e1f333a51b3b16f80c2c6f3802c6b08cd22b0154a3aa0d",
+            "a21c89436e21cb6b92cca827d09af861ebaaed1b746478e70d5c1b8fb36484c0",
+            "7f0fd0a34edbaa5d7ea3cf3c6c279d2cce8918fabd74f89fcefbc43067743d6c"
+          ],
+          "display_agent_centers_xy": [
+            [
+              191.5,
+              287.5
+            ],
+            [
+              170.5,
+              287.5
+            ],
+            [
+              133.5,
+              287.5
+            ],
+            [
+              114.5,
+              287.5
+            ],
+            [
+              132.125,
+              287.5
+            ],
+            [
+              168.33333333333334,
+              287.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "NATIVE_CNN/Reacher",
+          "seed": 337000,
+          "rule": "rot_p000+gain_p400+damp_100",
+          "title": "Reacher, gain +4",
+          "note": "12 simulator steps per action",
+          "start": {
+            "previous": [
+              0.2,
+              -0.8,
+              0.0,
+              0.0
+            ],
+            "current": [
+              0.2,
+              -0.8,
+              0.0,
+              0.0
+            ],
+            "step": 0
+          },
+          "actions": [
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_bdfb3e0f0545b8d0.json",
+          "recipe_sha256": "3ce25c02d28150d2962669d28cdf3891a8e6896f29c51c1ab88c567c80ac3a52",
+          "environment_sha256": "0c9afc4d8db43a0c4635e1172756200b597310b70a90da9c2c407e99fac48519",
+          "states": [
+            {
+              "previous": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "step": 0
+            },
+            {
+              "previous": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.9635946733523056,
+                -0.09116820912338403,
+                4.999915732587066,
+                3.5514463055743377
+              ],
+              "step": 1
+            },
+            {
+              "previous": [
+                0.9635946733523056,
+                -0.09116820912338403,
+                4.999915732587066,
+                3.5514463055743377
+              ],
+              "current": [
+                2.4544495756481695,
+                0.7089448222998097,
+                7.074716219532882,
+                3.0005486771533922
+              ],
+              "step": 2
+            },
+            {
+              "previous": [
+                2.4544495756481695,
+                0.7089448222998097,
+                7.074716219532882,
+                3.0005486771533922
+              ],
+              "current": [
+                4.295321167958828,
+                1.3313117490676285,
+                7.990558509581379,
+                2.324253274750027
+              ],
+              "step": 3
+            },
+            {
+              "previous": [
+                4.295321167958828,
+                1.3313117490676285,
+                7.990558509581379,
+                2.324253274750027
+              ],
+              "current": [
+                6.23400554430475,
+                1.8672994260786349,
+                8.092773102683525,
+                2.2478448183113957
+              ],
+              "step": 4
+            },
+            {
+              "previous": [
+                6.23400554430475,
+                1.8672994260786349,
+                8.092773102683525,
+                2.2478448183113957
+              ],
+              "current": [
+                8.16572860119459,
+                2.4606428495031407,
+                7.983247150668041,
+                2.7573230808484794
+              ],
+              "step": 5
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "5c08ff5d77549e480ac5b4fa9beca1ae525430c407f9cbd81998f6e90285a129",
+            "c2d6cd7d5127a00e0acdf81555fc358f313a2481a81bb40ecea62ce2f8e76633",
+            "f42f1654a40c25332123b9a31bc971fd86e0f9056ec702f0c02e6b67ce6e9353",
+            "aef3de61ccedac53b2cc1bc9e4e93e3f5bdce0ec731dd24b624176c39db34a59",
+            "15ea870d01990472004642aa2a1ceeb077d1304e8ec702e21ede813f5a05ea49",
+            "4c302174520e2c76e69efa9571f1f60c5010c0b80ff905a95de9880f1ae76500"
+          ],
+          "display_hwc_rgb_sha256": [
+            "b6a0564c924c4b01925e6f74ffdd5979d3b69790c2f2fdee8c1609553dff1e9a",
+            "652f0f670648b37fc1c6199152ef55675c6c447f84f2229b62043c465fa05ada",
+            "404998135d4ea0d1098056ef36a631b0e92773d44bbdc42247c15ed38f6dca9f",
+            "6a3746e0be5df687efa1aa6d016c7591e1421fc7a8828386dfed420776d5aafb",
+            "496eda828b98eeb6797631a0f1c7e0c80ba97b2bbfd555b5cc7a3682c12e98be",
+            "1b2f4d5399e51995f138a958f22a02b65bd14616cbac6fe22db352f325c76d50"
+          ],
+          "display_agent_centers_xy": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "NATIVE_CNN/Reacher",
+          "seed": 337000,
+          "rule": "rot_p000+gain_m400+damp_100",
+          "title": "Reacher, gain −4",
+          "note": "12 simulator steps per action",
+          "start": {
+            "previous": [
+              0.2,
+              -0.8,
+              0.0,
+              0.0
+            ],
+            "current": [
+              0.2,
+              -0.8,
+              0.0,
+              0.0
+            ],
+            "step": 0
+          },
+          "actions": [
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ],
+            [
+              0.35,
+              0.2
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_bdfb3e0f0545b8d0.json",
+          "recipe_sha256": "3ce25c02d28150d2962669d28cdf3891a8e6896f29c51c1ab88c567c80ac3a52",
+          "environment_sha256": "0c9afc4d8db43a0c4635e1172756200b597310b70a90da9c2c407e99fac48519",
+          "states": [
+            {
+              "previous": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "current": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "step": 0
+            },
+            {
+              "previous": [
+                0.2,
+                -0.8,
+                0.0,
+                0.0
+              ],
+              "current": [
+                -0.7199731994930425,
+                -1.409748742575392,
+                -6.3707987845391,
+                -2.6646039070415335
+              ],
+              "step": 1
+            },
+            {
+              "previous": [
+                -0.7199731994930425,
+                -1.409748742575392,
+                -6.3707987845391,
+                -2.6646039070415335
+              ],
+              "current": [
+                -2.522736576723361,
+                -1.9941031011535935,
+                -7.970859906837572,
+                -2.368996886224928
+              ],
+              "step": 2
+            },
+            {
+              "previous": [
+                -2.522736576723361,
+                -1.9941031011535935,
+                -7.970859906837572,
+                -2.368996886224928
+              ],
+              "current": [
+                -4.440018348330943,
+                -2.625557829427067,
+                -7.905542091305421,
+                -2.9779423112055103
+              ],
+              "step": 3
+            },
+            {
+              "previous": [
+                -4.440018348330943,
+                -2.625557829427067,
+                -7.905542091305421,
+                -2.9779423112055103
+              ],
+              "current": [
+                -6.196600657899606,
+                -2.862886708423602,
+                -7.001276495996359,
+                0.15969736352408695
+              ],
+              "step": 4
+            },
+            {
+              "previous": [
+                -6.196600657899606,
+                -2.862886708423602,
+                -7.001276495996359,
+                0.15969736352408695
+              ],
+              "current": [
+                -7.876391697862419,
+                -2.8525728085326256,
+                -7.000057929892227,
+                0.0023956906590820457
+              ],
+              "step": 5
+            }
+          ],
+          "public_chw_rgb_sha256": [
+            "5c08ff5d77549e480ac5b4fa9beca1ae525430c407f9cbd81998f6e90285a129",
+            "90acea1b3317bbb1cfb64c1291b61c2459d9b4dd1935e32b8a496c86cbbcafd7",
+            "f68e00af80e7034dd0806abf89480a6ec51bc7d9db472eddf45c9744e6f028ba",
+            "0c789ee9fca9a51077aad7ab538bedc8629149f49e223307f97e072b25e72ff1",
+            "2b9184f8a134aa77fa28b8c8cf83c45d20ae6554cf4bc7dcaa57e6f59d98144b",
+            "2e246e1f94cc8d8251525705a41e0ad8e4e7a95b362633c6fee062aec72279a4"
+          ],
+          "display_hwc_rgb_sha256": [
+            "b6a0564c924c4b01925e6f74ffdd5979d3b69790c2f2fdee8c1609553dff1e9a",
+            "ea930f248bc7b1ee167eca4aec0a66f9b9a1b54e32064d98213f2253b40bd91a",
+            "8f39afa5784a15fce02bebda045d818641241720c2bcbb5e43ac8d9824d1ec86",
+            "fab09f5ce01cb8988487818eb6b3f16e4a9b8bf98b16773b94a1041c0f7118bf",
+            "2e0cbae956ee165c2234ecc84b7dd47e0b751824c549e9ab7ea624e5327d0abb",
+            "aabf2c03ba62cc113bdecba0ae17c778e0d35c3c23f8d5fd764f7e7fe0ffa09d"
+          ],
+          "display_agent_centers_xy": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "c2d_remaining_rgb_transitions": {
+      "Held-out parameters": [
+        {
+          "setting": "STRICT_C2D/XSCALE",
+          "seed": 21003000,
+          "rule": "scale_x_50",
+          "title": "Horizontal contraction",
+          "note": "Only the x component halves",
+          "start": [
+            0.34,
+            0.6
+          ],
+          "actions": [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "events": [
+            "x ×0.5",
+            "x ×0.5",
+            "Vertical",
+            "x ×0.5",
+            "x ×0.5"
+          ],
+          "display_crop": [
+            17,
+            19,
+            32
+          ],
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.34,
+              0.6
+            ],
+            [
+              0.3629809703885629,
+              0.5540380592228742
+            ],
+            [
+              0.3859619407771258,
+              0.5080761184457484
+            ],
+            [
+              0.3859619407771258,
+              0.5730761184457478
+            ],
+            [
+              0.4089429111656887,
+              0.6190380592228736
+            ],
+            [
+              0.4319238815542516,
+              0.5730761184457478
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "1d4d81003dd40796e8558209f27c69049033d0e2b41e60e2c908f992a993d18a",
+            "6548635ad2e8ea32009f481859d78740b767c09d9c6b0d0c8877c80cde3660ca",
+            "0e777775685fcdc381732c19a7811cab4317052938efe256d1f75acf87caf734",
+            "097a5009b30fa5102309a2656bd44cdeb02bbd995cecd7bca1f398bcba493585",
+            "9514222fdde84e2d532deea52864dfb143b689a4a60901b897b405031a15e7ee",
+            "54f8ce39734767fb12954ccdf6ae1be9090576c7aa86ea3b352f119669cf1693"
+          ],
+          "display_hwc_rgb_sha256": [
+            "c7f48e3d99afa687d23279ebb5b500bb53045c4956421ad2ec0ae8413d376030",
+            "ccf17877fd81f3019698fb7b932d4cb16613167bd31cb128543183639f87e6b8",
+            "9ca48901b48c7be6e3d17c918725d05857aa6bc9ed7ae51bc895571893e43389",
+            "37a867e7b89542132ee0d2d8d1ca9fbd420e53d30296c7b020794cd12a922648",
+            "65e34de01b2940637b3fa62d0188b65802d3b5a2881be68e39997cc099f82de3",
+            "976618e1fbc006ab909ba6b3173d78aa6e1d07d20b0a9380f58529c14e44e388"
+          ],
+          "display_agent_centers_xy": [
+            [
+              53.5,
+              233.5
+            ],
+            [
+              77.5,
+              197.5
+            ],
+            [
+              89.5,
+              161.5
+            ],
+            [
+              89.5,
+              209.5
+            ],
+            [
+              113.5,
+              245.5
+            ],
+            [
+              125.5,
+              209.5
+            ]
+          ],
+          "effect_labels": [
+            "x ×0.5",
+            "x ×0.5",
+            "Vertical",
+            "x ×0.5",
+            "x ×0.5"
+          ]
+        },
+        {
+          "setting": "STRICT_C2D/DRIFT",
+          "seed": 21003000,
+          "rule": "drift_e_250",
+          "title": "East drift",
+          "note": "Drift persists at zero control",
+          "start": [
+            0.34,
+            0.6
+          ],
+          "actions": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Drift →",
+            "Drift →",
+            "Drift →"
+          ],
+          "display_crop": [
+            17,
+            19,
+            32
+          ],
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.34,
+              0.6
+            ],
+            [
+              0.35625000000000034,
+              0.5350000000000006
+            ],
+            [
+              0.37250000000000066,
+              0.47000000000000075
+            ],
+            [
+              0.38875000000000054,
+              0.47000000000000075
+            ],
+            [
+              0.4050000000000004,
+              0.47000000000000075
+            ],
+            [
+              0.4212500000000003,
+              0.47000000000000075
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "1d4d81003dd40796e8558209f27c69049033d0e2b41e60e2c908f992a993d18a",
+            "19244004eed80fff92bbcbb054ff060c700d3deeab5924ec492dc4c5114547ea",
+            "dbf01b51631af0fd1c3eda84dcff4bfc6f6a8208ad6d620ec862a7ebc637ce69",
+            "2e6929dcb8c061b426353c10a1c2809d14a0c17bec50d1c3f8d18d14ae9fef11",
+            "9edf74e56ccef18e9eba2e366e01f813da1ee3071645c6ada1c2f9a5a32c2145",
+            "881fb392a98dfcc42838ebe49a733bb1ca7e9208c4034aa1fa0b6551949eec87"
+          ],
+          "display_hwc_rgb_sha256": [
+            "c7f48e3d99afa687d23279ebb5b500bb53045c4956421ad2ec0ae8413d376030",
+            "dc4dbcecc3cab0e17d49c0e2194d16a2e40b9e08983b119c974bbc33e6c71013",
+            "53f36d72f5c74c1389fac7ad870e5dfc5481e3db02873d793abbd271eea37ecf",
+            "ddd494dd0a13774a6a6c8324ecd7baf659cb0f6b8f91dcd04a1cd441f924c955",
+            "7ef1ab3bf00a7470191423756f421b5bae315c2b48d79896edd8578b1913f9d3",
+            "e3186081ec0b903d0561b1f6e466275370aaa16acfb281995183d0d8ebc8c5b1"
+          ],
+          "display_agent_centers_xy": [
+            [
+              53.5,
+              233.5
+            ],
+            [
+              65.5,
+              185.5
+            ],
+            [
+              77.5,
+              137.5
+            ],
+            [
+              89.5,
+              137.5
+            ],
+            [
+              113.5,
+              137.5
+            ],
+            [
+              125.5,
+              137.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Drift →",
+            "Drift →",
+            "Drift →"
+          ]
+        },
+        {
+          "setting": "STRICT_C2D/FIELD",
+          "seed": 21003000,
+          "rule": "field_rot_m60",
+          "title": "Local rotation −60°",
+          "note": "Counterclockwise on right half",
+          "start": [
+            0.36,
+            0.51
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_21c6f87c1ff25beb.json",
+          "recipe_sha256": "93e9f34cef5cd71ce7095a2070d33730e23a1c4e5c8e1cb5b0187081cb51e727",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.36,
+              0.51
+            ],
+            [
+              0.4250000000000003,
+              0.51
+            ],
+            [
+              0.49000000000000066,
+              0.51
+            ],
+            [
+              0.5550000000000002,
+              0.51
+            ],
+            [
+              0.5875000000000008,
+              0.4537083487540112
+            ],
+            [
+              0.6200000000000014,
+              0.39741669750802244
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "7ab0e2e1474c1532fe790370ca54fe29425f117ae3d4b5df34048b22a1957b9f",
+            "74f3815af3ccbaebde830a841954526aa543578b22c77d566c0bd96d60cdb244",
+            "0207832c02b68fdcd9b5a596d20f7dd37902904e43703ece9f0c81ce0715813d",
+            "f9d15ee99950271efe7d10f4d02ae5c66bc21b98ca3a094d4e3bb7168122ee6d",
+            "ded44312b2c5401e02b5e4d3d7a8b768b65837f135696857bfe53cf39f5edbb0",
+            "2d1dacc4d98f0021587a039d8514b141f6b85aacbc1a3893226589f0475b7513"
+          ],
+          "display_hwc_rgb_sha256": [
+            "ec6bff4effa1844f0e6933f807247adf4b6d79e33a34dcacbaee7c1119e1f688",
+            "f552b44e1f3c80136a54de627b12bf8ff068fe580621aa20d706149d47ebae79",
+            "7080def856769bb8d59e2f4bb68ea4b8d89847364691d785eec7777995cee78d",
+            "7968df9dcc8d69f65a11a6b753e9aa16cf8f491d3e53628baa4dff7cbb67379d",
+            "24cab68c3921bbe8ab2444b5f3f3edddcff1fae1e6f97aaf1c73bd9d969eeab6",
+            "5fc8d6b0a14042aa34a32fdb83ed21ec9f6ec8b3f546b00113f869d5d8dd4e13"
+          ],
+          "display_agent_centers_xy": [
+            [
+              140.5,
+              194.5
+            ],
+            [
+              164.5,
+              194.5
+            ],
+            [
+              188.5,
+              194.5
+            ],
+            [
+              212.5,
+              194.5
+            ],
+            [
+              224.5,
+              176.5
+            ],
+            [
+              236.5,
+              152.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ]
+        }
+      ],
+      "Two mechanisms": [
+        {
+          "setting": "C2D_pairs_02",
+          "seed": 21003000,
+          "rule": "rot_m40+scale_y_75",
+          "title": "Y-scale + rotation",
+          "note": "Vertical ×0.75, then −40°",
+          "start": [
+            0.41,
+            0.63
+          ],
+          "actions": [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_94994dfec9f06f9c.json",
+          "recipe_sha256": "4651e7b54ba54780e19db53a62c1363886e0df0b5e2696bf38dff40c9afc244d",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.41,
+              0.63
+            ],
+            [
+              0.3786641040277812,
+              0.5926553333979498
+            ],
+            [
+              0.4360308178915736,
+              0.5895182343447267
+            ],
+            [
+              0.49339753175536594,
+              0.5863811352915036
+            ],
+            [
+              0.5507642456191583,
+              0.5832440362382805
+            ],
+            [
+              0.6081309594829506,
+              0.5801069371850573
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "79b9069ed2fd0892cdd887b269a58894b673099fc820dbff5eabe47598f0233d",
+            "3b299ed63b62f3960fb4553d31777304630bcd6da46294f8b461c59e02cf8dc2",
+            "d1362e93538dd7b626c2a0121348472635425b58e38e71a8f04f4edd7a2f1604",
+            "b6122e9540a70dc68e3e1bc8c61c62cd2ea66650050afbe8d985a2b49e416836",
+            "bcca6a734c8e633114fb44155818f29d13674c1122f95abb7222400e4bff6501",
+            "f23b6b8bc17c982349e635d394ef62ba37c5e6aafa489a3e62095cb357166223"
+          ],
+          "display_hwc_rgb_sha256": [
+            "e085076e624c917a1c8ce6c7d096bf31737068ba062d03bbbb33ad8b62d5f083",
+            "db3786888544d562492fdb70e7b466962dc4a4a9a2dba903b34358d98610c1df",
+            "c4195d0913a0e6b23877898a4a9b70839b0087ad2997984802e15a712b8dd1c2",
+            "677fbcefe838d33905d94ef7fac6614960939f9368ad4dbb44a67d46ad04d4ae",
+            "9e778ec966f012e61c6c888de19319f63d3a9f6a93d22d27b85f3afd4415bcf2",
+            "4d9ebc640ec0048d3445023da588293f7ec41d6a528b017ae276b875b9ab5e29"
+          ],
+          "display_agent_centers_xy": [
+            [
+              158.5,
+              242.5
+            ],
+            [
+              146.5,
+              224.5
+            ],
+            [
+              164.5,
+              224.5
+            ],
+            [
+              188.5,
+              224.5
+            ],
+            [
+              212.5,
+              224.5
+            ],
+            [
+              230.5,
+              224.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "C2D_pairs_03",
+          "seed": 21003000,
+          "rule": "rot_p40+drift_n_150",
+          "title": "Rotation + drift",
+          "note": "40° rotation, then north drift",
+          "start": [
+            0.26,
+            0.53
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Drift ↑",
+            "",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_3becd1cddbd495aa.json",
+          "recipe_sha256": "cb39ae16eb6b9762b7c6284e586dcb65e7a605f9e0fa04c82dccfb352ebf0755",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.26,
+              0.53
+            ],
+            [
+              0.3097928888027338,
+              0.5620311946296243
+            ],
+            [
+              0.3595857776054676,
+              0.5940623892592485
+            ],
+            [
+              0.3595857776054676,
+              0.5843123892592486
+            ],
+            [
+              0.4093786664082014,
+              0.6163435838888728
+            ],
+            [
+              0.4591715552109352,
+              0.648374778518497
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "4b75b33f7295f5745d47a9e6c51e196f09e70590090498536f3231509e47a1ae",
+            "460aa4233487f8c66034b712176dd02cc53ebc6e8bb1464b431e9823b9bf2b57",
+            "53918398777c1efd38f7b52cf1ba2d6a370907845619afb60e71757ac7a502b9",
+            "53918398777c1efd38f7b52cf1ba2d6a370907845619afb60e71757ac7a502b9",
+            "9514222fdde84e2d532deea52864dfb143b689a4a60901b897b405031a15e7ee",
+            "cc722f505ba82c97d6f669d7a42fd4190ed81f471be8b7d0a072c3f6b2a0d0aa"
+          ],
+          "display_hwc_rgb_sha256": [
+            "b0cd20b6ad915b6f02629b5fcda78da06f1f531ed417d636fef068918f9b213d",
+            "cee66413447254c22c9b36fb4f8f72910c4989866ef2aafe81ef741e44dee8fc",
+            "803edad04bc0b6161c7b6f6a85f61591e14669ce58606804ba2d1121df6a3cd1",
+            "803edad04bc0b6161c7b6f6a85f61591e14669ce58606804ba2d1121df6a3cd1",
+            "3057f21ec200ded9b6651ce8597eb389fce5b67b833e62a411ae1db83aa4e7c3",
+            "cdc539c49226c1c4d66c7ddcd1ec6100b7924289f8ed71b8b90404374ba492d2"
+          ],
+          "display_agent_centers_xy": [
+            [
+              98.5,
+              200.5
+            ],
+            [
+              122.5,
+              212.5
+            ],
+            [
+              140.5,
+              224.5
+            ],
+            [
+              140.5,
+              224.5
+            ],
+            [
+              158.5,
+              236.5
+            ],
+            [
+              176.5,
+              248.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Drift ↑",
+            "",
+            ""
+          ]
+        },
+        {
+          "setting": "C2D_pairs_04",
+          "seed": 21003000,
+          "rule": "field_rot_p20+scale_x_75",
+          "title": "X-scale + local rotation",
+          "note": "Horizontal ×0.75, 20° on right",
+          "start": [
+            0.38,
+            0.52
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_b63b1cf20c15cd39.json",
+          "recipe_sha256": "2d223daf57349aa8d4e98494337e4e77500909e2425c0b6c806f6bd8ef9bdfbf",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.38,
+              0.52
+            ],
+            [
+              0.4287499999999997,
+              0.52
+            ],
+            [
+              0.47749999999999937,
+              0.52
+            ],
+            [
+              0.5262499999999994,
+              0.52
+            ],
+            [
+              0.572060015263313,
+              0.5366734819871262
+            ],
+            [
+              0.6178700305266265,
+              0.5533469639742523
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "7e3a3b49c5c0497fd31ee1ded8f47e43783b8b026a9e97ad5454dda26c34dc3d",
+            "58071665a4b224bd376b2e671299676a6adf1fe828e8c1b2756d2a08f01b1b4d",
+            "dc6701f484a8d4f76fe44e2c3e63239e21a61676ff217cc4dd18f6c285a1df7d",
+            "8aa46570f869d038ed04b9e124aba6e57a54a44e7dcd9c17e7982d449a461563",
+            "18dadc28c1483f07142cb7433715159b2bd2aa0538053d1fb7975bea457db3c8",
+            "cf14a2821f67f055ea642d2ace9aaec56cdfd4436e431bcf32d92deb85c617a3"
+          ],
+          "display_hwc_rgb_sha256": [
+            "a30d3c9553d97c2a5de02eebb071a8eb7462621b2e126e694b19d00193abef9b",
+            "1ba3635e6d1b4545cfa4ec3d9176cbb919967195e519dbc5e73bb027bb10a685",
+            "e5e540da94253e7f4394549f2fc21abe589baff2c156a80ccdaa8f1c47f88ed1",
+            "8b34e170dc1f717b88be69044244e30b764ced8449236ce7a37115ff569aa951",
+            "6d8dfc5682ed87d0b0b42499a758f6f34890e5d8764ddbbea1e57d642148fdf9",
+            "98ce10216f891b2d8fb229c951914a306eb8a94ef486495016dd2b61038698a9"
+          ],
+          "display_agent_centers_xy": [
+            [
+              146.5,
+              200.5
+            ],
+            [
+              164.5,
+              200.5
+            ],
+            [
+              182.5,
+              200.5
+            ],
+            [
+              200.5,
+              200.5
+            ],
+            [
+              218.5,
+              206.5
+            ],
+            [
+              236.5,
+              212.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ]
+        },
+        {
+          "setting": "C2D_pairs_05",
+          "seed": 21003000,
+          "rule": "field_rot_m20+drift_w_150",
+          "title": "Local rotation + drift",
+          "note": "West drift, −20° on right",
+          "start": [
+            0.4,
+            0.58
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "Cross",
+            "Turn",
+            "Drift",
+            ""
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_dd2190f6e4bcec27.json",
+          "recipe_sha256": "ac8e67bdf372cc24ea699308f8ec7700fbeadb9f1bafe8f10d188126b5e560f7",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.4,
+              0.58
+            ],
+            [
+              0.45525000000000004,
+              0.58
+            ],
+            [
+              0.5105000000000001,
+              0.58
+            ],
+            [
+              0.5624180172984218,
+              0.5611033870812564
+            ],
+            [
+              0.5532560142457593,
+              0.5644380834786815
+            ],
+            [
+              0.605174031544181,
+              0.545541470559938
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "0277375410b4e2eb4592f77e94c1fdfc023e02bd325c4371040b1663933fe4dc",
+            "3d2d988be32feed0e25283a0c48ff15cea8d716f52ab1c244141beb1832315ae",
+            "419a374fdfbe7c4428bb823f87743cb84616cd81ee33a6cf393f507d00883381",
+            "a9695ae6d131313c2e5e3a17bb786bb3d6e1c0423ba8f8e149df01b03e0e31e2",
+            "f746d8f547bb2036859fafb3ef539631b131a9551be479d0ffe9420fef8458c4",
+            "b3836f9a5ea4ec24c92fa680f89b70322a1252099ee7012c3b38d45b6488116d"
+          ],
+          "display_hwc_rgb_sha256": [
+            "38939bf672b50a93ca53bb3f4643860bc9cc1629246cd205ff6725da1dfab9d1",
+            "c82eb1683743d57bbe8df53b7d6f981e14b98c9af9cd947816f06ff5c5c22c63",
+            "fbae70ba91aa64c2b347f11306521f2923bfd86e4ef9b799db12fa76a7326f19",
+            "04193dc3947620b36cf26f6022e5bd03152fe2855651177963d2471d0e1bf60f",
+            "f2323e7417f3c6df4b1aa3bf71a60755926c1bc417452faa1c08e8801d0103f8",
+            "9b285b6927449beb5033c6560b80553f2c9888947b8bbf7c3316170ad3e7ac69"
+          ],
+          "display_agent_centers_xy": [
+            [
+              152.5,
+              224.5
+            ],
+            [
+              176.5,
+              224.5
+            ],
+            [
+              194.5,
+              224.5
+            ],
+            [
+              212.5,
+              212.5
+            ],
+            [
+              212.5,
+              218.5
+            ],
+            [
+              230.5,
+              206.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "Cross",
+            "Turn",
+            "Drift",
+            ""
+          ]
+        }
+      ],
+      "Three mechanisms": [
+        {
+          "setting": "C2D_triples_02",
+          "seed": 21003000,
+          "rule": "rot_m40+scale_y_75+field_rot_p20",
+          "title": "Y-scale + two rotations",
+          "note": "Vertical ×0.75, −40°, then local 20°",
+          "start": [
+            0.41,
+            0.63
+          ],
+          "actions": [
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "",
+            "Cross",
+            "Turn"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_e981f96c1651941e.json",
+          "recipe_sha256": "15c54e3fcd38c0db7d0fae0426240087ef5cbdb907dc0ebc35a06a4599ab6140",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.41,
+              0.63
+            ],
+            [
+              0.3786641040277812,
+              0.5926553333979498
+            ],
+            [
+              0.4360308178915736,
+              0.5895182343447267
+            ],
+            [
+              0.49339753175536594,
+              0.5863811352915036
+            ],
+            [
+              0.5507642456191583,
+              0.5832440362382805
+            ],
+            [
+              0.6057442743835103,
+              0.5999166991051095
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "79b9069ed2fd0892cdd887b269a58894b673099fc820dbff5eabe47598f0233d",
+            "3b299ed63b62f3960fb4553d31777304630bcd6da46294f8b461c59e02cf8dc2",
+            "d1362e93538dd7b626c2a0121348472635425b58e38e71a8f04f4edd7a2f1604",
+            "b6122e9540a70dc68e3e1bc8c61c62cd2ea66650050afbe8d985a2b49e416836",
+            "bcca6a734c8e633114fb44155818f29d13674c1122f95abb7222400e4bff6501",
+            "93c6673cb9938cbb3877370d2be5198e092f19b1e1997f7f38f34daad907ecde"
+          ],
+          "display_hwc_rgb_sha256": [
+            "e085076e624c917a1c8ce6c7d096bf31737068ba062d03bbbb33ad8b62d5f083",
+            "db3786888544d562492fdb70e7b466962dc4a4a9a2dba903b34358d98610c1df",
+            "c4195d0913a0e6b23877898a4a9b70839b0087ad2997984802e15a712b8dd1c2",
+            "677fbcefe838d33905d94ef7fac6614960939f9368ad4dbb44a67d46ad04d4ae",
+            "9e778ec966f012e61c6c888de19319f63d3a9f6a93d22d27b85f3afd4415bcf2",
+            "7427c95ecadc6668b47a0d72ca06334831394a494666e571bfd6f445f5e17a11"
+          ],
+          "display_agent_centers_xy": [
+            [
+              158.5,
+              242.5
+            ],
+            [
+              146.5,
+              224.5
+            ],
+            [
+              164.5,
+              224.5
+            ],
+            [
+              188.5,
+              224.5
+            ],
+            [
+              212.5,
+              224.5
+            ],
+            [
+              230.5,
+              230.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "",
+            "Cross",
+            "Turn"
+          ]
+        },
+        {
+          "setting": "C2D_triples_03",
+          "seed": 21003000,
+          "rule": "rot_p40+field_rot_m20+drift_e_150",
+          "title": "Two rotations + drift",
+          "note": "40°, east drift, −20° on right",
+          "start": [
+            0.36,
+            0.52
+          ],
+          "actions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "events": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ],
+          "display_crop": null,
+          "recipe": "data/experiment_result/protocols/recipe_fc4afb87222748d3.json",
+          "recipe_sha256": "0fa528942e1f4e3b0d4b25c16d387ecdb57b83192056e95fc74ba8528bd172c5",
+          "environment_sha256": "f6ac7bab0cdeebfc036148f2fa6df4fdb807fa970259defb8d51872145e63d25",
+          "states": [
+            [
+              0.36,
+              0.52
+            ],
+            [
+              0.4195428888027339,
+              0.5617811946296241
+            ],
+            [
+              0.4790857776054678,
+              0.6035623892592481
+            ],
+            [
+              0.538628666408201,
+              0.6453435838888721
+            ],
+            [
+              0.6088706898119478,
+              0.664240196807615
+            ],
+            [
+              0.6791127132156947,
+              0.6831368097263579
+            ]
+          ],
+          "public_chw_rgb_sha256": [
+            "948d2379f0910267b531f9cf6a4e6b2a36b6552596fc6146c3df9e212bf48fe0",
+            "9e90baba018ca6965edf2b04d01b548cdd5b4f13d5df0fe3a02889e1f31fc2fa",
+            "74ce63c826d2e4ef90221b43d0662fcfddece3469151685cf459a25c6b9e55b2",
+            "dd98b6773f14f740b061720625ccddb5f71a92705a1215001bd6a3c9ef7a5335",
+            "0f1e32c2b6caa12e2b6a4cd5f3d96e8dde330dc65af784f0326974aaa4679004",
+            "f0db3a44fd999debdc5f47c70383d826e0d92d7cd77c8919b4ea52e831cf7fd1"
+          ],
+          "display_hwc_rgb_sha256": [
+            "2d37339fbed882a79760ee5630c54ca8a9ddb9461efb949d62089767a8847942",
+            "67c936ed52fb4783aad8355fcb017db27e715d7fd5caab814d5cf75da2941fdc",
+            "0d88e398070f23f7df2350445bfe00a2543c893b72c17d90e8819ab492d23479",
+            "7750bcf3ed1cf547ae2d120d8551076e6c8ab6725dae4db25d7848e135938d3e",
+            "90a3ce7a9a6678c9e9d02433cf8b374de740b35bc6c6c6176203888af2fa57ec",
+            "2d735c113cf9513edf65469aece4cd31e2fd2db646be3daa0824901ad7ad0bfb"
+          ],
+          "display_agent_centers_xy": [
+            [
+              140.5,
+              200.5
+            ],
+            [
+              158.5,
+              212.5
+            ],
+            [
+              182.5,
+              230.5
+            ],
+            [
+              206.5,
+              248.5
+            ],
+            [
+              230.5,
+              254.5
+            ],
+            [
+              260.5,
+              260.5
+            ]
+          ],
+          "effect_labels": [
+            "",
+            "",
+            "Cross",
+            "Turn",
+            "Turn"
+          ]
+        }
+      ]
+    }
+  }
+}

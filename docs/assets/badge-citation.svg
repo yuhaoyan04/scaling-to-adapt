@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="32" viewBox="0 0 96 32" role="img" aria-label="BibTeX">
+  <title>BibTeX</title>
+  <rect x=".5" y=".5" width="95" height="31" rx="8" fill="#FFF5E2" stroke="#835B21" stroke-opacity=".45"/>
+  <rect x="5" y="5" width="22" height="22" rx="5" fill="#835B21"/>
+  <path d="M7 5H4v5h3V5m7 0h-3v5h3V5M7 10l-2 3m9-3-2 3" transform="translate(7 7)" fill="none" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="20.5" font-family="system-ui, Arial, sans-serif" font-size="12.2" font-weight="650" fill="#172438">BibTeX</text>
+</svg>

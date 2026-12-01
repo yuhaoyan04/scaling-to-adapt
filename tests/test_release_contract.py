@@ -4,7 +4,7 @@ import json,hashlib
 import pytest
 from world_model_icl.paths import project_root,ensure_writable_output,resolve_recorded_artifact
 from world_model_icl.data import load_config,world_model_setting_sha256,experiment_training_spec,allowed_training_seeds
-from world_model_icl.release import command_argv
+from world_model_icl.release import command_argv, command_inputs, verify
 from world_model_icl.recorded_inputs import read_registration
 from world_model_icl.json_io import read_json,declared_local_artifact
 
@@ -57,6 +57,55 @@ def test_replay_output_and_device_are_explicit():
     output=ROOT/'data/runs/example/WM';argv=command_argv(record,ROOT,output,'cpu')
     assert argv[argv.index('--output')+1]==str(output)
     assert argv[argv.index('--device')+1]=='cpu'
+
+
+def test_replay_lists_bound_dataset_checkpoint_and_manifests():
+    packet = read(ROOT / "docs/reproducibility/commands.json")
+    record = next(row for row in packet["commands"] if row["id"] == "25837ab28641014b5184")
+    report = command_inputs(record, ROOT)
+    assert report["command_id"] == record["id"]
+    files = report["inputs"]
+    assert len(files) == 5
+    assert {Path(name).name for name in files} >= {
+        "checkpoint.pt", "manifest.json", "final.npz", "final.npz.manifest.json",
+    }
+    assert all(len(info["sha256"]) == 64 and info["bytes"] > 0 for info in files.values())
+
+
+def test_replay_preserves_archived_evaluation_parameters():
+    packet = read(ROOT / "docs/reproducibility/commands.json")
+    record = next(row for row in packet["commands"] if row["id"] == "25837ab28641014b5184")
+    args = record["arguments"]
+    path = args[args.index("--config") + 1]["path"]
+    config = load_config(ROOT / path)
+    target = args[args.index("--target-experiment-id") + 1]
+    intervention = config["context_intervention_studies"]["REVIEW_identity"]
+    assert intervention["base_experiment"] == target
+    assert intervention["context_counts"] == [0, 64, 256]
+    assert config["evaluation_numerics_studies"]["REVIEW_IEEE32"]["target_experiment_id"] == target
+
+
+def test_release_verification_ignores_local_virtualenv_but_checks_source_links(tmp_path, capsys):
+    checkout = tmp_path / "checkout"
+    checkout.mkdir()
+    (checkout / "RELEASE.json").write_text(json.dumps({
+        "distribution": "source-and-recipes", "files": {},
+    }))
+    interpreter = tmp_path / "python"
+    interpreter.touch()
+    for relative in (".venv/bin/python", "data/runs/example/python"):
+        path = checkout / relative
+        path.parent.mkdir(parents=True)
+        path.symlink_to(interpreter)
+    verify(checkout)
+    assert json.loads(capsys.readouterr().out)["passed"]
+
+    (checkout / "external.py").symlink_to(interpreter)
+    with pytest.raises(SystemExit):
+        verify(checkout)
+    assert json.loads(capsys.readouterr().out)["errors"] == [
+        "Broken/external symlink: external.py",
+    ]
 
 def test_registration_copy_cannot_bypass_the_digest_ledger(tmp_path):
     rows=read(ROOT/'docs/reproducibility/runtime_registrations.json');source=ROOT/rows[0]['path']

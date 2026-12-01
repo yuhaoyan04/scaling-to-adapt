@@ -1,0 +1,75 @@
+{
+  "scope": "Dataset regeneration, prediction and navigation replay on CPU, and simulator RGB figure regeneration",
+  "rgb_figures": {
+    "examples": 31,
+    "public_and_display_frames_hash_matched": true
+  },
+  "mechanismgrid_prediction": {
+    "command_id": "25837ab28641014b5184",
+    "model_seed": 2026092880,
+    "environments": 320,
+    "dataset_generation_split": "final",
+    "dataset_sha256": "c89bfa45b967690d848d308c12c29458ccacf8b68a9c675c2de42514812dab8e",
+    "original_model_sha256": "fda7037e62973c2c6dcdda941f926c895f5c22fa156d852b33a4113fb22aec02",
+    "dataset_bytes_matched": true,
+    "summary": [
+      {
+        "context_records": 0,
+        "queries": 20480,
+        "archived_accuracy": 0.315576171875,
+        "cpu_replay_accuracy": 0.315673828125,
+        "archived_mse": 0.43230829420499506,
+        "cpu_replay_mse": 0.4323076690081507
+      },
+      {
+        "context_records": 64,
+        "queries": 20480,
+        "archived_accuracy": 0.71103515625,
+        "cpu_replay_accuracy": 0.710986328125,
+        "archived_mse": 0.19871640868950635,
+        "cpu_replay_mse": 0.19871478088025468
+      },
+      {
+        "context_records": 256,
+        "queries": 20480,
+        "archived_accuracy": 0.725439453125,
+        "cpu_replay_accuracy": 0.72548828125,
+        "archived_mse": 0.1770949259895133,
+        "cpu_replay_mse": 0.17709471866546664
+      }
+    ]
+  },
+  "mechanismgrid_navigation_shard": {
+    "command_id": "7638732ebc6b7fb286c3",
+    "environment_count": 1,
+    "context_records": [
+      1,
+      64,
+      128
+    ],
+    "planner": "Scalar-CEM",
+    "evaluation_split": "test",
+    "recorded_split": "development",
+    "world_model_sha256": "ef06e608ce4edd6c1d5e5e85104089b27004ac79bb27c16c6020565fe363f932",
+    "summary": [
+      {
+        "input_context_records": 1,
+        "episodes": 1,
+        "success_rate": 1.0,
+        "spl": 0.4
+      },
+      {
+        "input_context_records": 64,
+        "episodes": 1,
+        "success_rate": 1.0,
+        "spl": 0.6666666666666666
+      },
+      {
+        "input_context_records": 128,
+        "episodes": 1,
+        "success_rate": 1.0,
+        "spl": 0.5454545454545454
+      }
+    ]
+  }
+}

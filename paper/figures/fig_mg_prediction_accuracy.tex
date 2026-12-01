@@ -1,0 +1,46 @@
+% Fourteen strict-training-minimum MG budgets; omit the original lowest budget.
+% Styling follows fig_navigation_compute.tex; the y-axis shows 25--75 percent.
+\begingroup
+\definecolor{accgray}{HTML}{77848C}
+\definecolor{accblue}{HTML}{4C82B8}
+\definecolor{accpurple}{HTML}{8870AA}
+\definecolor{accgold}{HTML}{B09532}
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.97\linewidth,height=3.65cm,
+  xmode=log,xmin=3e12,xmax=3.4e16,xtick={1e13,1e14,1e15,1e16},
+  ymin=25,ymax=75,ytick={30,40,50,60,70},
+  xlabel={Pretraining compute (FLOPs)},ylabel={Acc. (\%)},
+  tick label style={font=\scriptsize,black!65},
+  label style={font=\footnotesize},
+  axis line style={black!45},tick style={black!45},
+  axis x line*=bottom,axis y line*=left,
+  ymajorgrids,grid style={black!12},
+  legend style={font=\scriptsize,draw=none,fill=none,
+    at={(0.5,1.035)},anchor=south,legend columns=3,
+    /tikz/every even column/.append style={column sep=6pt}},
+  legend cell align=left,
+  clip=false,
+]
+\node[anchor=north west,font=\scriptsize\bfseries] at (rel axis cs:0.02,0.96) {MG};
+\addplot+[color=accgray,mark=triangle,mark size=1.8pt,mark options={fill=white,draw=accgray},dashed,line width=0.95pt]
+ table[x=actual_C,y=K0,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=0$}
+\addplot+[color=accblue,mark=square,mark size=1.6pt,mark options={fill=white,draw=accblue},densely dashed,line width=0.95pt]
+ table[x=actual_C,y=K1,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=1$}
+\addplot+[color=accpurple,mark=diamond,mark size=1.8pt,mark options={fill=white,draw=accpurple},dashdotted,line width=0.95pt]
+ table[x=actual_C,y=K4,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=4$}
+\addplot+[color=accgold,mark=triangle,mark size=1.8pt,mark options={rotate=180,fill=white,draw=accgold},dotted,line width=0.95pt]
+ table[x=actual_C,y=K16,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=16$}
+\addplot+[color=papercopper,mark=triangle,mark size=1.8pt,mark options={fill=white,draw=papercopper},dashed,line width=0.95pt]
+ table[x=actual_C,y=K64,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=64$}
+\addplot+[color=paperteal,mark=*,mark size=1.6pt,mark options={fill=paperteal,draw=paperteal},solid,line width=1.2pt]
+ table[x=actual_C,y=K256,col sep=comma] {figures/mg_prediction_accuracy_compute.csv};
+\addlegendentry{$K=256$}
+\end{axis}
+\end{tikzpicture}
+\endgroup

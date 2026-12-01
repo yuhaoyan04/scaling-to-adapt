@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="32" viewBox="0 0 115 32" role="img" aria-label="Paper PDF">
+  <title>Paper PDF</title>
+  <rect x=".5" y=".5" width="114" height="31" rx="8" fill="#EDF2FF" stroke="#415AA8" stroke-opacity=".45"/>
+  <rect x="5" y="5" width="22" height="22" rx="5" fill="#415AA8"/>
+  <path d="M5 2h6l3 3v11H5zm6 0v4h3M7 9h5m-5 3h5" transform="translate(7 7)" fill="none" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="20.5" font-family="system-ui, Arial, sans-serif" font-size="12.2" font-weight="650" fill="#172438">Paper PDF</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="32" viewBox="0 0 100 32" role="img" aria-label="Results">
+  <title>Results</title>
+  <rect x=".5" y=".5" width="99" height="31" rx="8" fill="#F3EFFF" stroke="#6250A3" stroke-opacity=".45"/>
+  <rect x="5" y="5" width="22" height="22" rx="5" fill="#6250A3"/>
+  <path d="M3 3v12h13M6 12V8m4 4V5m4 7V3" transform="translate(7 7)" fill="none" stroke="white" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="20.5" font-family="system-ui, Arial, sans-serif" font-size="12.2" font-weight="650" fill="#172438">Results</text>
+</svg>

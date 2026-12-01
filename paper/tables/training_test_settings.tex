@@ -1,0 +1,64 @@
+% Rule lists: tables/settings.csv and provenance/SCALING_SETTINGS.json in the final result packet.
+\normalsize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}
+\setlength{\defaultaddspace}{6pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}m{.16\linewidth}>{\hsize=.92\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.08\hsize\linewidth=\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Rule family} & \textbf{Train rules} & \textbf{Test rules} \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{MechanismGrid} \quad Atomic rules and unseen pairs (Fig.~\ref{fig:icl-prediction}a)} \\
+\addlinespace[2pt]
+Single rules (9)
+& One-cell move, $R_{90}$, $R_{180}$, $R_{270}$, south wind, column field, wall bounce, horizontal reflection, even-row gate.
+& \emph{Familiar-rule control.} The nine training rules on new tasks. \\
+\addlinespace
+Held-out pairs (10) & \textemdash
+& $R_{90}$ + south wind, $R_{180}$ + south wind, \mbox{$R_{270}$ + south wind}\par
+  $R_{90}$ + bounce, $R_{180}$ + bounce, $R_{270}$ + bounce\par
+  column field + reflection, bounce + reflection\par
+  south wind + row gate, reflection + row gate \\
+\addlinespace
+\midrule
+\multicolumn{3}{@{}l}{\textbf{MechanismGrid} \quad Parameter holdout (Fig.~\ref{fig:icl-prediction}b)} \\
+\multicolumn{3}{@{}p{\linewidth}@{}}{For each of the 13 targets, remove that rule from the training catalog below (42 source rules). For the column-field target, add all four split fields with two-cell wind (46 source rules).} \\
+\addlinespace
+Move length & 1, 2 or 3 cells & 1, 2 or 3 cells \\
+\addlinespace[3pt]
+Direction & 23 nonidentity permutations of the four directions & $R_{90}$, $R_{180}$, $R_{270}$, horizontal reflection \\
+\addlinespace
+Wind & 1 or 2 cells north, south, east or west & 1 cell north, south, east or west \\
+\addlinespace[3pt]
+Wind field & Row- and column-split fields, both orientations & Column split (south on left, north on right) \\
+\addlinespace
+Gate & Row and column gates, each on odd or even indices & Even-row gate (blocks horizontal moves) \\
+\addlinespace
+Collision & Wall bounce & \textemdash \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{KeyDoor} \quad One key, held-out motion combinations} \\
+\addlinespace[2pt]
+Single rules & One-cell move, $R_{90}$, $R_{180}$, $R_{270}$, horizontal reflection, wall bounce & \textemdash \\
+\addlinespace
+Pairs & $R_{90}$ + reflection, $R_{270}$ + reflection\par
+        $R_{90}$ + bounce, $R_{270}$ + bounce
+      & $R_{180}$ + reflection, $R_{180}$ + bounce\par
+        reflection + bounce \\
+\addlinespace
+Triples & $R_{90}$ + reflection + bounce\par $R_{270}$ + reflection + bounce
+        & $R_{180}$ + reflection + bounce \\
+\addlinespace
+\midrule
+\multicolumn{3}{@{}l}{\textbf{Continuous2D} \quad Parameter holdout by family} \\
+\addlinespace[2pt]
+Horizontal scale & Identity and factors $0.60, 0.70, 0.80, 0.90$, $1.10, 1.15, 1.20, 1.25$ & $0.50, 1.40$ \\
+\addlinespace
+Drift & Identity, or $0.10$ or $0.15$ in each cardinal direction & North $0.25$, east $0.25$ \\
+\addlinespace
+Right-half rotation & Identity and $\pm10^\circ, \pm20^\circ, \pm30^\circ, \pm40^\circ$ & $-60^\circ, +60^\circ$ \\
+\midrule
+\textbf{PointMass} & Force gains $-3,-2,+2,+3$ & Force gains $-4,+4$ \\
+\addlinespace[3pt]
+\textbf{Reacher} & Actuator gains $-3,-2,+2,+3$ & Actuator gains $-4,+4$ \\
+\bottomrule
+\end{tabularx}
